@@ -10,12 +10,22 @@ The proposed conclusion is `SphereQ.TwoPathComponents` in [SphereStatement.lean]
 | --- | --- |
 | [SphereMaps](SphereMaps.lean), [SpherePath](SpherePath.lean) | The domain is the unit sphere in Euclidean three-space. Smoothness and immersion use manifold derivatives. Continuous paths in the compact-open smooth topology on admissible maps give smooth homotopies with the same endpoints, and conversely. |
 | [SmaleConnectivity](SmaleConnectivity.lean) | Any two smooth immersions of the sphere in three-space are regularly homotopic if quadruple points are allowed. The construction connects the formal derivatives and invokes the immersion h-principle. |
+| [GP](GP.lean), [AccessGeneric](AccessGeneric.lean) | A regular homotopy with free endpoints admits an arbitrarily small perturbation, fixed on both closed tails, whose quadruple events are ordinary. Each class in an open target has a representative satisfying the double and triple transversality conditions. |
 | [SphereCrossing](SphereCrossing.lean) | At an ordinary quadruple event, the preceding map can be joined to a specified modified map by a quadruple-free regular homotopy. The definition of ordinary includes uniqueness at the event time and rank conditions. |
-| [SphereEvents](SphereEvents.lean), [SphereReverse](SphereReverse.lean) | For a movie transverse in the stated sense, the event times form a finite set. The endpoint classes are connected by a chain of two-way insertion comparisons of exactly that length. |
+| [SphereEvents](SphereEvents.lean), [SphereReverse](SphereReverse.lean) | For a movie transverse in the stated sense, the event times form a finite set. The endpoint classes are connected by a chain of two-way insertion comparisons of exactly that length. The theorem [insertion_chain_connected](GP.lean) obtains such a chain between **any** two classes in three-space. |
+| [RouteRelative](RouteRelative.lean) | A simultaneous relative perturbation of arcs and the background achieves the three required incidence exclusions with prescribed collars, moving feet and fixed end configurations. See the hypotheses of `Seed`. |
+| [Tube](Tube.lean) | Given moving solid charts and foot data with the stated rank, clearance and axis properties, the four-finger construction gives a smooth regular homotopy on the original source. Widths and radii may vary. The local assembly has eight triple values. |
 | [SwitchRealized](SwitchRealized.lean) | A local change of chamber is realized on an immersed sphere under the stated patch and clearance hypotheses. |
 | [TestSpheres](TestSpheres.lean) | The auxiliary test configurations, events and ordered replacements are verified on disjoint spheres. |
+| [MountWindow](MountWindow.lean), [MountCrossing](MountCrossing.lean), [MountSigned](MountSigned.lean) | The test configurations are mounted near an isolated sheet on a single source sphere, with the local comparisons and orientation calculations. |
+| [SphereParity](SphereParity.lean), [SphereMinimum](SphereMinimum.lean) | Under `Cancellation` and `Separation`, the two components, parity criterion and minimum of one ordinary quadruple event follow. The last event is retained exactly as a germ in the proof of the minimum. |
 
-Constructing a chamber-independent operation on the classes of one sphere, deriving its relations from the geometric tests, and proving the obstruction to a quadruple-free eversion remain separate mathematical tasks. The [abstract calculation](../checks/Relations.lean) has explicit hypotheses. Its conclusions do not supply those hypotheses.
+The two arguments of [classification_of](SphereMinimum.lean) remain open.
+
+* [Cancellation](SphereParity.lean) requires that two realizable two-way insertion comparisons from one class lead to the same class. Connecting the actual geometric event replacements by transport, proving their independence of chamber and signs, and using the mounted tests are the planned route.
+* [Separation](SphereParity.lean) rules out a quadruple-free regular homotopy between the two standard parametrizations. This is where the manuscript uses the external eversion obstruction.
+
+The Lean term `TransverseOn` controls quadruple events. It allows nongeneric double and triple tangencies elsewhere. The minimum statement uses exactly that definition. The [abstract calculation](../checks/Relations.lean) has explicit hypotheses. Its conclusions do not supply those hypotheses.
 
 ## Verification
 

@@ -5,6 +5,11 @@ import SpinField
 import SwitchRealized
 import TestSpheres
 import EventChamber
+import SphereMinimum
+import RouteRelative
+import Tube
+import MountSigned
+import AccessGeneric
 
 /-!
 # Global formalization of sphere immersions
@@ -23,3 +28,11 @@ either side. See README.md for the list of open mathematical inputs.
 #print axioms TestSpheres.existence
 #print axioms TestSpheres.ordered_replacements
 #print axioms SphereQ.target_iff
+#print axioms SphereQ.relative_general_position
+#print axioms SphereQ.insertion_chain_connected
+#print axioms SphereQ.Access.generic_in_class
+#print axioms SphereQ.Route.route
+#print axioms SphereQ.Tubes.synthesis
+#print axioms Mount.Window.four_cross
+#print axioms Mount.Window.five_cross
+#print axioms SphereQ.classification_of

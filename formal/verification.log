@@ -1,33 +1,33 @@
 Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
 Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
 SphereEversion b914ed3c4c32d256747579d83a13342b0938fcd5
-Sources 167 including dependencies
+Sources 232 including dependencies
 Compiled Clearance
 Compiled Graph
 Compiled Bend
 Compiled Endpoints
 Compiled SphereEversion.Notations
-Compiled Profile
 Compiled Routing
+Compiled Profile
 Compiled SphereEversion.ToMathlib.Algebra.Ring.Periodic
 Compiled SphereEversion.ToMathlib.Analysis.Convex.Basic
 Compiled SphereEversion.ToMathlib.Analysis.CutOff
 Compiled SphereEversion.ToMathlib.Analysis.NormedSpace.Misc
-Compiled SphereEversion.ToMathlib.Analysis.InnerProductSpace.CrossProduct
 Compiled SphereEversion.ToMathlib.Data.Nat.Basic
+Compiled SphereEversion.ToMathlib.Analysis.InnerProductSpace.CrossProduct
 Compiled SphereEversion.ToMathlib.Analysis.NormedSpace.OperatorNorm.Prod
 Compiled SphereEversion.ToMathlib.Geometry.Manifold.Immersion
-Compiled SphereEversion.ToMathlib.Geometry.Manifold.Algebra.SmoothGerm
 Compiled SphereEversion.ToMathlib.Geometry.Manifold.IsManifold.ExtChartAt
-Compiled SphereEversion.ToMathlib.LinearAlgebra.Basic
+Compiled SphereEversion.ToMathlib.Geometry.Manifold.Algebra.SmoothGerm
 Compiled SphereEversion.ToMathlib.Geometry.Manifold.Metrizable
+Compiled SphereEversion.ToMathlib.LinearAlgebra.Basic
 Compiled SphereEversion.ToMathlib.Geometry.Manifold.VectorBundle.Misc
 Compiled SphereEversion.ToMathlib.LinearAlgebra.FiniteDimensional
 Compiled SphereEversion.ToMathlib.MeasureTheory.BorelSpace
 Compiled SphereEversion.ToMathlib.Topology.Algebra.Module
 Compiled SphereEversion.ToMathlib.SmoothBarycentric
-Compiled SphereEversion.ToMathlib.Topology.Paracompact
 Compiled SphereEversion.ToMathlib.Topology.Misc
+Compiled SphereEversion.ToMathlib.Topology.Paracompact
 Compiled SphereEversion.ToMathlib.Topology.Path
 Compiled LocalMove
 Compiled SphereMaps
@@ -36,18 +36,18 @@ Compiled SphereEversion.Indexing
 Compiled SphereEversion.Local.OneJet
 Compiled SphereEversion.ToMathlib.Partition
 Compiled SphereEversion.Local.DualPair
-Compiled SphereEversion.ToMathlib.Equivariant
 Compiled SphereEversion.ToMathlib.Analysis.Calculus
+Compiled SphereEversion.ToMathlib.Equivariant
 Compiled TestPolynomial
 Compiled DiskBridge
 Compiled SmaleData
 Compiled SphereEversion.Global.OneJetBundle
 Compiled SmoothSpace
 Compiled Frame
-Compiled BendBridge
 Compiled SphereEversion.Global.SmoothEmbedding
-Compiled SphereEversion.InductiveConstructions
+Compiled BendBridge
 Compiled SphereEversion.Local.Relation
+Compiled SphereEversion.InductiveConstructions
 Compiled SphereEversion.ToMathlib.ExistsOfConvex
 Compiled SphereEversion.ToMathlib.Analysis.ContDiff
 Compiled TestLabels
@@ -59,28 +59,28 @@ Compiled SpinCoordinates
 Compiled SphereOpen
 Compiled SphereEversion.Global.OneJetSec
 Compiled Fusion
-Compiled Round
 Compiled SphereEversion.Global.LocalisationData
 Compiled SphereEversion.Local.AmpleRelation
-Compiled TestEvents
-Compiled TestRays
+Compiled Round
 Compiled SphereEversion.ToMathlib.Analysis.InnerProductSpace.Rotation
+Compiled TestRays
+Compiled TestEvents
 Compiled TestTriples
 Compiled LiftHemisphere
-Compiled SphereEversion.Loops.Basic
 Compiled OrthoCompletion
+Compiled SphereEversion.Loops.Basic
 Compiled OrthoQR
 Compiled SpherePath
 Compiled SpinPolynomial
 Compiled Assembly
 Compiled SphereEversion.Global.TwistOneJetSec
 Compiled Taper
-Compiled TestLoop
-Compiled Labels
 Compiled TestClearance
-Compiled SphereEversion.Global.Relation
+Compiled Labels
+Compiled TestLoop
 Compiled LiftCone
 Compiled SphereEversion.Local.Corrugation
+Compiled SphereEversion.Global.Relation
 Compiled SphereEversion.Loops.DeltaMollifier
 Compiled OrthoSmooth
 Compiled SphereEversion.Loops.Surrounding
@@ -89,86 +89,160 @@ Compiled SpinProjection
 Compiled Movie
 Compiled TestSource
 Compiled Additional
-Compiled SphereEversion.Global.Localisation
 Compiled Lift
-Compiled SphereEversion.Global.ParametricityForFree
+Compiled SphereEversion.Global.Localisation
 Compiled Ortho
+Compiled SphereEversion.Global.ParametricityForFree
+Compiled Spin
 Compiled SphereEversion.Loops.Reparametrization
 Compiled Glued
 Compiled TestNormals
-Compiled Spin
+Compiled SpinField
 Compiled Certificate
 Compiled SphereEversion.Loops.Exists
 Compiled FarTriples
 Compiled TestNeighborhood
-Compiled SpinField
 Compiled Pasting
 Compiled Sleeves
 Compiled SwitchCoordinates
 Compiled TestAccess
-Compiled SphereEversion.Local.HPrinciple
 Compiled BadCoding
+Compiled SphereEversion.Local.HPrinciple
 Compiled Seams
 Compiled SwitchAxial
 Compiled TestManifold
 Compiled SwitchRotation
 Compiled SphereEversion.Global.LocalizedConstruction
-Compiled EventInverse
 Compiled MarkedComparison
+Compiled EventInverse
 Compiled SpherePasting
 Compiled TestFour
 Compiled SphereEversion.Global.Gromov
 Compiled EventIncrements
 Compiled SwitchShear
 Compiled EventNormal
-Compiled SphereEversion.Global.Immersion
 Compiled SwitchBounds
+Compiled SphereEversion.Global.Immersion
 Compiled EventExtension
 Compiled EventSheets
 Compiled TestTransverse
-Compiled SphereEversionBridge
-Compiled EventIsolation
-Compiled EventAmbient
 Compiled SwitchFinger
-Compiled EventPlanes
-Compiled EventCompact
-Compiled SmaleDeform
-Compiled SwitchSource
+Compiled SphereEversionBridge
+Compiled EventAmbient
+Compiled EventIsolation
 Compiled SwitchSection
-Compiled EventOrientation
-Compiled EventCoverage
+Compiled SwitchSource
+Compiled SmaleDeform
+Compiled EventCompact
+Compiled EventPlanes
 Compiled SmaleLift
 Compiled SwitchExclusion
-Compiled EventCoding
+Compiled EventCoverage
 Compiled SmaleConnectivity
+Compiled EventOrientation
 Compiled SwitchMovie
-Compiled EventChart
+Compiled EventCoding
 Compiled SwitchSupport
-Compiled EventRegion
-Compiled SphereCrossing
-Compiled TestPacket
-Compiled SwitchFrame
+Compiled EventChart
 Compiled SwitchTips
-Compiled EventChamber
-Compiled TestOrientation
-Compiled SphereEvents
+Compiled SwitchFrame
+Compiled EventRegion
+Compiled TestPacket
+Compiled SphereCrossing
 Compiled SwitchSigns
-Compiled TestChart
-Compiled SphereReverse
+Compiled TestOrientation
+Compiled EventChamber
+Compiled SphereEvents
 Compiled SwitchBubble
 Compiled SwitchNormal
-Compiled TestPasting
-Compiled SphereStatement
+Compiled TestChart
+Compiled GPPolynomial
+Compiled SphereReverse
+Compiled GPSard
 Compiled SwitchCount
-Compiled TestSpheres
+Compiled TestPasting
+Compiled GPStable
 Compiled SwitchWall
+Compiled SphereStatement
+Compiled TestSpheres
 Compiled SwitchOutside
 Compiled SwitchPaste
+Compiled GPIncidence
 Compiled SwitchSphere
+Compiled RouteCore
+Compiled GPTrace
+Compiled MountCoordinates
 Compiled SwitchCores
+Compiled RouteSard
+Compiled AccessJet
+Compiled GPFinite
+Compiled MountTurn
 Compiled Switch
+Compiled RouteIncidence
+Compiled RouteJet
+Compiled AccessSard
+Compiled GPClock
 Compiled SwitchRealized
+Compiled MountProfile
+Compiled TubeData
+Compiled RouteAvoid
+Compiled GPWarp
+Compiled AccessPairs
+Compiled MountTip
+Compiled TubeRouting
+Compiled RouteTests
+Compiled GPSelection
+Compiled AccessTriples
+Compiled MountImage
+Compiled TubeWidths
+Compiled RouteCompatible
+Compiled GPOrdinary
+Compiled AccessGeneric
+Compiled MountAssembly
+Compiled TubeAttach
+Compiled RouteCollars
+Compiled MountFibers
+Compiled GP
+Compiled TubeMeridian
+Compiled RouteRelative
+Compiled MountWindow
+Compiled SphereParity
+Compiled TubeScale
+Compiled MountSphere
+Compiled TubeSmooth
+Compiled SphereSplice
+Compiled MountRegular
+Compiled TubeFoot
+Compiled TubeVary
+Compiled SphereMinimum
+Compiled MountStage
+Compiled TubeTips
+Compiled MountRemoval
+Compiled TubeBall
+Compiled MountTests
+Compiled TubeCount
+Compiled MountLocal
+Compiled TubeExterior
+Compiled MountComparison
+Compiled TubeMovie
+Compiled MountCrossing
+Compiled TubeTransport
+Compiled MountFrame
+Compiled TubePrepare
+Compiled MountNormals
+Compiled Tube
+Compiled MountSigns
+Compiled MountSigned
 Compiled SphereProgress
+'SphereQ.Access.generic_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.generic_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.two_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] abel_nf
+'SphereQ.Access.pairs_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.regular_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.triples_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.Triples.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedAdditional.plane_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedAdditional.labelled_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedAdditional.labelled_three' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -316,6 +390,22 @@ Compiled SphereProgress
 'FourDisk.bending' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FourDisk.pulling' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FourDisk.concrete_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.relative_general_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.general_position_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.general_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.insertion_chain_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.safe_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.Stage.events_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.first_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.polynomial_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.second_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.exceptional_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.Stage.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.vary_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.vary_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.independent_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.GP.Safe.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.no_four' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.eight_open' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -375,6 +465,18 @@ Compiled SphereProgress
 'MarkedRound.fourth_section' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedRound.four_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedRound.eight_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.ends_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.clear_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.Tests.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.smooth_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.vary_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.separate_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.speed_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.away_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.prescribe_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.tests_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Routing.Compatible.all_old' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Routing.Compatible.four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Routing.Compatible.restrict' does not depend on any axioms
@@ -434,7 +536,14 @@ Compiled SphereProgress
 'SphereQ.Joined.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.regular_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.classes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.minimum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.classification_of' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.open_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Cancellation.components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.even_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.parity_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.component_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.smooth_code' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.replacement_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.crossing_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -451,8 +560,17 @@ Compiled SphereProgress
 'TestSpheres.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TestSpheres.ordered_replacements' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.relative_general_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.insertion_chain_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.generic_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Route.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Tubes.synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.Window.four_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.Window.five_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.classification_of' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Ordinary.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.event_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.splice_single' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.card_of_target' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.spin_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -498,7 +616,13 @@ Compiled SphereProgress
 'TestSpheres.TripleChart.points' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TestSpheres.TripleChart.far_off' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TestSpheres.far_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
-115 project modules checked, plus 52 SphereEversion modules.
-318 distinct declarations with audited axiom reports.
+'SphereQ.Tubes.synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Tubes.preserve_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Tubes.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Tubes.transport_prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Tubes.transport_prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Tubes.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+180 project modules checked, plus 52 SphereEversion modules.
+367 distinct declarations with audited axiom reports.
 replaying SphereProgress with --fresh
 All requested checks passed.

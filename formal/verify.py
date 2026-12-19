@@ -22,7 +22,10 @@ STANDARD = {'propext', 'Classical.choice', 'Quot.sound'}
 REQUIRED = {'SphereQ.smale', 'SphereQ.cross', 'SphereQ.event_chain',
             'SphereQ.path_iff_regular', 'SphereQ.open_admissible',
             'WallSwitch.change_of_chamber', 'TestSpheres.ordered_replacements',
-            'SphereQ.target_iff', 'marked_comparison'}
+            'SphereQ.target_iff', 'marked_comparison', 'SphereQ.relative_general_position',
+            'SphereQ.insertion_chain_connected', 'SphereQ.Access.generic_in_class',
+            'SphereQ.Route.route', 'SphereQ.Tubes.synthesis', 'Mount.Window.four_cross',
+            'Mount.Window.five_cross', 'SphereQ.classification_of'}
 
 
 def checked(cmd, cwd, env=None):
