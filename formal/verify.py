@@ -33,7 +33,24 @@ REQUIRED = {'SphereQ.smale', 'SphereQ.cross', 'SphereQ.event_chain',
             'SphereQ.Attachments.normalized_transport', 'SphereQ.pointed_uniqueness',
             'SphereQ.cancellation', 'SphereQ.component_surjection', 'SphereQ.no_more_than_two',
             'SphereQ.Seidel.question_1_6', 'SphereQ.even_join', 'SphereQ.sharp_count',
-            'SphereQ.classification_iff_separation'}
+            'SphereQ.classification_iff_separation', 'SphereQ.Lobes.seidel',
+            'SphereQ.Lobes.Round.component_eq', 'SphereQ.Lobes.Round.oriented',
+            'SphereQ.Boundary.signed_boundary', 'SphereQ.Morin.eversion',
+            'SphereQ.Morin.reduce_separation',
+            'SphereQ.Loops.square_parity',
+            'SphereQ.Loops.pulse_induction',
+            'SphereQ.loop_even',
+            'SphereQ.one_crossing_eversion',
+            'SphereQ.separation',
+            'SphereQ.every_eversion',
+            'SphereQ.two_classes',
+            'SphereQ.exactly_two',
+            'SphereQ.component_count',
+            'SphereQ.distinct_components',
+            'SphereQ.parity',
+            'SphereQ.classification',
+            'SphereQ.Seidel.question_1_8',
+            'SphereQ.Seidel.classification'}
 
 
 def checked(cmd, cwd, env=None):

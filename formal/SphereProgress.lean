@@ -17,14 +17,18 @@ import Relation
 import Pass
 import DescentData
 import QuestionOneSix
+import Lobes
+import Morin
+import EversionLowerDegree
+import Seidel
 
 /-!
-# Quadruple-free sphere immersions
+# Quadruple-free regular homotopy of immersed spheres
 
-Seidel.question_1_6 gives two parametrized representatives covering all
-quadruple-free smooth regular homotopy classes. The theorem no_more_than_two
-states the upper bound in terms of path components. No separation theorem
-is needed for this bound.
+The classification is proved in SphereClassification.lean. The
+Euclidean statement in Seidel.lean unfolds the fiber bound and the
+regular homotopy relation. QuestionOneEight.lean identifies the
+particular circular two-lobed spheres and their deformation.
 -/
 #print axioms SphereQ.smale
 #print axioms SphereQ.connected_immersion_space
@@ -62,3 +66,23 @@ is needed for this bound.
 #print axioms SphereQ.even_join
 #print axioms SphereQ.sharp_count
 #print axioms SphereQ.classification_iff_separation
+#print axioms SphereQ.Lobes.seidel
+#print axioms SphereQ.Lobes.Round.component_eq
+#print axioms SphereQ.Lobes.Round.oriented
+#print axioms SphereQ.Boundary.signed_boundary
+#print axioms SphereQ.Morin.eversion
+#print axioms SphereQ.Morin.reduce_separation
+#print axioms SphereQ.Loops.square_parity
+#print axioms SphereQ.Loops.pulse_induction
+#print axioms SphereQ.loop_even
+#print axioms SphereQ.one_crossing_eversion
+#print axioms SphereQ.separation
+#print axioms SphereQ.every_eversion
+#print axioms SphereQ.two_classes
+#print axioms SphereQ.exactly_two
+#print axioms SphereQ.component_count
+#print axioms SphereQ.distinct_components
+#print axioms SphereQ.parity
+#print axioms SphereQ.classification
+#print axioms SphereQ.Seidel.question_1_8
+#print axioms SphereQ.Seidel.classification

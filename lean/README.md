@@ -1,4 +1,6 @@
-# Lean proof guide
+# Local Lean proof guide
+
+This directory contains the four-disk calculation. The [global development](../formal/) imports it and proves the classification. The limitations described here concern this local directory alone.
 
 Read [MarkedComparison.lean](MarkedComparison.lean) and [Certificate.lean](Certificate.lean) first. The formal theorem concerns one explicit deformation of four labeled planes. The group of sign choices in the main theorem is the set of eight normal directions of the fourth plane in the chosen coordinates. Source coorientations are handled separately.
 

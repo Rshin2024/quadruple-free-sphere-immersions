@@ -12,7 +12,7 @@
 \usetikzlibrary{arrows.meta}
 \usepackage[hidelinks,bookmarksnumbered=true]{hyperref}
 \hypersetup{pdftitle={Regular homotopies of immersed spheres without quadruple points},
- pdfsubject={A proposed proof of the two-component classification}}
+ pdfsubject={Classification and Lean formalization}}
 \usepackage{bookmark}
 
 \numberwithin{equation}{section}
@@ -52,7 +52,7 @@
 \begin{document}
 
 \begin{abstract}
-We give a proposed proof that the space of immersions of \(S^2\) in
+We prove that the space of immersions of \(S^2\) in
 \(\R^3\) without quadruple points has precisely two path components.
 For generic endpoints the criterion is the parity of the number of
 quadruple events in an unrestricted generic regular homotopy. The geometric step replaces a crossing of
@@ -62,7 +62,8 @@ on four specified source disks and determine how it changes upon passage
 through an ordinary sheet. A family of five round spheres then gives a
 relation among the insertion operations on regular homotopy classes.
 We apply the criterion to the two-lobed surface of revolution considered
-by Seidel.
+by Seidel. The accompanying Lean formalization proves the classification
+and treats explicit smooth profiles for the two lobes.
 \end{abstract}
 
 \maketitle
@@ -146,6 +147,8 @@ every sign can be obstructed if the boundaries of the four source disks
 are prescribed. We keep the labels in the local construction and use
 connectedness of the original sphere only in comparing the resulting
 attachments. Appendix~\ref{app:relative} gives the relative obstruction.
+Appendix~\ref{app:formal} describes the formalization, including its
+derivation of the eversion obstruction.
 
 \section{Regular homotopies and source disks}\label{sec:prelim}
 
@@ -2103,29 +2106,215 @@ on \(S^2\) in Proposition~\ref{prop:well} is different again.
 There one may move the feet across the old disk boundaries, so
 \eqref{eq:weight} is no longer an invariant of the motion.
 
-\subsection*{Scope of the formal calculation}
-The accompanying Lean development checks the explicit local
-deformation on the disjoint union of four parameter planes. In
-particular, the theorem \texttt{marked\_comparison} combines
-smoothness and spatial rank on each sheet, separate injectivity,
-agreement with the moving collars, exclusion of four distinct
-preimages, and the endpoint counts. It takes the length, width and
-the signs of the three coordinates of \(v\) as data, with the bounds
-in \eqref{eq:scales}. The calculation of the counts is in the event
-chart, with no assertion about unrelated triples on the surface.
-Separate results concern gluing under smooth chart hypotheses and
-the compactness argument for the thickness of tubes under the
-incidence hypotheses \eqref{eq:axiscounts}. A separate calculation checks the algebra of the
-ten crossings and the two-element orbit argument, assuming the
-geometric inputs of Sections~\ref{sec:relations} and~\ref{sec:conclusion}. In particular the construction of the global
-homotopies and the reduction of arbitrary events to a common
-operation are not formalized.
+\section{The Lean proof}\label{app:formal}
+
+The accompanying formalization proves the classification, including
+the separation of the two standard embeddings. We describe the main
+differences between the formal argument and the proof in the text.
+The declarations cited below have namespace \texttt{SphereQ}, except
+where indicated.
+
+\subsection{Statements}
+The sphere is the unit sphere in Euclidean three-space. For a smooth map
+\(f\), the conditions in \texttt{Seidel.Admissible} are injectivity of
+the manifold differential at each point and
+\(\# f^{-1}(y)<4\) at every \(y\). The latter uses cardinality with
+values in \(\mathbb{N}\cup\{\infty\}\). In particular it imposes no
+transversality assumption. The declaration
+\texttt{Seidel.classification} proves that there is a unique choice
+of sign for which a jointly smooth regular homotopy in this space joins
+\(f\) to \(x\mapsto\pm x\). The homotopy is defined for real time,
+with the specified values at zero and one.
+
+For the topological formulation we use the topology induced by taking
+the values and all orders of spatial derivatives in stereographic
+coordinates, with uniform convergence on compact sets. An admissible
+map has a neighborhood in which the straight interpolation to it stays
+admissible. Restricting this observation to a continuous path shows
+that the points smoothly equivalent to its initial point form a
+relatively open and closed subset of the parameter interval.
+Conversely a smooth homotopy gives a continuous path in this topology.
+The declarations \texttt{exactly\_two} and \texttt{component\_count}
+refer to the resulting topological path components.
+
+\subsection{The upper bound}
+Use a relation on classes. Write \(x\to y\) if an immersion representing
+\(x\) has a placement of four fingers representing \(y\) for every
+sufficiently small positive assembly size and then every sufficiently
+small positive width. The order of these quantifiers is important.
+The terminal disks have parametrized source charts, and the placement
+includes the solid tube charts. There is no limiting immersion at
+width zero.
+
+The theorem \texttt{placement\_chain} takes a movie with ordinary
+quadruple events to a sequence of classes with an arrow in each
+direction between consecutive terms. It uses both time directions of
+the local comparison. In particular, the fourth disk produced by the
+comparison is part of the placement. The number of steps is exactly
+the cardinality of the set of event times. Finiteness follows from
+compactness and isolation.
+
+For transport we perturb the moving axes and the background together.
+The perturbation fixes the end data, agrees with the change in the
+background at a moving foot, and has zero change in the prescribed
+axial velocity there. The three incidence exclusions in
+\eqref{eq:axiscounts} hold on the full intervals of positive stations.
+The smooth family of transverse frames is constructed over a square.
+The angular coordinate at the assembly is free, so the frame can be
+orthogonalized at that end and then made constant in the axial variable
+on a shorter collar. In comparing labels the formal proof multiplies
+the physical determinant at the foot by the orientation sign of the
+source disk. This accounts for either choice of basis in a
+stereographic chart.
+
+The auxiliary families are mounted on the same source sphere as the
+background. Two disjoint mounting regions suffice for commutation.
+The four- and five-sphere identities and the wall motion then give
+\texttt{insertion\_unique}, namely
+\[
+              x\to y,\quad x\to z\quad\Longrightarrow\quad y=z .
+\]
+It follows by induction that an even-length chain returns to its
+initial class, and an odd-length chain has endpoints joined by an
+arrow. Unrestricted regular connectivity and relative general
+position supply a chain between any two classes. Thus two classes
+suffice, independently of the eversion obstruction.
+
+For the sharp count start with a transverse homotopy between different
+classes. Its count is odd. Just before its last event the count so far
+is even. Replace the initial segment by a quadruple-free homotopy and
+splice it to the given one with a smooth clock that is the identity
+near the last event. This proves \texttt{sharp\_count} with ordinary
+quadruple events and no genericity required at lower multiplicities.
+
+\subsection{A parity computation for loops}
+The lower bound in Section~\ref{sec:conclusion} uses the eversion
+theorem. The formal proof gives a derivation using the relative
+parametric immersion theorem of the Sphere Eversion project
+\cite{SphereEversion}. Two arguments are involved.
+
+First compare two regular homotopies related by a smooth square of
+immersions \(H_{s,t}\), relative to their endpoints. Suppose both end
+movies have ordinary quadruple events. For each coincidence introduce
+the common value \(y\) and four distinct nonzero vectors
+\(p_1,\ldots,p_4\in\R^3\). Write down the equations
+\[
+    |p_i|^2=1,\qquad H_{s,t}(p_i/|p_i|)=y,\qquad 1\le i\le4.
+\]
+There are sixteen equations in seventeen variables. Order the four
+points by a smooth real-valued height function. This adds three
+inequalities to those bounding \(s\) and \(t\). Local injectivity
+uniform in the parameters prevents escape to a repeated source point.
+A relative perturbation of the square and a choice of heights make the
+systems with one active ordering equality regular, exclude two such
+equalities, and separate the heights at the ends. The perturbed square
+agrees with the old one on its boundary.
+
+By \texttt{Boundary.signed\_boundary} the total signed boundary count
+is zero. Regularity on the faces suffices, since an auxiliary
+perturbation makes the interior regular while the simple boundary
+roots persist with their signs. Modulo two
+each tie contributes zero in total, since transposing the two equal-height
+entries is a fixed-point-free involution. The two time faces have
+no roots. On each of the remaining faces the order picks exactly one
+tuple for every event. This proves \texttt{Loops.square\_parity}.
+
+Next consider a loop based at \(e\). Complete its tangent maps to
+positive linear maps of three-space and deform them to rotations.
+A lift to unit quaternions is constant with value \(1\) or \(-1\)
+on each end sphere. Multiplication on the left by its value at one
+fixed source point closes the lift at \(1\) on both ends. In the
+target this is a time-dependent rotation, which preserves all
+coincidences.
+
+For a loop of nonzero quaternions on \(I\times S^2\) perturb the
+imaginary part to make the intersections with the negative real ray
+transverse, finite, and at distinct times. A slice missing that ray
+can be contracted to \(1\) by straight interpolation. Applying this in
+time collars cuts the problem into pieces with one intersection.
+A model for such a piece, with \(u,x\) regarded as unit imaginary
+quaternions, is
+\[
+  (\cos\pi t+u\sin\pi t)(\cos\pi t+x\sin\pi t).
+\]
+Its unique intersection is at \((1/2,u)\). Use the forward or
+backward time direction to match the sign of the derivative of the
+imaginary part. After matching that derivative by a positive linear
+change, interpolation in a small coordinate neighborhood preserves
+the isolated zero. Off that neighborhood the maps can be deformed
+through the complement of the negative real ray. This is the
+induction in \texttt{Loops.pulse\_induction}.
+
+The first factor of the model gives an ambient rotation. The second
+acts on the tangent plane at \(x\) by a full turn about \(x\). Realize
+its first half by a regular homotopy from \(e\) to \(-e\), using the
+relative parametric immersion theorem. Its negative realizes the second
+half and has the same event count. Every resulting piece therefore
+has an even representative. Applying the relative theorem to the
+formal deformation of derivatives gives a square of actual immersions
+with the prescribed end movies. The square comparison proves
+\texttt{loop\_even}.
+
+\subsection{Separation and the two lobes}
+For a crossing with the required symmetry the formal proof uses the
+ruled surface of Bednorz and Bednorz \cite{Bednorz}, with a transverse
+term in the last coordinate. Before compactification the formula is
+\[
+       ((1-h)u,(1+h)v,2huv+th),\qquad u^2+v^2=1 .
+\]
+At \(t=0\) the four preimages of zero have
+\((u,v,h)=(\pm1,0,1),(0,\pm1,-1)\). The compactified model has
+one ordinary event on a small time interval. Its end slices are related
+by an orientation-reversing source symmetry and a rotation of the
+target. By the chain argument one of the two end classes is that of
+\(e\). The symmetry then puts the other in the class of \(-e\).
+This gives an eversion with one quadruple event. If a quadruple-free
+eversion existed, the same crossing could be put in a loop based at
+\(e\), contrary to \texttt{loop\_even}.
+
+The formal proof of the application to the two lobes uses a relative
+cap construction. It includes exact circular arcs of radius one with
+arbitrarily small smooth turns into a horizontal bridge. In source
+coordinates \((s,y,z)\in S^2\) an intermediate family is
+\[
+   (s(s^2-a),(s^2+1/2)y,(s^2+1/2)z),\qquad 0<a<3/2 .
+\]
+The axial coordinate is cubic and the transverse scale is positive.
+Thus there are at most three preimages of each point. At \(a=5/4\)
+opposite open hemispheres map to opposite open half-spaces.
+A relative deformation of one cap can be used on both sides.
+The two deformations have identical quadruple events after a common
+perturbation, and their mixed end maps are related by rotations.
+Cancellation gives the inward class. The declarations
+\texttt{Lobes.Round.inward\_class} and
+\texttt{Lobes.TwoTurns.inward\_class} specify the profiles covered
+by this calculation.
+
+The source and verification instructions accompany the manuscript.
+The file \texttt{Seidel.lean} gives the Euclidean classification,
+and \texttt{SphereClassification.lean} gives the component count and
+the parity criterion. The formalization follows the arguments above
+for its own stated hypotheses. In particular the application to
+explicit profiles does not require the disk-extension argument for
+arbitrary drawings used in Section~\ref{sec:conclusion}.
 
 \begin{thebibliography}{99}
+
+\bibitem{Bednorz}
+A. Bednorz and W. Bednorz,
+\href{https://doi.org/10.1016/j.difgeo.2019.02.004}{\emph{Analytic sphere eversion using ruled surfaces}},
+Differential Geom. Appl. \textbf{64} (2019).
+\href{https://arxiv.org/abs/1711.10466}{arXiv:1711.10466}.
 
 \bibitem{Hirsch}
 M. W. Hirsch, \emph{Differential topology}, Graduate Texts in
 Mathematics, vol.~33, Springer-Verlag, New York, 1976.
+
+\bibitem{SphereEversion}
+P. Massot, O. Nash, F. van Doorn and contributors,
+\href{https://leanprover-community.github.io/sphere-eversion/}{\emph{The sphere eversion project}},
+Lean formalization.
+\href{https://github.com/leanprover-community/sphere-eversion/tree/b914ed3c4c32d256747579d83a13342b0938fcd5}{Revision \texttt{b914ed3c}}.
 
 \bibitem{MB}
 N. Max and T. Banchoff, \emph{Every sphere eversion has a quadruple

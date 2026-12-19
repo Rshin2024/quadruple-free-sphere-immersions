@@ -1,10 +1,10 @@
 # Smooth sphere immersions in Lean
 
-**Lean proves that two representatives suffice.** The theorem [SphereQ.Seidel.question_1_6](QuestionOneSix.lean) answers [Question 1.6](https://arxiv.org/pdf/2506.21130#page=3) in the negative. It is stated for the unit sphere in Euclidean three-space, with smooth manifold derivatives and extended fiber cardinality strictly below four. One representative is the standard inclusion.
+**The classification is proved in Lean.** [Seidel.classification](Seidel.lean) states the result in Euclidean coordinates. It gives each smooth immersion with every fiber of extended cardinality below four a unique choice between the inclusion and the antipodal map. The witnessing regular homotopy is jointly smooth, with all fibers remaining below four.
 
-The theorem [SphereQ.no_more_than_two](SphereUpper.lean) proves finiteness and an upper bound of two for the actual path components. It follows from an explicit surjection from the two Booleans. All the perturbation, transport and insertion relations needed here are proved. The same file proves that an even number of ordinary quadruple events suffices and that one such event is the minimum between different classes.
+[SphereClassification.lean](SphereClassification.lean) contains the complete path-component count, the distinction between the two embeddings, the parity criterion, and the eversion obstruction. [SphereUpper.lean](SphereUpper.lean) proves the upper bound without the obstruction. This separation makes it possible to inspect the proof of [Question 1.6](https://arxiv.org/pdf/2506.21130#page=3) independently.
 
-**The lower bound is separate.** [SphereQ.classification_iff_separation](SphereUpper.lean) reduces the full statement with the two prescribed representatives and the parity criterion to the impossibility of a quadruple-free eversion. The manuscript uses the published eversion obstruction. That step is still open in Lean at this revision.
+For [Question 1.8](https://arxiv.org/pdf/2506.21130#page=4), the classification already gives a homotopy to an embedding. The more specific [QuestionOneEight.lean](QuestionOneEight.lean) identifies the inward endpoint for smooth realizations by exact unit circular lobes with a narrow bridge. [Lobes.lean](Lobes.lean) includes the coorientation, absence of a third preimage, the double circle and a class of asymmetric profiles. The identification of arbitrary drawings by planar graph isotopy in the manuscript is separate.
 
 ## Reading the code
 
@@ -29,6 +29,10 @@ The theorem [SphereQ.no_more_than_two](SphereUpper.lean) proves finiteness and a
 | [Read](Read.lean), [Relation](Relation.lean) | The mounted test events give the four- and five-sphere identities. Commutation is proved using disjoint mounting windows. |
 | [Descent](Descent.lean), [Reduction](Reduction.lean) | Pointed comparisons imply unpointed cancellation by passing through single sheets and comparing placements in a common exterior region. |
 | [SphereParity](SphereParity.lean), [SphereMinimum](SphereMinimum.lean), [SphereUpper](SphereUpper.lean) | Cancellation is proved. The even direction and the one-event minimum follow, with the last event retained as a germ. |
+| [Parity](Parity.lean), [EversionLowerDegree](EversionLowerDegree.lean) | Ordering the four preimages gives a compact boundary count. The two orders at a tie cancel modulo two. The two end counts therefore have the same parity in a regular square. |
+| [Loop](Loop.lean), [Pulse](Pulse.lean) | A deformation of the tangent maps, a quaternion lift, decomposition at negative real values and the relative parametric immersion theorem give an even representative for each based loop. |
+| [Morin](Morin.lean) | The explicit symmetric crossing produces an eversion with one event. A free eversion would therefore contradict the based-loop count. |
+| [SphereClassification](SphereClassification.lean) | The two bounds give the full classification and both directions of the parity criterion. |
 
 The Lean predicate `TransverseOn` controls quadruple events. It allows nongeneric double and triple tangencies elsewhere. The minimum statement uses exactly that definition. The [earlier abstract calculation](../checks/Relations.lean) is separate from the proof of the upper bound.
 
