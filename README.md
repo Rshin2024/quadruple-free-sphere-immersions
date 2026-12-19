@@ -4,7 +4,7 @@
 
 This manuscript proposes answers to [Questions 1.6 and 1.8 of Jona Seidel](https://arxiv.org/pdf/2506.21130#page=3). The proposed classification is that immersions of the two-sphere into three-space with no quadruple points have exactly two path components. For generic endpoints, the claimed criterion is the parity of an unrestricted generic regular homotopy. The paper also identifies Seidel’s outward two-lobed sphere with the inward embedding under the restricted homotopy relation.
 
-**Status.** This is an AI-assisted research draft, pending independent mathematical review. The argument for the classification is in the paper. Lean verifies the explicit local deformation and related statements under the hypotheses in [the formalization guide](lean/README.md). A formal proof of the full classification is not claimed.
+**Status.** This is an AI-assisted research draft, pending independent mathematical review. The argument for the classification is in the paper. Lean verifies the explicit local deformation and related statements under the hypotheses in [the formalization guide](lean/README.md). A [separate algebra check](checks/Relations.lean) verifies the deductions from specified geometric hypotheses. The full classification has not been formalized.
 
 ## Reading the proof
 
@@ -26,6 +26,6 @@ All sections, appendices, figures and references are in one source file. The [ea
 
 Compile the paper with Tectonic using `make paper`, or select XeLaTeX in Overleaf. The vector figures are drawn by TikZ in the document. There is no separate bibliography file.
 
-Run `make check` for the exact algebra checks, which use Python 3.9 or later and the standard library. The names C6–C7, A1 and B2–B3 in their output refer to the [archived detailed notes](archive/v3/notes.pdf). These checks take the geometry as input.
+See [the check descriptions](checks/README.md) for their assumptions. Run `make check` for the exact algebra checks, which use Python 3.9 or later and the standard library. The names C6–C7, A1 and B2–B3 in their output refer to the [archived detailed notes](archive/v3/notes.pdf). These checks take the geometry as input.
 
-For the pinned Lean build, start with [lean/README.md](lean/README.md). The declaration `marked_comparison` in [MarkedComparison.lean](lean/MarkedComparison.lean) gives a single entry point. The repository includes source digests and the output from compiling and replaying the proofs.
+For the pinned Lean build, start with [lean/README.md](lean/README.md). The declaration `marked_comparison` in [MarkedComparison.lean](lean/MarkedComparison.lean) gives a single entry point. The repository includes source digests and the output from compiling and replaying the proofs. Use `make relations` for the separate standard-library check of the algebra.

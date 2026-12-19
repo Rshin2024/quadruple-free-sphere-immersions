@@ -1,5 +1,5 @@
 \documentclass[11pt,reqno]{amsart}
-\usepackage[letterpaper,textwidth=6.08in,textheight=8.82in,centering,headsep=17pt]{geometry}
+\usepackage[letterpaper,textwidth=6.15in,textheight=8.85in,centering,headsep=17pt]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{iftex}
 \ifPDFTeX
@@ -55,7 +55,8 @@
 We give a proposed proof that the space of immersions of \(S^2\) in
 \(\R^3\) without quadruple points has precisely two path components.
 For generic endpoints the criterion is the parity of the number of
-quadruple events in an unrestricted generic regular homotopy. The geometric step replaces a crossing of four sheets
+quadruple events in an unrestricted generic regular homotopy. The geometric step replaces a crossing of
+four sheets
 by an insertion in a complementary region. We construct the replacement
 on four specified source disks and determine how it changes upon passage
 through an ordinary sheet. A family of five round spheres then gives a
@@ -91,7 +92,7 @@ homotopies implies that \(q(H)\bmod 2\) depends only on the generic
 endpoints \cite[Theorem 2.2]{NowikParity}. Seidel
 \cite[Question 1.6]{Seidel} asks whether there are more than two
 components of \(\Qfree\). This question concerns the sufficiency of
-the parity obstruction. We give the following proposed answer.
+the parity obstruction. Our main assertion is as follows.
 
 \begin{theorem}\label{thm:main}
 The space \(\Qfree\) has exactly two path components, represented by
@@ -166,7 +167,8 @@ We will use the forgetful map \(\C_a\to\C\). No injectivity of that
 map is assumed.
 
 \subsection{General position}
-A sheet will always have a specified source neighborhood, even if several
+Unless a time interval is specified we use \(I=[0,1]\).
+A sheet always has a specified source neighborhood, even if several
 sheets agree on a subset of their images. We use the following consequences
 of transversality. For the general theorems see \cite[Chapters~2, 3 and 8]{Hirsch}.
 The local strata for immersed spheres are also described in
@@ -821,10 +823,18 @@ the charts. For \(b>0\) small take the time interval
 zero contains just the four local disks, in the sense that their
 original planar portions cover the whole ball on their respective
 planes and there are no other preimages there. It misses \(a\) when
-required. All the original triples lie at distance at most
-\(\sqrt3 b\) from zero. The other portions of the given homotopy
-between the specified generic slices and our comparison times are
-\(Q\)-free.
+required. All the triples in this chart lie at distance at most
+\(\sqrt3 b\) from zero. Choose \(b\) so that these comparison
+times are generic and lie
+between the specified end times. The remaining intervals are \(Q\)-free.
+On the positive interval the chosen octant has a continuous choice
+of interior point near the triple. Indeed, in the moving coordinates
+one can take \(X=(d,d,d)\) with \(0<d<b/4\), since
+\(|v\cdot X|\le\sqrt3d<b\le t/\sqrt3\). A small ball about this
+point gives the path of centers required by
+Proposition~\ref{prop:well}. This identifies the insertion with the
+one in the indicated chamber of the specified \(f_+\), even for
+asymmetric end times.
 
 In the rest of this section put
 \begin{equation}\label{eq:scales}
@@ -866,7 +876,7 @@ on the plane. At fraction \(\alpha\) use
 \end{equation}
 On an open rim collar these are \(t'\) and \(b(2\alpha-1)\).
 Lemma~\ref{lem:meridian} gives embedded disks. Only the pole is on
-the axis, and its height is \((1-\alpha)b+\alpha\delta>0\).
+the axis (Figure~\ref{fig:bypass}), and its height is \((1-\alpha)b+\alpha\delta>0\).
 Thus the disk misses zero, the sole common point of the other three
 planes. Its final normal at both the foot plane and the pole is
 \(-\sigma v\), so the bubble has sign \(\sigma\).
@@ -1230,7 +1240,8 @@ decrease \(s\) from \(L\) to \(-L\) and use
 \end{equation}
 Translate the two lateral tips to put their poles at \(p_s\).
 At \(-L\), round \eqref{eq:swgraph} using height \(-x\).
-The graph goes through a flat disk at \(s=0\). Its normal at the
+The graph goes through a flat disk at \(s=0\), as in
+Figure~\ref{fig:switch}. Its normal at the
 moving pole remains \(e_x\). The approach direction changes from
 \(e_x\) to \(-e_x\), so the selected sign changes from positive to
 negative.
@@ -2104,9 +2115,11 @@ in \eqref{eq:scales}. The calculation of the counts is in the event
 chart, with no assertion about unrelated triples on the surface.
 Separate results concern gluing under smooth chart hypotheses and
 the compactness argument for the thickness of tubes under the
-incidence hypotheses \eqref{eq:axiscounts}. The global constructions
-and the classification in this paper are mathematical arguments
-outside the scope of that local theorem.
+incidence hypotheses \eqref{eq:axiscounts}. A separate calculation checks the algebra of the
+ten crossings and the two-element orbit argument, assuming the
+geometric inputs of Sections~\ref{sec:relations} and~\ref{sec:conclusion}. In particular the construction of the global
+homotopies and the reduction of arbitrary events to a common
+operation are not formalized.
 
 \begin{thebibliography}{99}
 
