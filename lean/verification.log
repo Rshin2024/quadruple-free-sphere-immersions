@@ -1,0 +1,293 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+Checking Bend.lean 9e5a598d91eedb8f7184c8fc6bd70af4628d8b5d92f8f0672cd72affcd8768a1
+'MarkedBend.remainder_of_acceleration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.Bend.strict_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.Bend.normal_disks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.Bend.stationary_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.Step.tube_avoids_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Clearance.lean 06cffb2f0145679bb7d9a9d0c8e02ca857525b2de1afafa73ceedb5de4776e90
+'MarkedClearance.no_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedClearance.meridian_misses_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Endpoints.lean e5cf306621605844384d559bae79de63a8feb8caa597705762afa393500b9aac
+'MarkedTips.quadruple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.terminal_loci' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.eight_after_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.tips_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.pair_bubble_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.tip_bubble_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.both_matching_parities' does not depend on any axioms
+'MarkedTips.Exterior.ball_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.Exterior.endpoint_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.Exterior.surface_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.Exterior.Radial.sleeves_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Graph.lean 76321c52d8ae6bb428c748d2c4745cce59089f58fd910e09ac6f66c894c4dc1c
+'MarkedGraph.triple_iff_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedGraph.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedGraph.no_other_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedGraph.bubble_misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Profile.lean 22e6c503f9ec8d1517d3cc4a67b11bb30ca11d69b811f06daed644f254492a44
+'MarkedProfile.Regular.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.movie_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.graph_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.RoundEnd.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.blended_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.graph_to_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.Pinch.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Routing.lean 648839fc195e508d2b76a4d5f169f9f1ce3435639f9b737f9cc47f3be78c5ce6
+'Routing.Compatible.all_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.Compatible.four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.Compatible.restrict' does not depend on any axioms
+'Routing.Compatible.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.uniform_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.ChartsNear.of_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.normal_derivative_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.immersed_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.normal_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.ChartsNear.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.uniform_tubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.uniform_tapers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.SliceTest.fixed_time_charts_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.SliceTest.no_joint_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FullTube.lean 70ac832a25c0b6b339fe8cfbfd27f0bfda67152ac4f487cb4344022b38a543bc
+'EntireStem.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntireStem.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntireStem.misses_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalMove.lean b21135f0142ac4cf2beecce2a1db178f4a07cadf17593e9e172e4876f59dfc5c
+'FixedFoot.no_four_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BendBridge.lean a1a22d01ae98959f5797380c20aa9b92288cfb01e6cbfced64e50f599dc2e3e4
+'MarkedBendBridge.axis_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.exterior_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.enlarged_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.tube_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.rear_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.moving_clearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.elbow_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.elbow_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.bending_avoids_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.section_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.no_common_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.move_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.move_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.shift_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.carry_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.carry_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.terminal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.terminal_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.port_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.port_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.terminal_off_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.terminal_arms_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.premature_enclosure_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.tube_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DiskBridge.lean 942d15356ac720d2c96ba862c0eed97543f141b97a2ede3c68a07ae4f89a9f09
+'MarkedDisks.standardCut_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.extend_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.relation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.fixed_near_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.no_four_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Frame.lean 1bd0d23e1f101b220713bb528a4df310670ea0fc4f47985e7deec032a49f715d
+'MarkedFrame.frame_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.frame_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.frame_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.lift_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.lift_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.inner_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.outer_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.initial_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.chart_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.chart_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.chart_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fusion.lean ec26b8b1ff7d00c9dd7cc335581b8c40ca2dc2a3211be85462f87e5be1fc9984
+'FourDisk.bending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourDisk.pulling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourDisk.concrete_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Round.lean 96c83c5e6fd1f2a683540d2099b4298cc5f41d4adffb77459ffe50252c78edd4
+'MarkedRound.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.Sizes.elbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.fourth_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.localTip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.localBubble_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.fourth_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.four_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.eight_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Assembly.lean f8929fe266abdfce2863afa1ae4c4c25b01775a90d1985e084fd2627b9c0cc8f
+'ChartMovie.no_quadruple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Labels.lean b70c2c1e63d41211266ef7a231d033519fe1c81c7348f42d4e21e53695d0da3e
+'MarkedLabels.count_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.diagonal_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.normal_at_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.signed_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.changed_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.fourth_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.side_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.side_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.initial_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.clean_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.twelve_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Taper.lean 3fa6b009b40c9a570bd41bf3479cb9bff916e39b0b790d36d190750ceb52b53b
+'MarkedTaper.choose_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.homeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.circle_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.cylinder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.scale_rear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.radius_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.radius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.full_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.movie_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.patch_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.taper_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.source_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.small_tip_alone_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.cylinder_bound_on_cap_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Additional.lean 79eab95bc165f01532b7cff9d21004019a8bb0d5be67958e73de936f20ded627
+'MarkedAdditional.plane_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.labelled_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.labelled_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.axis_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.ray_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.far_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.two_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.agreement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.both_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.proper_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.improper_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.same_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.actual_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.tip_hemi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.bubble_hemi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.radial_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.far_germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Collars.lean 29fb35697c15d45ad87784f2c4e4ed9346dd4a5c4fd3da894ce9611554a059b0
+'ChartMovie.fourth_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.bend_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_shorten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.retained_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.retained_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.retained_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.deformation_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.endpoint_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.endpoint_eight_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.endpoint_not_eight_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Movie.lean a8b55a6aba9472a1cd4912ada636d60f25bc61daea934a71b196ec10e707f340
+'ChartMovie.time_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.stage_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.inner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Glued.lean 6313929aea1b8be3ffa2e9d2a678774b4e5ab9ec0f6c192fa7c230b655f60be8
+'ChartMovie.no_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.eight_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.entire_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.entire_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.entire_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Certificate.lean b63cc74bc8fdc86e5edd1c40ab3f3ec4a1987bd2987fdd2e25c6a3a78bb644d0
+'ChartMovie.RegularSheet.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.local_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.exists_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FarTriples.lean 6f9846ab66a403f8e7303ae282e326462339d7284eac738e604db1a76cd8ec30
+'ChartMovie.fourth_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.full_terminal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.exterior_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.far_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.full_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.initial_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.initial_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.far_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.far_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.initial_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.far_by_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.inner_by_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.terminal_by_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.full_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.explicit_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.common_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sleeves.lean 4b0403abc8391a2ce9fd26f356f3f96b7e0ea00c11aaa5d8d0b80de0569fe17c
+'ChartMovie.Sleeves.cut_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.station_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.retained_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.added_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.complete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.disks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.port_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.annulus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.unique_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.port_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.port_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.core_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.core_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.four_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Pasting.lean 032073d4284917f40349fb19293212bcd0429aee0ba45279e204b370c2b3218a
+'ChartMovie.Pasting.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.rechart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BadCoding.lean 7582d628206f4ea334dc39a99c388326765b66d765bf75cc3784b785fed269c1
+'ChartMovie.Pasting.BadCoding.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.BadCoding.discontinuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.BadCoding.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Seams.lean c2f6a00d73d9b8d1ee749db16360c5e4c1c2328f6f6d19d497c6489d56036cfe
+'ChartMovie.Pasting.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.regular_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.smooth_substitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.chart_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.chart_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.identity_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.identity_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.source_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MarkedComparison.lean 32cd7f1e70cf2d02931af0c6e1cff0adf3bf0cd7a10134f9d7a47b84320d8569
+'marked_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Modules compiled 27
+Axiom reports checked 233 including 2 without any axioms
+replaying Bend
+replaying Clearance
+replaying Endpoints
+replaying Graph
+replaying Profile
+replaying Routing
+replaying FullTube
+replaying LocalMove
+replaying BendBridge
+replaying DiskBridge
+replaying Frame
+replaying Fusion
+replaying Round
+replaying Assembly
+replaying Labels
+replaying Taper
+replaying Additional
+replaying Collars
+replaying Movie
+replaying Glued
+replaying Certificate
+replaying FarTriples
+replaying Sleeves
+replaying Pasting
+replaying BadCoding
+replaying Seams
+replaying MarkedComparison
+replaying MarkedComparison with --fresh
+All requested checks passed.

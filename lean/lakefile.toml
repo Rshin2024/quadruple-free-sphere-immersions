@@ -1,0 +1,43 @@
+name = "markedComparison"
+version = "0.3.0"
+defaultTargets = ["MarkedComparison"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "MarkedComparison"
+roots = [
+  "Additional",
+  "Assembly",
+  "BadCoding",
+  "Bend",
+  "BendBridge",
+  "Certificate",
+  "Clearance",
+  "Collars",
+  "DiskBridge",
+  "Endpoints",
+  "FarTriples",
+  "Frame",
+  "FullTube",
+  "Fusion",
+  "Glued",
+  "Graph",
+  "Labels",
+  "LocalMove",
+  "MarkedComparison",
+  "Movie",
+  "Pasting",
+  "Profile",
+  "Round",
+  "Routing",
+  "Seams",
+  "Sleeves",
+  "Taper"
+]
