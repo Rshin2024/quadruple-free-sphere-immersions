@@ -1,0 +1,504 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+SphereEversion b914ed3c4c32d256747579d83a13342b0938fcd5
+Sources 167 including dependencies
+Compiled Clearance
+Compiled Graph
+Compiled Bend
+Compiled Endpoints
+Compiled SphereEversion.Notations
+Compiled Profile
+Compiled Routing
+Compiled SphereEversion.ToMathlib.Algebra.Ring.Periodic
+Compiled SphereEversion.ToMathlib.Analysis.Convex.Basic
+Compiled SphereEversion.ToMathlib.Analysis.CutOff
+Compiled SphereEversion.ToMathlib.Analysis.NormedSpace.Misc
+Compiled SphereEversion.ToMathlib.Analysis.InnerProductSpace.CrossProduct
+Compiled SphereEversion.ToMathlib.Data.Nat.Basic
+Compiled SphereEversion.ToMathlib.Analysis.NormedSpace.OperatorNorm.Prod
+Compiled SphereEversion.ToMathlib.Geometry.Manifold.Immersion
+Compiled SphereEversion.ToMathlib.Geometry.Manifold.Algebra.SmoothGerm
+Compiled SphereEversion.ToMathlib.Geometry.Manifold.IsManifold.ExtChartAt
+Compiled SphereEversion.ToMathlib.LinearAlgebra.Basic
+Compiled SphereEversion.ToMathlib.Geometry.Manifold.Metrizable
+Compiled SphereEversion.ToMathlib.Geometry.Manifold.VectorBundle.Misc
+Compiled SphereEversion.ToMathlib.LinearAlgebra.FiniteDimensional
+Compiled SphereEversion.ToMathlib.MeasureTheory.BorelSpace
+Compiled SphereEversion.ToMathlib.Topology.Algebra.Module
+Compiled SphereEversion.ToMathlib.SmoothBarycentric
+Compiled SphereEversion.ToMathlib.Topology.Paracompact
+Compiled SphereEversion.ToMathlib.Topology.Misc
+Compiled SphereEversion.ToMathlib.Topology.Path
+Compiled LocalMove
+Compiled SphereMaps
+Compiled FullTube
+Compiled SphereEversion.Indexing
+Compiled SphereEversion.Local.OneJet
+Compiled SphereEversion.ToMathlib.Partition
+Compiled SphereEversion.Local.DualPair
+Compiled SphereEversion.ToMathlib.Equivariant
+Compiled SphereEversion.ToMathlib.Analysis.Calculus
+Compiled TestPolynomial
+Compiled DiskBridge
+Compiled SmaleData
+Compiled SphereEversion.Global.OneJetBundle
+Compiled SmoothSpace
+Compiled Frame
+Compiled BendBridge
+Compiled SphereEversion.Global.SmoothEmbedding
+Compiled SphereEversion.InductiveConstructions
+Compiled SphereEversion.Local.Relation
+Compiled SphereEversion.ToMathlib.ExistsOfConvex
+Compiled SphereEversion.ToMathlib.Analysis.ContDiff
+Compiled TestLabels
+Compiled SphereEversion.ToMathlib.MeasureTheory.ParametricIntervalIntegral
+Compiled LiftLines
+Compiled OrthoVector
+Compiled Radial
+Compiled SpinCoordinates
+Compiled SphereOpen
+Compiled SphereEversion.Global.OneJetSec
+Compiled Fusion
+Compiled Round
+Compiled SphereEversion.Global.LocalisationData
+Compiled SphereEversion.Local.AmpleRelation
+Compiled TestEvents
+Compiled TestRays
+Compiled SphereEversion.ToMathlib.Analysis.InnerProductSpace.Rotation
+Compiled TestTriples
+Compiled LiftHemisphere
+Compiled SphereEversion.Loops.Basic
+Compiled OrthoCompletion
+Compiled OrthoQR
+Compiled SpherePath
+Compiled SpinPolynomial
+Compiled Assembly
+Compiled SphereEversion.Global.TwistOneJetSec
+Compiled Taper
+Compiled TestLoop
+Compiled Labels
+Compiled TestClearance
+Compiled SphereEversion.Global.Relation
+Compiled LiftCone
+Compiled SphereEversion.Local.Corrugation
+Compiled SphereEversion.Loops.DeltaMollifier
+Compiled OrthoSmooth
+Compiled SphereEversion.Loops.Surrounding
+Compiled Collars
+Compiled SpinProjection
+Compiled Movie
+Compiled TestSource
+Compiled Additional
+Compiled SphereEversion.Global.Localisation
+Compiled Lift
+Compiled SphereEversion.Global.ParametricityForFree
+Compiled Ortho
+Compiled SphereEversion.Loops.Reparametrization
+Compiled Glued
+Compiled TestNormals
+Compiled Spin
+Compiled Certificate
+Compiled SphereEversion.Loops.Exists
+Compiled FarTriples
+Compiled TestNeighborhood
+Compiled SpinField
+Compiled Pasting
+Compiled Sleeves
+Compiled SwitchCoordinates
+Compiled TestAccess
+Compiled SphereEversion.Local.HPrinciple
+Compiled BadCoding
+Compiled Seams
+Compiled SwitchAxial
+Compiled TestManifold
+Compiled SwitchRotation
+Compiled SphereEversion.Global.LocalizedConstruction
+Compiled EventInverse
+Compiled MarkedComparison
+Compiled SpherePasting
+Compiled TestFour
+Compiled SphereEversion.Global.Gromov
+Compiled EventIncrements
+Compiled SwitchShear
+Compiled EventNormal
+Compiled SphereEversion.Global.Immersion
+Compiled SwitchBounds
+Compiled EventExtension
+Compiled EventSheets
+Compiled TestTransverse
+Compiled SphereEversionBridge
+Compiled EventIsolation
+Compiled EventAmbient
+Compiled SwitchFinger
+Compiled EventPlanes
+Compiled EventCompact
+Compiled SmaleDeform
+Compiled SwitchSource
+Compiled SwitchSection
+Compiled EventOrientation
+Compiled EventCoverage
+Compiled SmaleLift
+Compiled SwitchExclusion
+Compiled EventCoding
+Compiled SmaleConnectivity
+Compiled SwitchMovie
+Compiled EventChart
+Compiled SwitchSupport
+Compiled EventRegion
+Compiled SphereCrossing
+Compiled TestPacket
+Compiled SwitchFrame
+Compiled SwitchTips
+Compiled EventChamber
+Compiled TestOrientation
+Compiled SphereEvents
+Compiled SwitchSigns
+Compiled TestChart
+Compiled SphereReverse
+Compiled SwitchBubble
+Compiled SwitchNormal
+Compiled TestPasting
+Compiled SphereStatement
+Compiled SwitchCount
+Compiled TestSpheres
+Compiled SwitchWall
+Compiled SwitchOutside
+Compiled SwitchPaste
+Compiled SwitchSphere
+Compiled SwitchCores
+Compiled Switch
+Compiled SwitchRealized
+Compiled SphereProgress
+'MarkedAdditional.plane_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.labelled_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.labelled_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.axis_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.ray_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.far_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.two_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.agreement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.both_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.proper_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.improper_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.same_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.actual_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.tip_hemi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.bubble_hemi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.radial_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedAdditional.far_germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.no_quadruple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.BadCoding.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.BadCoding.discontinuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.BadCoding.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.remainder_of_acceleration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.Bend.strict_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.Bend.normal_disks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.Bend.stationary_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.Step.tube_avoids_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBend.improved_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.axis_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.exterior_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.enlarged_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.tube_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.rear_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.moving_clearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.elbow_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.elbow_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.bending_avoids_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.section_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.no_common_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.move_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.move_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.shift_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.carry_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.Shorten.carry_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.terminal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.terminal_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.port_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.port_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.terminal_off_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.terminal_arms_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.premature_enclosure_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedBendBridge.tube_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.RegularSheet.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.local_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.exists_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedClearance.no_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedClearance.meridian_misses_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.bend_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_shorten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.retained_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.retained_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.retained_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.deformation_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.endpoint_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.endpoint_eight_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.endpoint_not_eight_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.standardCut_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.extend_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.relation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.fixed_near_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.no_four_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedDisks.Family.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.quadruple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.terminal_loci' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.eight_after_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.tips_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.pair_bubble_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.tip_bubble_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.both_matching_parities' does not depend on any axioms
+'MarkedTips.Exterior.ball_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.Exterior.endpoint_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.Exterior.surface_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTips.Exterior.Radial.sleeves_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.ambient_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.Model.physical_tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.SourceEvent.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.Model.equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.SourceEvent.comparison_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.Covered.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.Covered.local_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.quadruples_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.SourceEvent.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.uniform_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.increments_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.increments_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.smooth_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.SourceEvent.define_and_isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.simultaneous_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.choose_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.NormalForm.unit_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.model_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.Model.triples_in_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Crossing.defining_functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.full_terminal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.exterior_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.far_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.full_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.initial_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.initial_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.far_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.far_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.initial_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.far_by_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.inner_by_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.terminal_by_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.full_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.explicit_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.common_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.frame_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.frame_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.frame_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.lift_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.lift_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.inner_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.outer_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.initial_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.chart_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.chart_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedFrame.chart_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntireStem.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntireStem.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntireStem.misses_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourDisk.bending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourDisk.pulling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourDisk.concrete_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.no_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.eight_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.entire_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.entire_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.entire_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedGraph.triple_iff_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedGraph.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedGraph.no_other_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedGraph.bubble_misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.count_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.diagonal_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.normal_at_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.signed_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.changed_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.fourth_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.side_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.side_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.initial_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.clean_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedLabels.twelve_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Lifting.common_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Lifting.along_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Lifting.lift_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedFoot.no_four_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'marked_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.time_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.fourth_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.stage_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.inner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.to_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.rechart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.Regular.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.movie_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.graph_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.RoundEnd.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.blended_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.graph_to_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedProfile.Pinch.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.radialD_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.annihilates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.radialD_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.radialD_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.Sizes.elbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.fourth_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.localTip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.localBubble_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.fourth_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.four_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedRound.eight_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.Compatible.all_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.Compatible.four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.Compatible.restrict' does not depend on any axioms
+'Routing.Compatible.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.uniform_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.ChartsNear.of_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.normal_derivative_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.immersed_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.normal_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.ChartsNear.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.uniform_tubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.uniform_tapers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.SliceTest.fixed_time_charts_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Routing.SliceTest.no_joint_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.regular_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.smooth_substitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.chart_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.chart_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.identity_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.identity_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Pasting.source_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.cut_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.station_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.retained_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.added_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.complete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.disks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.port_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.annulus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.unique_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.port_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.port_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.core_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.core_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChartMovie.Sleeves.four_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.tangent_deformation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.to_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.smale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.connected_immersion_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.FieldPath.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.regular_from_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.rotate_to_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.deform_to_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.slices_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Ordinary.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.detour_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.TransverseOn.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.chain_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.count_insertions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.unrestricted_eversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.outward_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.inward_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Joined.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.regular_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.classes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.open_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.smooth_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.replacement_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.crossing_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.near_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.path_iff_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.componentEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.smale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.connected_immersion_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.path_iff_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.open_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.event_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallSwitch.change_of_chamber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.ordered_replacements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Ordinary.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.event_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.card_of_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.pick_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.pick_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_unit_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.spin_field_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallSwitch.local_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallSwitch.change_of_chamber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WallSwitch.Wall.sphere_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.choose_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.homeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.circle_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.cylinder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.scale_rear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.radius_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.radius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.full_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.movie_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.patch_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.taper_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.Window.source_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.small_tip_alone_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedTaper.cylinder_bound_on_cap_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.ordered_replacements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.ordered_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.AuxiliaryChart.substitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.stopping_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.larger_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.Ready.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.TripleChart.points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.TripleChart.far_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestSpheres.far_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+115 project modules checked, plus 52 SphereEversion modules.
+318 distinct declarations with audited axiom reports.
+replaying SphereProgress with --fresh
+All requested checks passed.

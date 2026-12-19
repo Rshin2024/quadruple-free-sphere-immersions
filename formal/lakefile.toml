@@ -1,0 +1,113 @@
+name = "sphereClasses"
+version = "0.1.0"
+defaultTargets = ["SphereProgress"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[require]]
+name = "SphereEversion"
+git = "https://github.com/leanprover-community/sphere-eversion.git"
+rev = "b914ed3c4c32d256747579d83a13342b0938fcd5"
+
+[[require]]
+name = "markedComparison"
+path = "../lean"
+
+[[lean_lib]]
+name = "SphereProgress"
+roots = [
+  "EventAmbient",
+  "EventChamber",
+  "EventChart",
+  "EventCoding",
+  "EventCompact",
+  "EventCoverage",
+  "EventExtension",
+  "EventIncrements",
+  "EventInverse",
+  "EventIsolation",
+  "EventNormal",
+  "EventOrientation",
+  "EventPlanes",
+  "EventRegion",
+  "EventSheets",
+  "Lift",
+  "LiftCone",
+  "LiftHemisphere",
+  "LiftLines",
+  "Ortho",
+  "OrthoCompletion",
+  "OrthoQR",
+  "OrthoSmooth",
+  "OrthoVector",
+  "Radial",
+  "SmaleConnectivity",
+  "SmaleData",
+  "SmaleDeform",
+  "SmaleLift",
+  "SmoothSpace",
+  "SphereCrossing",
+  "SphereEvents",
+  "SphereEversionBridge",
+  "SphereMaps",
+  "SphereOpen",
+  "SpherePasting",
+  "SpherePath",
+  "SphereProgress",
+  "SphereReverse",
+  "SphereStatement",
+  "Spin",
+  "SpinCoordinates",
+  "SpinField",
+  "SpinPolynomial",
+  "SpinProjection",
+  "Switch",
+  "SwitchAxial",
+  "SwitchBounds",
+  "SwitchBubble",
+  "SwitchCoordinates",
+  "SwitchCores",
+  "SwitchCount",
+  "SwitchExclusion",
+  "SwitchFinger",
+  "SwitchFrame",
+  "SwitchMovie",
+  "SwitchNormal",
+  "SwitchOutside",
+  "SwitchPaste",
+  "SwitchRealized",
+  "SwitchRotation",
+  "SwitchSection",
+  "SwitchShear",
+  "SwitchSigns",
+  "SwitchSource",
+  "SwitchSphere",
+  "SwitchSupport",
+  "SwitchTips",
+  "SwitchWall",
+  "TestAccess",
+  "TestChart",
+  "TestClearance",
+  "TestEvents",
+  "TestFour",
+  "TestLabels",
+  "TestLoop",
+  "TestManifold",
+  "TestNeighborhood",
+  "TestNormals",
+  "TestOrientation",
+  "TestPacket",
+  "TestPasting",
+  "TestPolynomial",
+  "TestRays",
+  "TestSource",
+  "TestSpheres",
+  "TestTransverse",
+  "TestTriples"
+]

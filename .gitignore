@@ -21,3 +21,4 @@ __pycache__/
 *.ilean
 *.ir
 build/
+!formal/verification.log
