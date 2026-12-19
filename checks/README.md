@@ -6,7 +6,13 @@ The three Python scripts use exact integer, rational or quadratic arithmetic. Ru
 - `check_signs.py` computes eligible omissions in the four-sphere test, then checks the orders and signs in the five-sphere test. It uses a small rectangular circuit instead of the circle in Section 8. The two circuits give the same crossing counts.
 - `audit_checks.py` checks identities and the alternative argument in the archived review. Its designations A1, B2 and B3 refer to [these notes](../archive/v3/notes.pdf).
 
-## What the additional Lean check assumes
+## Statement check
+
+[Statement.lean](Statement.lean) imports the complete formal proof and gives two further theorems whose statements use no project-specific notions of admissibility or homotopy. The sphere is a metric unit sphere, immersivity is expressed with the manifold differential, and quadruple freeness is a disjunction of the six possible equalities among four points with the same image. The condition on the deformation is tested on the closed interval. Smooth retiming proves equivalence with the all-real convention of the main development.
+
+Run `make prepare-lean` and then `make check-statement` in the repository root. This checks the two conversions against the compiled project, prints the axiom reports, and replays the statement module together with its imports in a fresh Lean kernel. See the [standalone replay log](../verification/statement.log).
+
+## Assumptions of the separate algebra check
 
 [Relations.lean](Relations.lean) is separate from the real-variable development in [lean](../lean/). It imports only the Lean standard library. The two main implications are conditional.
 

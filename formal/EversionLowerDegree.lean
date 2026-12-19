@@ -123,4 +123,3 @@ theorem signed_boundary (e : (Z × ℝ) ≃L[ℝ] E) (ho : IsOpen U)
 end SphereQ.Boundary
 end
 #print axioms SphereQ.Boundary.signed_boundary
-

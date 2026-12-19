@@ -1,34 +1,18 @@
-import MarkedComparison
-import SphereStatement
-import SmaleConnectivity
+import MainTheorem
+import FingerScale
+import Relative
 import SpinField
-import SwitchRealized
-import TestSpheres
-import EventChamber
-import SphereMinimum
-import RouteRelative
-import Tube
-import MountSigned
-import Access
-import PlaceAngles
-import Room
-import Sleeve
-import Relation
-import Pass
-import DescentData
-import QuestionOneSix
-import Lobes
-import Morin
-import EversionLowerDegree
-import Seidel
+import MarkedComparison
+import EversionTraceRegular
 
 /-!
 # Quadruple-free regular homotopy of immersed spheres
 
-The classification is proved in SphereClassification.lean. The
-Euclidean statement in Seidel.lean unfolds the fiber bound and the
-regular homotopy relation. QuestionOneEight.lean identifies the
-particular circular two-lobed spheres and their deformation.
+MainTheorem.lean collects the theorem and corollary of the manuscript.
+Seidel.lean is the Euclidean formulation. FingerMarked.lean and
+Relative.lean contain the supplementary marked-triple and relative
+boundary arguments. The last import also checks a separate set of
+transversality calculations for the double locus.
 -/
 #print axioms SphereQ.smale
 #print axioms SphereQ.connected_immersion_space
@@ -86,3 +70,26 @@ particular circular two-lobed spheres and their deformation.
 #print axioms SphereQ.classification
 #print axioms SphereQ.Seidel.question_1_8
 #print axioms SphereQ.Seidel.classification
+#print axioms SphereQ.theorem_1_1
+#print axioms SphereQ.corollary_1_2
+#print axioms SphereQ.embedding_endpoint
+#print axioms SphereQ.Seidel.deforms_to_embedding
+#print axioms SphereQ.Seidel.round_no_third
+#print axioms SphereQ.Seidel.round_not_outward
+#print axioms SphereQ.Seidel.ordinary_parity
+#print axioms SphereQ.FullGP.general_position
+#print axioms SphereQ.FullGP.counts_eq
+#print axioms SphereQ.FullGP.sharp_count
+#print axioms SphereQ.FullGP.Generic.normal_form
+#print axioms SphereQ.one_ordinary_with_lower_loci
+#print axioms SphereQ.Finger.Core.prepare
+#print axioms SphereQ.Finger.Data.local_passage
+#print axioms SphereQ.Finger.marked
+#print axioms SphereQ.Finger.pointed_marked
+#print axioms SphereQ.Finger.all_insertions
+#print axioms SphereQ.Finger.changes_class
+#print axioms SphereQ.Finger.event_bubble_radial
+#print axioms SphereQ.Relative.Prescribed.invariant
+#print axioms SphereQ.Relative.Model.image_obstruction
+#print axioms SphereQ.Relative.Model.swap_delta
+#print axioms SphereQ.Relative.Cycle.both_directions

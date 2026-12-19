@@ -94,4 +94,3 @@ theorem adjust_near : ∀ᶠ d : Coefficients in 𝓝 0, Deformation F G (adjust
 end SphereQ.Parity.Variation
 end
 #print axioms SphereQ.Parity.Variation.adjust_near
-

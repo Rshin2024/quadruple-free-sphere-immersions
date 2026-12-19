@@ -87,4 +87,3 @@ theorem separated_ends {F G : Movie} {H : Sheet} {d : Coefficients} (hd : Deform
 end SphereQ.Parity.Variation
 end
 #print axioms SphereQ.Parity.Variation.distinguishes_ae
-

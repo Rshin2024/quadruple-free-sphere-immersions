@@ -1,0 +1,8 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+SphereEversion b914ed3c4c32d256747579d83a13342b0938fcd5
+a5099f5b871862b3636a7ba7a8227f34cc0ab02f609d8903f74c9597526f86d0  ../checks/Statement.lean
+'StatementCheck.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StatementCheck.embedding_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Statement with --fresh
+replaying Statement

@@ -19,38 +19,88 @@ LOCAL = ROOT.parent / 'lean'
 MATHLIB = '0df444a360eaa60ab8c11dca51a86af692955474'
 EVERSION = 'b914ed3c4c32d256747579d83a13342b0938fcd5'
 STANDARD = {'propext', 'Classical.choice', 'Quot.sound'}
-REQUIRED = {'SphereQ.smale', 'SphereQ.cross', 'SphereQ.event_chain',
-            'SphereQ.path_iff_regular', 'SphereQ.open_admissible',
-            'WallSwitch.change_of_chamber', 'TestSpheres.ordered_replacements',
-            'SphereQ.target_iff', 'marked_comparison', 'SphereQ.relative_general_position',
-            'SphereQ.insertion_chain_connected', 'SphereQ.Access.generic_in_class',
-            'SphereQ.Route.route', 'SphereQ.Tubes.synthesis', 'Mount.Window.four_cross',
-            'Mount.Window.five_cross', 'SphereQ.classification_of', 'SphereQ.placement_connected',
-            'SphereQ.Convert.crossing_kit', 'SphereQ.Attachments.Sized.identify',
-            'SphereQ.Attachments.Sweep.transport', 'SphereQ.Attachments.align',
-            'SphereQ.Attachments.Pass.both_sides', 'SphereQ.Rooms.connect',
-            'SphereQ.Sleeves.Input.build', 'SphereQ.Insertion.collapse',
-            'SphereQ.Attachments.normalized_transport', 'SphereQ.pointed_uniqueness',
-            'SphereQ.cancellation', 'SphereQ.component_surjection', 'SphereQ.no_more_than_two',
-            'SphereQ.Seidel.question_1_6', 'SphereQ.even_join', 'SphereQ.sharp_count',
-            'SphereQ.classification_iff_separation', 'SphereQ.Lobes.seidel',
-            'SphereQ.Lobes.Round.component_eq', 'SphereQ.Lobes.Round.oriented',
-            'SphereQ.Boundary.signed_boundary', 'SphereQ.Morin.eversion',
-            'SphereQ.Morin.reduce_separation',
-            'SphereQ.Loops.square_parity',
-            'SphereQ.Loops.pulse_induction',
-            'SphereQ.loop_even',
-            'SphereQ.one_crossing_eversion',
-            'SphereQ.separation',
-            'SphereQ.every_eversion',
-            'SphereQ.two_classes',
-            'SphereQ.exactly_two',
-            'SphereQ.component_count',
-            'SphereQ.distinct_components',
-            'SphereQ.parity',
-            'SphereQ.classification',
-            'SphereQ.Seidel.question_1_8',
-            'SphereQ.Seidel.classification'}
+REQUIRED = {
+    'Mount.Window.five_cross',
+    'Mount.Window.four_cross',
+    'SphereQ.Access.generic_in_class',
+    'SphereQ.Attachments.Pass.both_sides',
+    'SphereQ.Attachments.Sized.identify',
+    'SphereQ.Attachments.Sweep.transport',
+    'SphereQ.Attachments.align',
+    'SphereQ.Attachments.normalized_transport',
+    'SphereQ.Boundary.signed_boundary',
+    'SphereQ.Convert.crossing_kit',
+    'SphereQ.Finger.Core.prepare',
+    'SphereQ.Finger.Data.local_passage',
+    'SphereQ.Finger.all_insertions',
+    'SphereQ.Finger.changes_class',
+    'SphereQ.Finger.event_bubble_radial',
+    'SphereQ.Finger.marked',
+    'SphereQ.Finger.pointed_marked',
+    'SphereQ.FullGP.Generic.normal_form',
+    'SphereQ.FullGP.counts_eq',
+    'SphereQ.FullGP.general_position',
+    'SphereQ.FullGP.sharp_count',
+    'SphereQ.Insertion.collapse',
+    'SphereQ.Lobes.Round.component_eq',
+    'SphereQ.Lobes.Round.oriented',
+    'SphereQ.Lobes.seidel',
+    'SphereQ.Loops.pulse_induction',
+    'SphereQ.Loops.square_parity',
+    'SphereQ.Morin.eversion',
+    'SphereQ.Morin.reduce_separation',
+    'SphereQ.Relative.Cycle.both_directions',
+    'SphereQ.Relative.Model.image_obstruction',
+    'SphereQ.Relative.Model.swap_delta',
+    'SphereQ.Relative.Prescribed.invariant',
+    'SphereQ.Rooms.connect',
+    'SphereQ.Route.route',
+    'SphereQ.Seidel.classification',
+    'SphereQ.Seidel.deforms_to_embedding',
+    'SphereQ.Seidel.ordinary_parity',
+    'SphereQ.Seidel.question_1_6',
+    'SphereQ.Seidel.question_1_8',
+    'SphereQ.Seidel.round_no_third',
+    'SphereQ.Seidel.round_not_outward',
+    'SphereQ.Sleeves.Input.build',
+    'SphereQ.Tubes.synthesis',
+    'SphereQ.cancellation',
+    'SphereQ.classification',
+    'SphereQ.classification_iff_separation',
+    'SphereQ.classification_of',
+    'SphereQ.component_count',
+    'SphereQ.component_surjection',
+    'SphereQ.connected_immersion_space',
+    'SphereQ.corollary_1_2',
+    'SphereQ.cross',
+    'SphereQ.distinct_components',
+    'SphereQ.embedding_endpoint',
+    'SphereQ.even_join',
+    'SphereQ.event_chain',
+    'SphereQ.every_eversion',
+    'SphereQ.exactly_two',
+    'SphereQ.insertion_chain_connected',
+    'SphereQ.loop_even',
+    'SphereQ.no_more_than_two',
+    'SphereQ.one_crossing_eversion',
+    'SphereQ.one_ordinary_with_lower_loci',
+    'SphereQ.open_admissible',
+    'SphereQ.parity',
+    'SphereQ.path_iff_regular',
+    'SphereQ.placement_connected',
+    'SphereQ.pointed_uniqueness',
+    'SphereQ.relative_general_position',
+    'SphereQ.separation',
+    'SphereQ.sharp_count',
+    'SphereQ.smale',
+    'SphereQ.target_iff',
+    'SphereQ.theorem_1_1',
+    'SphereQ.two_classes',
+    'TestSpheres.existence',
+    'TestSpheres.ordered_replacements',
+    'WallSwitch.change_of_chamber',
+    'marked_comparison',
+}
 
 
 def checked(cmd, cwd, env=None):
@@ -82,6 +132,9 @@ def manifest(folder):
         files[p.stem] = p
     if not files:
         raise SystemExit('No modules in inventory')
+    extra = {p.stem for p in folder.glob('*.lean')} - files.keys()
+    if extra:
+        raise SystemExit(f"Unlisted source modules in {folder.name}: {sorted(extra)}")
     return files
 
 
@@ -130,6 +183,8 @@ def check_all():
     parser.add_argument('--fresh',action='store_true',
                         help='Replay the safe nonpartial declarations in a fresh Lean kernel')
     args = parser.parse_args()
+    if args.jobs < 1:
+        parser.error('--jobs must be positive')
     env = os.environ.copy()
     lean = shutil.which('lean')
     if not lean:
@@ -145,8 +200,13 @@ def check_all():
     print(toolchain)
     print('Mathlib', check_rev(next(iter(math)),MATHLIB))
     print('SphereEversion', check_rev(ev,EVERSION))
+    inventories = [d/'sources.sha256' for d in (ROOT, LOCAL)]
+    snapshots = [f.read_bytes() for f in inventories]
     files,deps = graph(ev)
     print('Sources',len(files),'including dependencies',flush=True)
+    for directory in (LOCAL,ROOT):
+        digest = hashlib.sha256((directory/'sources.sha256').read_bytes()).hexdigest()
+        print(f"Inventory {directory.name}/sources.sha256 {digest}",flush=True)
     done, audited = set(), set()
     ev_modules = {m for m in files if m.startswith('SphereEversion.')}
     with tempfile.TemporaryDirectory(prefix='sphere-proof-') as work:
@@ -195,6 +255,12 @@ def check_all():
         print(len(audited),'distinct declarations with audited axiom reports.',flush=True)
         if args.fresh:
             print(checked(['leanchecker','-v','--fresh','SphereProgress'],ROOT,env).rstrip())
+    # Detect edits during a long build, including changes to either inventory.
+    current,current_deps = graph(ev)
+    if current != files or current_deps != deps:
+        raise RuntimeError('Module inventory or dependency graph changed during verification.')
+    if snapshots != [f.read_bytes() for f in inventories]:
+        raise RuntimeError('Source hashes changed during verification.')
     print('All requested checks passed.')
 
 

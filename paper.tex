@@ -172,8 +172,13 @@ map is assumed.
 \subsection{General position}
 Unless a time interval is specified we use \(I=[0,1]\).
 A sheet always has a specified source neighborhood, even if several
-sheets agree on a subset of their images. We use the following consequences
-of transversality. For the general theorems see \cite[Chapters~2, 3 and 8]{Hirsch}.
+sheets agree on a subset of their images. A generic immersion has
+transverse double and triple loci and no quadruple points. For the
+event count, genericity of a homotopy means transversality of the
+ordered coincidence equations and the two conclusions of
+Lemma~\ref{lem:generalposition} below. We need no normal form for
+a tangency away from a quadruple event. We use the following
+consequences of transversality. For the general theorems see \cite[Chapters~2, 3 and 8]{Hirsch}.
 The local strata for immersed spheres are also described in
 \cite[Section~2]{Seidel}.
 
@@ -390,8 +395,10 @@ fingers are attached. An axis means the center curve of a tube. We
 allow a finite collection of disjoint smoothly moving closed round balls
 missing the background. Inside them the motions of the terminal disks
 are given, including straight radial cylinders through separate entry
-circles on the boundary. Each such circle has a two-sided neighborhood
-in which only the assigned cylinder occurs. We use the term \emph{port}
+circles on the boundary. On each boundary sphere the smaller closed
+caps bounded by these circles are pairwise disjoint. In particular
+the radial axes have distinct cut points. Each circle has a two-sided
+neighborhood in which only the assigned cylinder occurs. We use the term \emph{port}
 for this prescribed end of the tube. Its angular coordinate is free.
 The prescribed terminal disks may intersect, subject to the multiplicity
 bound.
@@ -568,8 +575,10 @@ Section~\ref{sec:prelim} finish the proof.
 \begin{lemma}[Withdrawal]\label{lem:retract}
 A single terminal sphere in an otherwise empty ball can be removed
 by a \(Q\)-free regular homotopy along its embedded axis, provided the
-axis avoids the remaining triples, the other tubes and the excluded
-point, with sufficiently thin solid neighborhoods.
+axis avoids the remaining triples and the other tubes, with
+sufficiently thin solid neighborhoods. In the pointed case the
+entire closed terminal ball and the solid tube must miss the
+excluded point.
 \end{lemma}
 
 \begin{proof}
@@ -1271,7 +1280,11 @@ negative.
   }
   \draw[->] (0,0)--(.57,0);
   \fill (0,0) circle (1.3pt);
-  \node[above right,inner sep=2pt] at (.04,0) {\(\scriptstyle p_s\)};
+  \ifdim\s pt<0pt
+   \node[above left,inner sep=2pt] at (-.05,.04) {\(\scriptstyle p_s\)};
+  \else
+   \node[above right,inner sep=2pt] at (.05,.04) {\(\scriptstyle p_s\)};
+  \fi
  \end{scope}
  \node at (0,-1.67) {\(\lab\)};
  \end{scope}
@@ -2186,6 +2199,11 @@ is even. Replace the initial segment by a quadruple-free homotopy and
 splice it to the given one with a smooth clock that is the identity
 near the last event. This proves \texttt{sharp\_count} with ordinary
 quadruple events and no genericity required at lower multiplicities.
+For generic endpoints, a small relative perturbation makes the
+ordered double and triple loci transverse as well. Persistence at
+the isolated quadruple events and compactness off their neighborhoods
+preserve their count. The strengthened minimum is
+\texttt{FullGP.sharp\_count}.
 
 \subsection{A parity computation for loops}
 The lower bound in Section~\ref{sec:conclusion} uses the eversion
@@ -2289,6 +2307,71 @@ Cancellation gives the inward class. The declarations
 \texttt{Lobes.Round.inward\_class} and
 \texttt{Lobes.TwoTurns.inward\_class} specify the profiles covered
 by this calculation.
+
+\subsection{Marked triples and prescribed rims}
+The formal development also gives another proof of extraction in
+the smooth solid tube model. Use coordinates \((q,v)\in\R\times\R^2\)
+in which the center of the bubble is \((0,0)\), the pole is \((-A,0)\)
+and increasing \(q\) points towards the foot. The initial chart is
+rigid on the reserved ball. Require injectivity and full rank on the
+union of this ball, the thin solid cylinder and the attaching disk.
+The only old triple value met by this union is the marked one.
+For a prescribed embedded framed axis meeting these conditions along
+its core, the local inverse theorem and compactness give the required
+neighborhoods at small scales. This is the content of
+\texttt{Finger.Core.prepare}.
+
+Take \(h>0\) with \(4h\le A\) and \(A+8h<R\).
+On \(q\le 4h\) use the affine function
+\[
+       E(q)=h+\frac{h(q+A)}{A+8h}.
+\]
+On \([4h,8h]\) interpolate smoothly from this formula to the identity
+by an increasing cutoff, then keep the identity. The affine expression
+is below the identity throughout the transition, so \(E'>0\).
+The straight interpolation from \(q\) to \(E(q)\) moves the pole
+through the marked point once. Its clock can be chosen with positive
+speed at that instant. This move changes only the fourth disk.
+
+The three old traces have a common vertical tangent line. The
+velocity of the moving pole has a nonzero axial component, so all
+four traces are transverse. This argument works even when a spatial
+triple of normals is dependent. A small change of the time coordinate
+makes the crossing ordinary, fixes all stationary material, and leaves
+the four preimages unchanged. Apply the local comparison in any of
+the eight octants. Returning to the unmodified outgoing background,
+one can shrink the cap and the source cut together and then flatten
+the small disk. Indeed \(E(q)>0\) for \(q\ge -A\), and the final
+flattening takes place within the thickness of the original solid
+tube. The marked value is missed by this disk throughout withdrawal.
+This gives uniform clearance for a center in the selected octant.
+The two steps are recorded in \texttt{Finger.marked} and
+\texttt{Finger.pointed\_marked}.
+
+For the relative obstruction, one can replace the degree of a capped
+disk in Lemma~\ref{lem:weight} by a signed path count. Choose a
+reference point just inside the negative boundary cap, clear of
+disk four throughout the motion. For each endpoint triple choose
+a path in the ball from the triple to that reference point. It can
+avoid the fourth disk on the negative side and cross it exactly once
+from the positive side. The endpoint triples are finite, so use
+disjoint cutoffs and convex interpolation in the ball to extend
+these path choices.
+
+Write \(f_i(t,p_i)\) for the disks, and \(\gamma\) for the path
+starting at \(f_3(t,p_3)\), with path parameter \(r\). Count the
+boundary roots of the nine equations
+\[
+       f_1-f_3=0,\qquad f_2-f_3=0,\qquad f_4-\gamma(r)=0
+\]
+in the ten variables \((p_1,p_2,p_3,p_4,t,r)\).
+There are no roots at \(r=0\) by the fourfold exclusion, nor at
+\(r=1\) by the choice of reference point. Properness excludes the
+spatial rims. At each time end the determinant factors, up to a fixed
+orientation convention, into the triple determinant and the signed
+path intersection. Thus the two time faces give opposite copies of
+the weight in \eqref{eq:weight}. This proves its invariance and yields
+the obstruction for the exchanged tips.
 
 The source and verification instructions accompany the manuscript.
 The file \texttt{Seidel.lean} gives the Euclidean classification,

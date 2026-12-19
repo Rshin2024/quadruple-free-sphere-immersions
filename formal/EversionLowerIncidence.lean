@@ -138,4 +138,3 @@ theorem onto (hd : Deformation F G H) (hr : z ∈ region)
 end SphereQ.Parity.Variation
 end
 #print axioms SphereQ.Parity.Variation.onto
-

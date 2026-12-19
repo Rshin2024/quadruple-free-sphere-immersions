@@ -1,10 +1,12 @@
 # Smooth sphere immersions in Lean
 
-**The classification is proved in Lean.** [Seidel.classification](Seidel.lean) states the result in Euclidean coordinates. It gives each smooth immersion with every fiber of extended cardinality below four a unique choice between the inclusion and the antipodal map. The witnessing regular homotopy is jointly smooth, with all fibers remaining below four.
+**The classification is proved in Lean.** Start with [MainTheorem.lean](MainTheorem.lean) for the statements of Theorem 1.1 and Corollary 1.2. [Seidel.classification](Seidel.lean) states the result in Euclidean coordinates. It gives each smooth immersion with every fiber of extended cardinality below four a unique choice between the inclusion and the antipodal map. The witnessing regular homotopy is jointly smooth, with all fibers remaining below four.
 
 [SphereClassification.lean](SphereClassification.lean) contains the complete path-component count, the distinction between the two embeddings, the parity criterion, and the eversion obstruction. [SphereUpper.lean](SphereUpper.lean) proves the upper bound without the obstruction. This separation makes it possible to inspect the proof of [Question 1.6](https://arxiv.org/pdf/2506.21130#page=3) independently.
 
-For [Question 1.8](https://arxiv.org/pdf/2506.21130#page=4), the classification already gives a homotopy to an embedding. The more specific [QuestionOneEight.lean](QuestionOneEight.lean) identifies the inward endpoint for smooth realizations by exact unit circular lobes with a narrow bridge. [Lobes.lean](Lobes.lean) includes the coorientation, absence of a third preimage, the double circle and a class of asymmetric profiles. The identification of arbitrary drawings by planar graph isotopy in the manuscript is separate.
+For [Question 1.8](https://arxiv.org/pdf/2506.21130#page=4), the [general statement](SeidelCorollaries.lean) gives a homotopy to an embedding for every admissible map. The more specific [QuestionOneEight.lean](QuestionOneEight.lean) identifies the inward endpoint for smooth realizations by exact unit circular lobes with a narrow bridge. [Lobes.lean](Lobes.lean) includes the coorientation, absence of a third preimage, the double circle and a class of asymmetric profiles. The identification of arbitrary drawings by planar graph isotopy in the manuscript is separate.
+
+A [short statement check](../checks/Statement.lean) spells out the hypotheses without using the project’s definitions. In particular, it forbids four distinct preimages by listing the six ways that a pair can agree.
 
 ## Reading the code
 
@@ -33,19 +35,32 @@ For [Question 1.8](https://arxiv.org/pdf/2506.21130#page=4), the classification 
 | [Loop](Loop.lean), [Pulse](Pulse.lean) | A deformation of the tangent maps, a quaternion lift, decomposition at negative real values and the relative parametric immersion theorem give an even representative for each based loop. |
 | [Morin](Morin.lean) | The explicit symmetric crossing produces an eversion with one event. A free eversion would therefore contradict the based-loop count. |
 | [SphereClassification](SphereClassification.lean) | The two bounds give the full classification and both directions of the parity criterion. |
+| [FullGP](FullGP.lean), [FullGPLocus](FullGPLocus.lean) | A further perturbation preserves the count and makes the ordered pair and triple loci transverse. For generic endpoints the loci admit smooth local coordinates with the prescribed boundary behavior. |
+| [FingerMarked](FingerMarked.lean), [FingerScale](FingerScale.lean) | An arbitrary exit direction at a marked triple gives an extraction in each chosen octant, with a fixed exterior and the original radial sign. The solid model and the source identification are explicit. |
+| [RelativeDisks](RelativeDisks.lean), [RelativeUnparametrized](RelativeUnparametrized.lean), [RelativeCycles](RelativeCycles.lean) | A signed boundary count proves invariance for the moving rims. Exchanging two tips forces a fourfold point. Both cyclic assignments are realized. |
 
-The Lean predicate `TransverseOn` controls quadruple events. It allows nongeneric double and triple tangencies elsewhere. The minimum statement uses exactly that definition. The [earlier abstract calculation](../checks/Relations.lean) is separate from the proof of the upper bound.
+The predicate `TransverseOn` controls quadruple events, allowing tangencies elsewhere. The stronger predicate [FullGP.Generic](FullGPData.lean) imposes transversality on all three ordered multiple loci. Their achievable counts agree for generic endpoints. The [earlier abstract calculation](../checks/Relations.lean) is separate from the proof of the upper bound.
 
 ## Verification
 
 Use Lean 4.33.1, Python 3.9 or newer and Git. The [Lake configuration](lakefile.toml) pins Mathlib and the [Sphere Eversion project](https://github.com/leanprover-community/sphere-eversion/tree/b914ed3c4c32d256747579d83a13342b0938fcd5). We use that project's proof of the parametric h-principle for immersions. Our compiler and Mathlib pins apply to all modules.
 
-From this directory, with the pinned Mathlib and its dependencies built on `LEAN_PATH`, run
+From this directory in a clean checkout, run
+
+```sh
+lake update
+lake exe cache get
+lake env python3 -B verify.py --fresh
+```
+
+For a conventional incremental build use `lake build SphereProgress`. The source verifier always uses an empty temporary object directory. Its default parallelism is two modules, adjustable with `--jobs N`.
+
+If the pinned Mathlib and its dependencies are already on `LEAN_PATH`, the equivalent command is
 
 ```sh
 python3 verify.py --eversion /absolute/path/to/sphere-eversion --fresh
 ```
 
-The last path is a clean Git checkout of the pinned revision. To use Lake for the dependencies, run `lake update`, `lake exe cache get` and `lake env python3 verify.py --fresh` here. A clean checkout can also use the [local project's Mathlib environment](../lean/README.md) with an explicit path to Sphere Eversion.
+The last path is a clean Git checkout of the pinned revision. A clean checkout can also use the [local project's Mathlib environment](../lean/README.md) with an explicit path to Sphere Eversion.
 
-The verifier checks both source inventories, the dependency commits and the compiler version. It compiles the imported source modules into a new temporary directory, treats warnings in project files as errors, checks all requested axiom reports against `propext`, `Classical.choice` and `Quot.sound`, and with `--fresh` runs Lean's kernel replay on the aggregate import. The [build record](verification.log) lists the audited declarations. A successful run checks the stated Lean theorems. It does not certify any unformalized step of the manuscript.
+The verifier checks both source inventories, the dependency commits and the compiler version. It compiles the imported source modules into a new temporary directory, treats warnings in project files as errors, checks all requested axiom reports against `propext`, `Classical.choice` and `Quot.sound`, and with `--fresh` runs Lean's kernel replay on the aggregate import. The [build record](verification.log) lists the audited declarations. The replay uses Lean’s own kernel. A successful run checks the stated Lean theorems. It does not certify any unformalized step of the manuscript.

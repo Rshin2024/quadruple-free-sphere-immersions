@@ -131,4 +131,3 @@ theorem perturbation : Perturbation := by
 end SphereQ.Parity
 end
 #print axioms SphereQ.Parity.perturbation
-
