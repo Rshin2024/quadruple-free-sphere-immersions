@@ -9,14 +9,22 @@ import SphereMinimum
 import RouteRelative
 import Tube
 import MountSigned
-import AccessGeneric
+import Access
+import PlaceAngles
+import Room
+import Sleeve
+import Relation
+import Pass
+import DescentData
+import QuestionOneSix
 
 /-!
-# Global formalization of sphere immersions
+# Quadruple-free sphere immersions
 
-This entry point ties together the verified constructions. The target is
-SphereQ.TwoPathComponents. The equivalence target_iff is NOT a proof of
-either side. See README.md for the list of open mathematical inputs.
+Seidel.question_1_6 gives two parametrized representatives covering all
+quadruple-free smooth regular homotopy classes. The theorem no_more_than_two
+states the upper bound in terms of path components. No separation theorem
+is needed for this bound.
 -/
 #print axioms SphereQ.smale
 #print axioms SphereQ.connected_immersion_space
@@ -36,3 +44,21 @@ either side. See README.md for the list of open mathematical inputs.
 #print axioms Mount.Window.four_cross
 #print axioms Mount.Window.five_cross
 #print axioms SphereQ.classification_of
+#print axioms SphereQ.placement_connected
+#print axioms SphereQ.Convert.crossing_kit
+#print axioms SphereQ.Attachments.Sized.identify
+#print axioms SphereQ.Attachments.Sweep.transport
+#print axioms SphereQ.Attachments.align
+#print axioms SphereQ.Attachments.Pass.both_sides
+#print axioms SphereQ.Rooms.connect
+#print axioms SphereQ.Sleeves.Input.build
+#print axioms SphereQ.Insertion.collapse
+#print axioms SphereQ.Attachments.normalized_transport
+#print axioms SphereQ.pointed_uniqueness
+#print axioms SphereQ.cancellation
+#print axioms SphereQ.component_surjection
+#print axioms SphereQ.no_more_than_two
+#print axioms SphereQ.Seidel.question_1_6
+#print axioms SphereQ.even_join
+#print axioms SphereQ.sharp_count
+#print axioms SphereQ.classification_iff_separation

@@ -4,7 +4,7 @@
 
 This manuscript proposes answers to [Questions 1.6 and 1.8 of Jona Seidel](https://arxiv.org/pdf/2506.21130#page=3). The proposed classification is that immersions of the two-sphere into three-space with no quadruple points have exactly two path components. For generic endpoints, the claimed criterion is the parity of an unrestricted generic regular homotopy. The paper also identifies Seidel’s outward two-lobed sphere with the inward embedding under the restricted homotopy relation.
 
-**Status.** This is an AI-assisted research draft, pending independent mathematical review. The argument for the classification is in the paper. Lean verifies the explicit [local deformation](lean/) and a growing collection of [global results on parametrized sphere immersions](formal/), including unrestricted regular connectivity and the comparison across an ordinary quadruple event. A [separate algebra check](checks/Relations.lean) verifies the deductions from specified geometric hypotheses. The full classification has not been formalized.
+**Formal status.** [Seidel’s Question 1.6](https://arxiv.org/pdf/2506.21130#page=3) asks whether there can be more than two classes. [The Lean theorem](formal/QuestionOneSix.lean) proves the answer is no. It constructs two representatives covering all admissible immersions. [The upper bound on path components](formal/SphereUpper.lean) is unconditional. The published obstruction separating the two standard parametrizations is still needed for the full classification at this revision. See the [proof guide](formal/) for scope and reproducibility. The manuscript is an AI-assisted research draft pending independent review.
 
 ## Reading the proof
 

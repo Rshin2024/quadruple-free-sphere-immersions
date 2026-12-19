@@ -1,6 +1,10 @@
 # Smooth sphere immersions in Lean
 
-The proposed conclusion is `SphereQ.TwoPathComponents` in [SphereStatement.lean](SphereStatement.lean). It asks for a bijection from the path components of the space of quadruple-free immersions to the two Booleans, with prescribed values on the outward and inward parametrizations. **The conclusion is still open in this development.** The theorem `target_iff` identifies it with a statement about smooth regular homotopies.
+**Lean proves that two representatives suffice.** The theorem [SphereQ.Seidel.question_1_6](QuestionOneSix.lean) answers [Question 1.6](https://arxiv.org/pdf/2506.21130#page=3) in the negative. It is stated for the unit sphere in Euclidean three-space, with smooth manifold derivatives and extended fiber cardinality strictly below four. One representative is the standard inclusion.
+
+The theorem [SphereQ.no_more_than_two](SphereUpper.lean) proves finiteness and an upper bound of two for the actual path components. It follows from an explicit surjection from the two Booleans. All the perturbation, transport and insertion relations needed here are proved. The same file proves that an even number of ordinary quadruple events suffices and that one such event is the minimum between different classes.
+
+**The lower bound is separate.** [SphereQ.classification_iff_separation](SphereUpper.lean) reduces the full statement with the two prescribed representatives and the parity criterion to the impossibility of a quadruple-free eversion. The manuscript uses the published eversion obstruction. That step is still open in Lean at this revision.
 
 ## Reading the code
 
@@ -18,14 +22,15 @@ The proposed conclusion is `SphereQ.TwoPathComponents` in [SphereStatement.lean]
 | [SwitchRealized](SwitchRealized.lean) | A local change of chamber is realized on an immersed sphere under the stated patch and clearance hypotheses. |
 | [TestSpheres](TestSpheres.lean) | The auxiliary test configurations, events and ordered replacements are verified on disjoint spheres. |
 | [MountWindow](MountWindow.lean), [MountCrossing](MountCrossing.lean), [MountSigned](MountSigned.lean) | The test configurations are mounted near an isolated sheet on a single source sphere, with the local comparisons and orientation calculations. |
-| [SphereParity](SphereParity.lean), [SphereMinimum](SphereMinimum.lean) | Under `Cancellation` and `Separation`, the two components, parity criterion and minimum of one ordinary quadruple event follow. The last event is retained exactly as a germ in the proof of the minimum. |
+| [ConvertEvent](ConvertEvent.lean), [CrossingPlacement](CrossingPlacement.lean) | A crossing and its time reversal supply actual stationary insertion data, including physical scales, source disks and arbitrarily small widths. |
+| [PlacementClass](PlacementClass.lean), [LayoutClass](LayoutClass.lean), [PlaceAngles](PlaceAngles.lean) | Shrinking, recutting, matching orientations and relabeling are proved for parametrized maps. |
+| [FootPath](FootPath.lean), [MovingVelocity](MovingVelocity.lean), [Room](Room.lean), [Sleeve](Sleeve.lean) | Four disjoint source disks move with prescribed ends. So do transverse approach velocities, ambient charts and solid tubes. |
+| [AxisSweep](AxisSweep.lean), [Zoom](Zoom.lean) | Relative routing and thickening give transport with the prescribed ends. The proof accommodates different units and cuts. |
+| [Read](Read.lean), [Relation](Relation.lean) | The mounted test events give the four- and five-sphere identities. Commutation is proved using disjoint mounting windows. |
+| [Descent](Descent.lean), [Reduction](Reduction.lean) | Pointed comparisons imply unpointed cancellation by passing through single sheets and comparing placements in a common exterior region. |
+| [SphereParity](SphereParity.lean), [SphereMinimum](SphereMinimum.lean), [SphereUpper](SphereUpper.lean) | Cancellation is proved. The even direction and the one-event minimum follow, with the last event retained as a germ. |
 
-The two arguments of [classification_of](SphereMinimum.lean) remain open.
-
-* [Cancellation](SphereParity.lean) requires that two realizable two-way insertion comparisons from one class lead to the same class. Connecting the actual geometric event replacements by transport, proving their independence of chamber and signs, and using the mounted tests are the planned route.
-* [Separation](SphereParity.lean) rules out a quadruple-free regular homotopy between the two standard parametrizations. This is where the manuscript uses the external eversion obstruction.
-
-The Lean term `TransverseOn` controls quadruple events. It allows nongeneric double and triple tangencies elsewhere. The minimum statement uses exactly that definition. The [abstract calculation](../checks/Relations.lean) has explicit hypotheses. Its conclusions do not supply those hypotheses.
+The Lean predicate `TransverseOn` controls quadruple events. It allows nongeneric double and triple tangencies elsewhere. The minimum statement uses exactly that definition. The [earlier abstract calculation](../checks/Relations.lean) is separate from the proof of the upper bound.
 
 ## Verification
 

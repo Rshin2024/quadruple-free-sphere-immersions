@@ -25,7 +25,15 @@ REQUIRED = {'SphereQ.smale', 'SphereQ.cross', 'SphereQ.event_chain',
             'SphereQ.target_iff', 'marked_comparison', 'SphereQ.relative_general_position',
             'SphereQ.insertion_chain_connected', 'SphereQ.Access.generic_in_class',
             'SphereQ.Route.route', 'SphereQ.Tubes.synthesis', 'Mount.Window.four_cross',
-            'Mount.Window.five_cross', 'SphereQ.classification_of'}
+            'Mount.Window.five_cross', 'SphereQ.classification_of', 'SphereQ.placement_connected',
+            'SphereQ.Convert.crossing_kit', 'SphereQ.Attachments.Sized.identify',
+            'SphereQ.Attachments.Sweep.transport', 'SphereQ.Attachments.align',
+            'SphereQ.Attachments.Pass.both_sides', 'SphereQ.Rooms.connect',
+            'SphereQ.Sleeves.Input.build', 'SphereQ.Insertion.collapse',
+            'SphereQ.Attachments.normalized_transport', 'SphereQ.pointed_uniqueness',
+            'SphereQ.cancellation', 'SphereQ.component_surjection', 'SphereQ.no_more_than_two',
+            'SphereQ.Seidel.question_1_6', 'SphereQ.even_join', 'SphereQ.sharp_count',
+            'SphereQ.classification_iff_separation'}
 
 
 def checked(cmd, cwd, env=None):

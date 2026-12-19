@@ -1,4 +1,4 @@
-import GP
+import CrossingPlacement
 
 /-!
 # Reduction of the global claims to a local comparison and eversion
@@ -15,7 +15,7 @@ namespace SphereQ
 /-- Two actual insertion comparisons out of the same class have the
 same opposite class. The hypothesis is only about realizable edges. -/
 def Cancellation : Prop :=
-  ∀ ⦃x y z : C⦄, Both univ x y → Both univ x z → y = z
+  ∀ ⦃x y z : C⦄, Reciprocal univ x y → Reciprocal univ x z → y = z
 
 /-- The independent eversion obstruction, in the precise same category
 of smooth homotopies as the conclusion. -/
@@ -23,10 +23,10 @@ def Separation : Prop := ¬ Joined univ outward inward
 
 variable {x y z : C} {n : ℕ} {F : Movie} {a b : ℝ}
 
-theorem Both.reverse (h : Both univ x y) : Both univ y x := ⟨h.2,h.1⟩
+theorem Reciprocal.reverse (h : Reciprocal univ x y) : Reciprocal univ y x := ⟨h.2,h.1⟩
 
-theorem Chain.reduce (hc : Cancellation) (h : Chain (Both univ) n x z) :
-    (n%2 = 0 ∧ x = z) ∨ (n%2 = 1 ∧ Both univ x z) := by
+theorem Chain.reduce (hc : Cancellation) (h : Chain (Reciprocal univ) n x z) :
+    (n%2 = 0 ∧ x = z) ∨ (n%2 = 1 ∧ Reciprocal univ x z) := by
   induction h with
   | nil => exact .inl ⟨rfl,rfl⟩
   | @step m u v w _ e ih =>
@@ -35,8 +35,8 @@ theorem Chain.reduce (hc : Cancellation) (h : Chain (Both univ) n x z) :
     exact .inl ⟨by omega,hc hb.reverse e⟩
 
 theorem Cancellation.distance (hc : Cancellation) (x z : C) :
-    x = z ∨ Both univ x z := by
-  obtain ⟨_,h⟩ := insertion_chain_connected x z
+    x = z ∨ Reciprocal univ x z := by
+  obtain ⟨_,h⟩ := placement_connected x z
   exact (h.reduce hc).imp And.right And.right
 
 theorem Cancellation.cover (hc : Cancellation) (hne : x ≠ y) (z : C) : z = x ∨ z = y := by
@@ -49,12 +49,12 @@ theorem Separation.different (hs : Separation) : cls e ≠ cls ne :=
   fun h => hs (classes_eq.mp h)
 
 theorem Cancellation.no_loop (hc : Cancellation) (hs : Separation)
-    (he : Both univ x x) : False := by
+    (he : Reciprocal univ x x) : False := by
   have h (z : C) : x = z := (hc.distance x z).elim id (hc he)
   exact hs.different ((h _).symm.trans (h _))
 
 theorem Chain.even_of_equal (hc : Cancellation) (hs : Separation)
-    (h : Chain (Both univ) n x z) (he : x = z) : n%2 = 0 := by
+    (h : Chain (Reciprocal univ) n x z) (he : x = z) : n%2 = 0 := by
   subst z
   rcases h.reduce hc with h|h
   · exact h.1
@@ -78,7 +78,7 @@ theorem even_suffices (hc : Cancellation) (h : Regular F) (hab : a ≤ b)
     (hn : (times F a b).ncard % 2 = 0) : Joined univ (F a) (F b) := by
   obtain ⟨x,hx⟩ := At.exists (u:=univ) (f:=F a) ⟨h.2 _,ha,fun _ => mem_univ _⟩
   obtain ⟨z,hz⟩ := At.exists (u:=univ) (f:=F b) ⟨h.2 _,hb,fun _ => mem_univ _⟩
-  have hc' := event_chain h isOpen_univ (fun _ _ => mem_univ _) hab ht hx hz
+  have hc' := placement_chain h isOpen_univ (fun _ _ => mem_univ _) hab ht hx hz
   apply (at_iff hx hz).mpr
   rcases hc'.reduce hc with h|h
   · exact h.2
@@ -89,7 +89,7 @@ theorem parity_criterion (hc : Cancellation) (hs : Separation) (h : Regular F) (
     Joined univ (F a) (F b) ↔ (times F a b).ncard % 2 = 0 := by
   refine ⟨fun hj => ?_,even_suffices hc h hab ht ha hb⟩
   obtain ⟨x,hx⟩ := At.exists (u:=univ) (f:=F a) ⟨h.2 _,ha,fun _ => mem_univ _⟩
-  have he := event_chain h isOpen_univ (fun _ _ => mem_univ _) hab ht hx (hx.transport hj)
+  have he := placement_chain h isOpen_univ (fun _ _ => mem_univ _) hab ht hx (hx.transport hj)
   exact he.even_of_equal hc hs rfl
 
 theorem component_parity (hc : Cancellation) (hs : Separation)
