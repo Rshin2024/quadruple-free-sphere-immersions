@@ -13,3 +13,13 @@ check:
 .PHONY: relations
 relations:
 	cd lean && lean -DwarningAsError=true ../checks/Relations.lean
+
+.PHONY: essay
+essay: essay.pdf
+
+essay.pdf: essay.tex
+	tectonic essay.tex
+
+.PHONY: statement
+statement:
+	cd formal && lake env lean -DwarningAsError=true ../checks/ReadStatement.lean

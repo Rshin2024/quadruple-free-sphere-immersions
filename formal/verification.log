@@ -1,246 +1,376 @@
 Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
 Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
 SphereEversion b914ed3c4c32d256747579d83a13342b0938fcd5
-Sources 232 including dependencies
+Sources 351 including dependencies
 Compiled Clearance
 Compiled Graph
 Compiled Bend
-Compiled Endpoints
-Compiled SphereEversion.Notations
 Compiled Routing
 Compiled Profile
+Compiled Endpoints
+Compiled SphereEversion.Notations
 Compiled SphereEversion.ToMathlib.Algebra.Ring.Periodic
 Compiled SphereEversion.ToMathlib.Analysis.Convex.Basic
 Compiled SphereEversion.ToMathlib.Analysis.CutOff
-Compiled SphereEversion.ToMathlib.Analysis.NormedSpace.Misc
 Compiled SphereEversion.ToMathlib.Data.Nat.Basic
+Compiled SphereEversion.ToMathlib.Analysis.NormedSpace.Misc
 Compiled SphereEversion.ToMathlib.Analysis.InnerProductSpace.CrossProduct
 Compiled SphereEversion.ToMathlib.Analysis.NormedSpace.OperatorNorm.Prod
+Compiled SphereEversion.ToMathlib.Geometry.Manifold.Algebra.SmoothGerm
 Compiled SphereEversion.ToMathlib.Geometry.Manifold.Immersion
 Compiled SphereEversion.ToMathlib.Geometry.Manifold.IsManifold.ExtChartAt
-Compiled SphereEversion.ToMathlib.Geometry.Manifold.Algebra.SmoothGerm
 Compiled SphereEversion.ToMathlib.Geometry.Manifold.Metrizable
 Compiled SphereEversion.ToMathlib.LinearAlgebra.Basic
-Compiled SphereEversion.ToMathlib.Geometry.Manifold.VectorBundle.Misc
 Compiled SphereEversion.ToMathlib.LinearAlgebra.FiniteDimensional
+Compiled SphereEversion.ToMathlib.Geometry.Manifold.VectorBundle.Misc
 Compiled SphereEversion.ToMathlib.MeasureTheory.BorelSpace
 Compiled SphereEversion.ToMathlib.Topology.Algebra.Module
+Compiled SphereEversion.ToMathlib.Topology.Paracompact
 Compiled SphereEversion.ToMathlib.SmoothBarycentric
 Compiled SphereEversion.ToMathlib.Topology.Misc
-Compiled SphereEversion.ToMathlib.Topology.Paracompact
-Compiled SphereEversion.ToMathlib.Topology.Path
 Compiled LocalMove
+Compiled SphereEversion.ToMathlib.Topology.Path
 Compiled SphereMaps
-Compiled FullTube
 Compiled SphereEversion.Indexing
-Compiled SphereEversion.Local.OneJet
+Compiled FullTube
 Compiled SphereEversion.ToMathlib.Partition
+Compiled SphereEversion.Local.OneJet
 Compiled SphereEversion.Local.DualPair
-Compiled SphereEversion.ToMathlib.Analysis.Calculus
 Compiled SphereEversion.ToMathlib.Equivariant
+Compiled SphereEversion.ToMathlib.Analysis.Calculus
 Compiled TestPolynomial
 Compiled DiskBridge
 Compiled SmaleData
-Compiled SphereEversion.Global.OneJetBundle
 Compiled SmoothSpace
-Compiled Frame
 Compiled SphereEversion.Global.SmoothEmbedding
-Compiled BendBridge
-Compiled SphereEversion.Local.Relation
 Compiled SphereEversion.InductiveConstructions
+Compiled SphereEversion.Global.OneJetBundle
 Compiled SphereEversion.ToMathlib.ExistsOfConvex
+Compiled SphereEversion.Local.Relation
+Compiled BendBridge
+Compiled Frame
 Compiled SphereEversion.ToMathlib.Analysis.ContDiff
 Compiled TestLabels
-Compiled SphereEversion.ToMathlib.MeasureTheory.ParametricIntervalIntegral
 Compiled LiftLines
+Compiled SphereEversion.ToMathlib.MeasureTheory.ParametricIntervalIntegral
 Compiled OrthoVector
 Compiled Radial
-Compiled SpinCoordinates
 Compiled SphereOpen
-Compiled SphereEversion.Global.OneJetSec
-Compiled Fusion
-Compiled SphereEversion.Global.LocalisationData
+Compiled SpinCoordinates
 Compiled SphereEversion.Local.AmpleRelation
-Compiled Round
+Compiled SphereEversion.Global.LocalisationData
+Compiled Fusion
+Compiled SphereEversion.Global.OneJetSec
+Compiled TestEvents
 Compiled SphereEversion.ToMathlib.Analysis.InnerProductSpace.Rotation
 Compiled TestRays
-Compiled TestEvents
+Compiled Round
 Compiled TestTriples
 Compiled LiftHemisphere
 Compiled OrthoCompletion
 Compiled SphereEversion.Loops.Basic
 Compiled OrthoQR
 Compiled SpherePath
-Compiled SpinPolynomial
-Compiled Assembly
-Compiled SphereEversion.Global.TwistOneJetSec
-Compiled Taper
-Compiled TestClearance
-Compiled Labels
 Compiled TestLoop
+Compiled SpinPolynomial
+Compiled SphereEversion.Global.TwistOneJetSec
+Compiled Assembly
+Compiled TestClearance
 Compiled LiftCone
+Compiled Taper
 Compiled SphereEversion.Local.Corrugation
-Compiled SphereEversion.Global.Relation
 Compiled SphereEversion.Loops.DeltaMollifier
-Compiled OrthoSmooth
+Compiled Labels
 Compiled SphereEversion.Loops.Surrounding
+Compiled OrthoSmooth
+Compiled SphereEversion.Global.Relation
 Compiled Collars
-Compiled SpinProjection
-Compiled Movie
 Compiled TestSource
-Compiled Additional
+Compiled Movie
+Compiled SpinProjection
 Compiled Lift
-Compiled SphereEversion.Global.Localisation
+Compiled Additional
 Compiled Ortho
-Compiled SphereEversion.Global.ParametricityForFree
-Compiled Spin
 Compiled SphereEversion.Loops.Reparametrization
-Compiled Glued
+Compiled SphereEversion.Global.Localisation
 Compiled TestNormals
-Compiled SpinField
-Compiled Certificate
-Compiled SphereEversion.Loops.Exists
-Compiled FarTriples
+Compiled Glued
+Compiled Spin
+Compiled SphereEversion.Global.ParametricityForFree
 Compiled TestNeighborhood
-Compiled Pasting
+Compiled SphereEversion.Loops.Exists
+Compiled Certificate
+Compiled SpinField
 Compiled Sleeves
-Compiled SwitchCoordinates
+Compiled FarTriples
 Compiled TestAccess
-Compiled BadCoding
 Compiled SphereEversion.Local.HPrinciple
+Compiled Pasting
+Compiled SwitchCoordinates
+Compiled TestManifold
+Compiled SphereEversion.Global.LocalizedConstruction
+Compiled BadCoding
 Compiled Seams
 Compiled SwitchAxial
-Compiled TestManifold
-Compiled SwitchRotation
-Compiled SphereEversion.Global.LocalizedConstruction
-Compiled MarkedComparison
-Compiled EventInverse
-Compiled SpherePasting
 Compiled TestFour
+Compiled SwitchRotation
+Compiled EventInverse
 Compiled SphereEversion.Global.Gromov
+Compiled MarkedComparison
+Compiled SpherePasting
 Compiled EventIncrements
-Compiled SwitchShear
 Compiled EventNormal
-Compiled SwitchBounds
+Compiled SwitchShear
 Compiled SphereEversion.Global.Immersion
 Compiled EventExtension
 Compiled EventSheets
 Compiled TestTransverse
-Compiled SwitchFinger
+Compiled SwitchBounds
 Compiled SphereEversionBridge
-Compiled EventAmbient
 Compiled EventIsolation
+Compiled EventAmbient
+Compiled SwitchFinger
+Compiled EventPlanes
+Compiled EventCompact
+Compiled SmaleDeform
 Compiled SwitchSection
 Compiled SwitchSource
-Compiled SmaleDeform
-Compiled EventCompact
-Compiled EventPlanes
+Compiled EventOrientation
+Compiled EventCoverage
 Compiled SmaleLift
 Compiled SwitchExclusion
-Compiled EventCoverage
-Compiled SmaleConnectivity
-Compiled EventOrientation
-Compiled SwitchMovie
 Compiled EventCoding
-Compiled SwitchSupport
+Compiled SmaleConnectivity
+Compiled SwitchMovie
 Compiled EventChart
-Compiled SwitchTips
-Compiled SwitchFrame
-Compiled EventRegion
+Compiled SwitchSupport
 Compiled TestPacket
+Compiled EventRegion
 Compiled SphereCrossing
-Compiled SwitchSigns
+Compiled SwitchFrame
 Compiled TestOrientation
+Compiled SwitchTips
 Compiled EventChamber
 Compiled SphereEvents
-Compiled SwitchBubble
-Compiled SwitchNormal
+Compiled SwitchSigns
 Compiled TestChart
 Compiled GPPolynomial
-Compiled SphereReverse
 Compiled GPSard
-Compiled SwitchCount
+Compiled SphereReverse
+Compiled SwitchBubble
+Compiled SwitchNormal
 Compiled TestPasting
-Compiled GPStable
-Compiled SwitchWall
 Compiled SphereStatement
+Compiled GPStable
+Compiled SwitchCount
 Compiled TestSpheres
 Compiled SwitchOutside
-Compiled SwitchPaste
+Compiled SwitchWall
 Compiled GPIncidence
-Compiled SwitchSphere
+Compiled SwitchPaste
 Compiled RouteCore
 Compiled GPTrace
-Compiled MountCoordinates
-Compiled SwitchCores
-Compiled RouteSard
-Compiled AccessJet
+Compiled SwitchSphere
 Compiled GPFinite
-Compiled MountTurn
-Compiled Switch
+Compiled RouteSard
+Compiled MountCoordinates
+Compiled AccessJet
+Compiled GPClock
+Compiled SwitchCores
 Compiled RouteIncidence
 Compiled RouteJet
+Compiled MountTurn
 Compiled AccessSard
-Compiled GPClock
-Compiled SwitchRealized
-Compiled MountProfile
-Compiled TubeData
-Compiled RouteAvoid
 Compiled GPWarp
-Compiled AccessPairs
-Compiled MountTip
-Compiled TubeRouting
-Compiled RouteTests
+Compiled Switch
+Compiled RouteAvoid
+Compiled MountProfile
 Compiled GPSelection
+Compiled AccessPairs
+Compiled SwitchRealized
+Compiled TubeData
+Compiled RouteTests
+Compiled GPOrdinary
+Compiled MountTip
 Compiled AccessTriples
+Compiled AccessSides
+Compiled TubeRouting
+Compiled RouteCompatible
+Compiled GP
 Compiled MountImage
 Compiled TubeWidths
-Compiled RouteCompatible
-Compiled GPOrdinary
 Compiled AccessGeneric
+Compiled RouteCollars
 Compiled MountAssembly
 Compiled TubeAttach
-Compiled RouteCollars
-Compiled MountFibers
-Compiled GP
-Compiled TubeMeridian
+Compiled AccessAvoid
+Compiled AccessNearest
 Compiled RouteRelative
+Compiled MountFibers
+Compiled TubeMeridian
+Compiled AccessPath
 Compiled MountWindow
-Compiled SphereParity
 Compiled TubeScale
-Compiled MountSphere
 Compiled TubeSmooth
-Compiled SphereSplice
-Compiled MountRegular
+Compiled AccessSwitch
+Compiled AccessMount
+Compiled MountSphere
 Compiled TubeFoot
 Compiled TubeVary
-Compiled SphereMinimum
-Compiled MountStage
+Compiled Access
+Compiled MountRegular
 Compiled TubeTips
-Compiled MountRemoval
+Compiled MountStage
 Compiled TubeBall
-Compiled MountTests
+Compiled MountRemoval
 Compiled TubeCount
-Compiled MountLocal
+Compiled MountTests
 Compiled TubeExterior
-Compiled MountComparison
+Compiled MountLocal
 Compiled TubeMovie
-Compiled MountCrossing
+Compiled MountComparison
 Compiled TubeTransport
-Compiled MountFrame
+Compiled MountCrossing
 Compiled TubePrepare
-Compiled MountNormals
+Compiled MountFrame
 Compiled Tube
+Compiled MountNormals
+Compiled RoomLinear
+Compiled SleeveData
+Compiled LayoutProfile
+Compiled RoomInverse
 Compiled MountSigns
+Compiled Placement
+Compiled SleeveRank
+Compiled RoomGerm
 Compiled MountSigned
+Compiled PlacementSigns
+Compiled PlacementInverse
+Compiled SleeveColumns
+Compiled SleeveExtend
+Compiled Room
+Compiled MountOrdinary
+Compiled PlacementMargins
+Compiled OrientationRank
+Compiled SleeveGram
+Compiled SleeveTransport
+Compiled MountEvents
+Compiled PlacementData
+Compiled OrientationAtlas
+Compiled PlacementSized
+Compiled MountAir
+Compiled SleeveRelative
+Compiled OrientationLaw
+Compiled PlacementClass
+Compiled MountCenter
+Compiled FootPathLine
+Compiled SleeveFilling
+Compiled LayoutStretch
+Compiled MountPassage
+Compiled ConvertFrame
+Compiled PassFrame
+Compiled FootPathFrame
+Compiled Mount
+Compiled LayoutRecut
+Compiled SleevePort
+Compiled FootPathChart
+Compiled RelationData
+Compiled PassKit
+Compiled ConvertMeridian
+Compiled LayoutData
+Compiled FootPathMotion
+Compiled PassCores
+Compiled SleeveSplice
+Compiled RelationSigns
+Compiled ConvertAxes
+Compiled ConvertFeet
+Compiled LayoutMovie
+Compiled FootPathUniform
+Compiled PassValid
+Compiled Sleeve
+Compiled RelationFour
+Compiled ConvertClear
+Compiled LayoutChange
+Compiled PassMatch
+Compiled FootPath
+Compiled RelationFive
+Compiled LayoutClass
+Compiled ConvertKit
+Compiled PassOrientation
+Compiled RelationCount
+Compiled OrientationKit
+Compiled PlacementCompare
+Compiled ConvertEquality
+Compiled PassSigns
+Compiled RelationLoop
+Compiled PlaceRename
+Compiled ConvertEvent
+Compiled Pass
+Compiled RelationWindows
+Compiled PlaceEquivariance
+Compiled ConvertMount
+Compiled CrossingPlacement
+Compiled RelationNearest
+Compiled PlaceAxes
+Compiled ConvertPressure
+Compiled ConvertResidual
+Compiled SphereParity
+Compiled PlaceAngles
+Compiled RelationLanding
+Compiled ConvertSigns
+Compiled DescentData
+Compiled SphereSplice
+Compiled MotionCenter
+Compiled ReadData
+Compiled RelationPair
+Compiled Convert
+Compiled SphereMinimum
+Compiled DescentAvoid
+Compiled MotionPuncture
+Compiled Relation
+Compiled DescentColor
+Compiled ReadWall
+Compiled AxisSetup
+Compiled ZoomData
+Compiled DescentChamber
+Compiled MovingVelocity
+Compiled ReadSlope
+Compiled AxisFixed
+Compiled ZoomKit
+Compiled Descent
+Compiled ReadExit
+Compiled AxisFill
+Compiled ZoomAligned
+Compiled ReadSwitch
+Compiled AxisSmooth
+Compiled ZoomSweep
+Compiled ReadEvaluate
+Compiled AxisSeed
+Compiled Zoom
+Compiled Read
+Compiled AxisBuild
+Compiled Reduction
+Compiled AxisSweep
+Compiled SeidelBound
 Compiled SphereProgress
+'SphereQ.Access.generic_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.chamber_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.mounting_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.simple_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.transverse_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Access.generic_near' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Access.generic_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Access.two_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.mounting_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.nearest_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
 Try this:
   [apply] abel_nf
 'SphereQ.Access.pairs_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.Passage.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Access.regular_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.side_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Access.Passage.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Access.triples_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Access.Triples.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedAdditional.plane_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -262,6 +392,13 @@ Try this:
 'MarkedAdditional.radial_det' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedAdditional.far_germs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.no_quadruple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Setup.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Setup.fill_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Setup.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Setup.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Setup.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.at_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.normalized_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Pasting.BadCoding.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Pasting.BadCoding.discontinuity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Pasting.BadCoding.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -316,6 +453,38 @@ Try this:
 'ChartMovie.endpoint_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.endpoint_eight_open' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.endpoint_not_eight_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.crossing_kit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.axis_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.core_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.local_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.terminal_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.convert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.site_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.crossing_kit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.feet_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.solid_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.solid_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.kit_sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.kit_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.terminal_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.solid_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.terminal_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.mounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.Mounted.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.signed_by_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.radial_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.Exposed.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.Mounted.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.signed_mounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.placement_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.placement_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.placement_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.PointedUnique.applied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.PointedUnique.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.PointedUnique.components' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedDisks.standardCut_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedDisks.extend_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedDisks.Family.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -373,6 +542,11 @@ Try this:
 'ChartMovie.full_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.explicit_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.common_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.foot_path_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.foot_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.FootPath.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.FootPath.embedded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.FootPath.germ' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedFrame.frame_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedFrame.frame_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedFrame.frame_range' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -429,6 +603,14 @@ Try this:
 'MarkedLabels.initial_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedLabels.clean_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedLabels.twelve_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Realizes.joined_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Represents.recut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.same_kit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Choice.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Editing.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Tubes.Adjust.section_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Valid.recut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.lift_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.spin_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.spin_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Lifting.common_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -437,14 +619,52 @@ Try this:
 'SphereQ.Lifting.lift_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FixedFoot.no_four_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
 'marked_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.trace_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.trace_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Trace.rooms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.Window.four_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.Window.five_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.Window.four_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.Window.five_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.Window.signed_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mount.Window.remove_all' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.time_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.fourth_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.stage_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.inner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.moving_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.FootPath.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.param_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.polar_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Valid.truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.recut_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.side_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Valid.signed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.polar_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.to_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Pass.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Pass.sized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Pass.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Pass.apply_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Pass.same_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Pass.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Pasting.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Pasting.rechart' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Pasting.puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.match_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Valid.renamed_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Valid.rename_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Valid.rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Valid.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Sized.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Sweep.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.same_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Sweep.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.moving_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Sweep.end_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedProfile.Regular.order' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedProfile.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedProfile.movie_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -457,6 +677,25 @@ Try this:
 'SphereQ.annihilates' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.radialD_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.radialD_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.Reads.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.Reads.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.Reads.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.read_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.read_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.exit_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.crossing_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.read_across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.rise_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Reduction.reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Reduction.pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.cancellation_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.disjoint_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.Evaluate.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.Evaluate.involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.Evaluate.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.Evaluate.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Rooms.connect' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedRound.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedRound.Sizes.elbow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MarkedRound.fourth_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -500,6 +739,13 @@ Try this:
 'ChartMovie.Pasting.identity_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Pasting.identity_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Pasting.source_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.three_immersions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.remove_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.full_of_eversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Sleeves.Input.build' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Sleeves.cut_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Sleeves.station_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ChartMovie.Sleeves.retained_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -568,6 +814,18 @@ Try this:
 'Mount.Window.four_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Mount.Window.five_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.classification_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.placement_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Convert.crossing_kit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Sized.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Sweep.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.Pass.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Rooms.connect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Sleeves.Input.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Insertion.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.three_immersions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.SeidelBound.remove_even' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Ordinary.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.event_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.splice_single' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -622,7 +880,9 @@ Try this:
 'SphereQ.Tubes.transport_prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Tubes.transport_prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SphereQ.Tubes.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
-180 project modules checked, plus 52 SphereEversion modules.
-367 distinct declarations with audited axiom reports.
+'SphereQ.Attachments.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphereQ.Attachments.NormalizedTransport.like' depends on axioms: [propext, Classical.choice, Quot.sound]
+299 project modules checked, plus 52 SphereEversion modules.
+492 distinct declarations with audited axiom reports.
 replaying SphereProgress with --fresh
 All requested checks passed.

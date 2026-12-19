@@ -12,7 +12,7 @@
 \usetikzlibrary{arrows.meta}
 \usepackage[hidelinks,bookmarksnumbered=true]{hyperref}
 \hypersetup{pdftitle={Regular homotopies of immersed spheres without quadruple points},
- pdfsubject={A proposed proof of the two-component classification}}
+ pdfsubject={The two-component classification and Seidel’s questions}}
 \usepackage{bookmark}
 
 \numberwithin{equation}{section}
@@ -52,27 +52,31 @@
 \begin{document}
 
 \begin{abstract}
-We give a proposed proof that the space of immersions of \(S^2\) in
-\(\R^3\) without quadruple points has precisely two path components.
-For generic endpoints the criterion is the parity of the number of
-quadruple events in an unrestricted generic regular homotopy. The geometric step replaces a crossing of
-four sheets
-by an insertion in a complementary region. We construct the replacement
-on four specified source disks and determine how it changes upon passage
-through an ordinary sheet. A family of five round spheres then gives a
-relation among the insertion operations on regular homotopy classes.
-We apply the criterion to the two-lobed surface of revolution considered
-by Seidel.
+We answer two questions of Seidel on regular homotopies of immersed
+two-spheres in three-space. We prove that there are exactly two classes when quadruple
+points are forbidden. Our upper bound resolves Seidel's Question~1.6.
+The lower bound is the eversion obstruction of Max and Banchoff. For generic endpoints we
+prove that the parity of the quadruple count is a complete invariant.
+Second, Seidel's two-lobed sphere with the outer normal can be joined
+to the inward round embedding without a quadruple point. The proof
+replaces a crossing on four specified disks by an insertion in a
+complementary region. A family of five spheres identifies the resulting
+operations on classes.
+
 \end{abstract}
 
 \maketitle
 
-\section{Introduction}\label{sec:intro}
+\section{Can there be a third class?}\label{sec:intro}
 
-An immersion of the sphere can be turned inside out if self-intersections
-are allowed \cite{SmaleImm}. Every such eversion passes through a quadruple
-point \cite{MB,NowikParity}. What happens if triple points are allowed
-throughout the homotopy but quadruple points are forbidden?
+If triple points are forbidden, immersed spheres in three-space
+fall into infinitely many regular homotopy classes. If only fivefold
+points are forbidden, there is one class. Between these cases,
+Table~1 of Seidel \cite{Seidel} gives the lower bound \(\ge 2\) for
+immersions without quadruple points. Seidel asks in Question~1.6
+whether there are more than two. We prove that there are not.
+Given any three immersions with at most three preimages per point,
+some pair can be joined through immersions satisfying the same bound.
 
 Give the space of smooth immersions the \(C^\infty\) topology and put
 \[
@@ -86,13 +90,15 @@ source so that the inclusion \(e\colon S^2\hookrightarrow\R^3\) has
 outward normal. The immersion \(-e\) is the antipodal parametrization of
 the same sphere. Its normal points inwards.
 
-For a generic regular homotopy \(H\) write \(q(H)\) for the number of
-quadruple events, without signs. Nowik's theorem on closed regular
-homotopies implies that \(q(H)\bmod 2\) depends only on the generic
-endpoints \cite[Theorem 2.2]{NowikParity}. Seidel
-\cite[Question 1.6]{Seidel} asks whether there are more than two
-components of \(\Qfree\). This question concerns the sufficiency of
-the parity obstruction. Our main assertion is as follows.
+Smale \cite{SmaleImm} proved that all immersions are regularly
+homotopic without the restriction. Max and Banchoff \cite{MB} proved
+that \(e\) and \(-e\) cannot be joined in \(\Qfree\). For a generic
+regular homotopy \(H\) let \(q(H)\) count quadruple events without
+signs. Nowik \cite[Theorem~2.2]{NowikParity} showed that its parity
+depends only on the endpoints. We prove the converse to the resulting
+obstruction. If the number is even, all quadruple events can be avoided
+by changing the homotopy while retaining its endpoints. The Lean development verifies this implication
+and the upper bound without assuming the eversion obstruction.
 
 \begin{theorem}\label{thm:main}
 The space \(\Qfree\) has exactly two path components, represented by
@@ -2103,23 +2109,22 @@ on \(S^2\) in Proposition~\ref{prop:well} is different again.
 There one may move the feet across the old disk boundaries, so
 \eqref{eq:weight} is no longer an invariant of the motion.
 
-\subsection*{Scope of the formal calculation}
-The accompanying Lean development checks the explicit local
-deformation on the disjoint union of four parameter planes. In
-particular, the theorem \texttt{marked\_comparison} combines
-smoothness and spatial rank on each sheet, separate injectivity,
-agreement with the moving collars, exclusion of four distinct
-preimages, and the endpoint counts. It takes the length, width and
-the signs of the three coordinates of \(v\) as data, with the bounds
-in \eqref{eq:scales}. The calculation of the counts is in the event
-chart, with no assertion about unrelated triples on the surface.
-Separate results concern gluing under smooth chart hypotheses and
-the compactness argument for the thickness of tubes under the
-incidence hypotheses \eqref{eq:axiscounts}. A separate calculation checks the algebra of the
-ten crossings and the two-element orbit argument, assuming the
-geometric inputs of Sections~\ref{sec:relations} and~\ref{sec:conclusion}. In particular the construction of the global
-homotopies and the reduction of arbitrary events to a common
-operation are not formalized.
+\subsection*{Formal verification}
+The Lean theorem \texttt{SphereQ.SeidelBound.at\_most\_two} proves
+the existence of an injection of the path components into a two-element set. The equivalent
+statement about three smooth sphere immersions appears as
+\texttt{three\_immersions}. Neither uses the eversion obstruction.
+The theorem \texttt{remove\_even} proves the sufficiency of an even
+count for a homotopy with ordinary quadruple events. These conclusions
+use the global transport and cancellation theorems on the actual
+sphere. The local model is also checked separately in
+\texttt{marked\_comparison}.
+
+For the exact count, \texttt{full\_of\_eversion} takes as input the
+classical assertion that the outward and inward round spheres admit
+no \(Q\)-free regular homotopy. The proof of
+Corollary~\ref{cor:seidel} above is a geometric application.
+It is separate from the formal upper bound.
 
 \begin{thebibliography}{99}
 

@@ -19,13 +19,17 @@ LOCAL = ROOT.parent / 'lean'
 MATHLIB = '0df444a360eaa60ab8c11dca51a86af692955474'
 EVERSION = 'b914ed3c4c32d256747579d83a13342b0938fcd5'
 STANDARD = {'propext', 'Classical.choice', 'Quot.sound'}
-REQUIRED = {'SphereQ.smale', 'SphereQ.cross', 'SphereQ.event_chain',
+REQUIRED = {'SphereQ.SeidelBound.no_three', 'SphereQ.SeidelBound.three_immersions', 'SphereQ.SeidelBound.at_most_two', 'SphereQ.SeidelBound.remove_even', 'SphereQ.SeidelBound.full_of_eversion', 'SphereQ.smale', 'SphereQ.cross', 'SphereQ.event_chain',
             'SphereQ.path_iff_regular', 'SphereQ.open_admissible',
             'WallSwitch.change_of_chamber', 'TestSpheres.ordered_replacements',
             'SphereQ.target_iff', 'marked_comparison', 'SphereQ.relative_general_position',
             'SphereQ.insertion_chain_connected', 'SphereQ.Access.generic_in_class',
             'SphereQ.Route.route', 'SphereQ.Tubes.synthesis', 'Mount.Window.four_cross',
-            'Mount.Window.five_cross', 'SphereQ.classification_of'}
+            'Mount.Window.five_cross', 'SphereQ.classification_of', 'SphereQ.placement_connected',
+            'SphereQ.Convert.crossing_kit', 'SphereQ.Attachments.Sized.identify',
+            'SphereQ.Attachments.Sweep.transport', 'SphereQ.Attachments.align',
+            'SphereQ.Attachments.Pass.both_sides', 'SphereQ.Rooms.connect',
+            'SphereQ.Sleeves.Input.build', 'SphereQ.Insertion.collapse'}
 
 
 def checked(cmd, cwd, env=None):

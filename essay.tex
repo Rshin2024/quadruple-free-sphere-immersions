@@ -1,0 +1,853 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,margin=1in,headsep=16pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+\else
+  \usepackage{unicode-math}
+  \setmathfont{latinmodern-math.otf}
+\fi
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Two classes of immersed spheres without quadruple points},
+  pdfsubject={Immersion theory and multiple points}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem*{claim}{Main theorem}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathcal C}
+\newcommand{\I}{\mathcal I}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\sm}{\mathbin{\backslash}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\clB}{\overline B}
+\newcommand{\qsim}{\mathrel{\sim_Q}}
+\DeclareMathOperator{\Imm}{Imm}
+\DeclareMathOperator{\SO}{SO}
+\DeclareMathOperator{\Diff}{Diff}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=6000
+\widowpenalty=6000
+\raggedbottom
+
+\title[Immersed spheres without quadruple points]{Two classes of immersed spheres without quadruple points}
+\date{}
+\begin{document}
+\begin{abstract}
+We answer Seidel's question on immersed two-spheres in three-space.
+Forbidding quadruple points leaves exactly two regular homotopy classes.
+An even count of quadruple events along a generic homotopy suffices
+to join the same endpoints without any. In particular, Seidel's
+two-lobed sphere can reach an embedding without a quadruple point.
+
+\end{abstract}
+\maketitle
+
+\section{Can there be a third class?}
+
+A \emph{regular homotopy} is a smooth path of immersions.
+Seidel's Table~1 \cite{Seidel} gives infinitely many classes if triple
+points are forbidden and one class if only fivefold points are forbidden.
+For quadruple points the entry was \(\ge2\). We prove equality,
+answering Question~1.6.
+
+Put \(\I=\{f\in\Imm(S^2,\R^3):\#f^{-1}(y)\le3\text{ for all }y\}\).
+Write \(f\qsim g\) if a regular homotopy in \(\I\) joins them. We call
+such a homotopy \emph{\(Q\)-free}.
+
+\begin{claim}
+Every \(f\in\I\) can be joined in \(\I\) to exactly one of
+the round embeddings \(e(x)=x\) and \(-e(x)=-x\).
+For generic \(f,g\) and any generic regular homotopy \(H\) between them,
+\(f\qsim g\) if and only if the number \(q(H)\) of quadruple events is even.
+\end{claim}
+
+Max and Banchoff~\cite{MB} showed that \(e\) and \(-e\) are in distinct
+classes. The new step is the upper bound. Of any three immersions in
+\(\I\), two can be joined in \(\I\). Lean verifies this statement
+(\texttt{three\_immersions}) and the sufficiency of even parity.
+
+In the \(C^\infty\) topology the Hirsch--Smale theorem
+\cite{HirschImm,Smale} says that \(f\mapsto(f,df)\) is a weak homotopy equivalence
+from \(\Imm(S^2,\R^3)\) to its space of formal immersions.
+A formal immersion consists of a smooth map \(f\) and linear injections \(A_x:T_xS^2\to\R^3\)
+varying smoothly in \(x\). The space of base maps is contractible. Deform \(A_x\) to the isometry
+\(A_x(A_x^*A_x)^{-1/2}\) by interpolating its positive factor.
+Identifying \(T_xS^2=x^\perp\), extend this isometry uniquely to a
+rotation of \(\R^3\) by matching the oriented normals. Restriction gives the inverse. Thus
+\[
+       \pi_0\Imm(S^2,\R^3)\cong [S^2,\SO(3)]=\{*\}.
+\]
+Every map lifts to the double cover \(S^3\) since \(S^2\) is simply connected, and \(\pi_2(S^3)=0\).
+For \(v\in x^\perp\) an explicit formal eversion is
+\[
+ f_t(x)=(1-2t)x,\qquad
+ A_{t,x}v=\cos(\pi t)v+\sin(\pi t)(x\times v).
+\]
+The linear map stays isometric even when \(f_{1/2}\) collapses. At both ends it is the actual differential. Hirsch--Smale gives a genuine regular homotopy with those ends.
+
+Unlike injectivity of \(df_x\), the restriction defining \(\I\)
+involves four source points at once.
+
+\section{Coincidences in a family}\label{sec:gp}
+
+Let \(F_r(S^2)\) be the space of ordered \(r\)-tuples of distinct
+points. For a family \(f_t\) over a compact \(k\)-ball consider
+\[
+ F_r(S^2)\times B^k\longrightarrow(\R^3)^r,\qquad
+ (x_1,\ldots,x_r,t)\longmapsto (f_t(x_1),\ldots,f_t(x_r)).
+\]
+The values vary independently by perturbations near the distinct \(x_i\). Transversality to the diagonal gives the dimension of the generic coincidence locus,
+\begin{equation}\label{eq:dim}
+                       2r+k-3(r-1)=3+k-r .
+\end{equation}
+We use parametric transversality as in~\cite{Hirsch}. The deleted
+diagonals cause no loss of compactness. On a small convex source chart,
+project the sheet to its tangent plane. The derivative stays close to a
+fixed invertible matrix, giving a lower Lipschitz bound. A finite cover
+in source and parameter gives uniform local injectivity even for nearby
+\(C^1\) families. Coincident tuples thus stay separated and \(Q\)-freeness
+is open. Short interpolations in these open neighborhoods let us smooth paths and perturb to generic representatives.
+
+Generic immersions have transverse double curves and isolated transverse triples. In one parameter the triple trace is a curve, quadruples are
+isolated and fivefold points are absent. At a quadruple the four trace
+sheets in space-time are transverse. Dependence of any three spatial
+normals imposes a further first-jet condition, avoided by varying first
+jets independently. Different events have distinct times generically.
+
+A generic two-parameter deformation between generic paths with fixed generic ends gives
+a cobordism of their quadruple points. By \eqref{eq:dim} the ordered locus
+is a compact one-manifold. Divide by the free permutation action
+to count each event once. A fivefold point
+causes no branching, since its five four-element subsets remain distinct.
+The boundary consists of the events on the two paths. Its even cardinality proves invariance of parity under path homotopy. To compare arbitrary
+paths with the same ends we must also consider loops.
+
+\begin{proposition}[Nowik {\cite[Theorem~2.2]{Nowik}}]\label{prop:loops}
+Every generic closed regular homotopy of \(S^2\) in \(\R^3\) has even quadruple count.
+\end{proposition}
+\begin{proof}
+Write \(\mathcal M=\Imm(S^2,\R^3)\). Concatenation makes parity a homomorphism \(\pi_1(\mathcal M,e)\to\mathbb Z/2\).
+We compute on generators, adapting the doubling argument of
+\cite[Section~2]{Nowik}. Write \(G=\SO(3)\) and fix \(p\in S^2\).
+Evaluation splits a rotation field \(A\) into \(A(p)\) and
+\(A(p)^{-1}A(-)\). The second field is based. We pass to continuous maps by smooth approximation. Thus Hirsch--Smale
+and the adjunction \(S^1\wedge S^2\cong S^3\) give
+\[
+       \pi_1(\mathcal M,e)\cong \pi_1 G\oplus\pi_3 G
+                         \cong\mathbb Z/2\oplus\mathbb Z .
+\]
+A full rotation through embeddings generates the first summand, as its lift joins antipodes.
+
+Write \(R_x(\theta)\) for rotation about \(x\). Choose a generic
+eversion \(H\) realizing the formal path \(R_x(\pi t)\) up to homotopy
+relative to the ends. Such path classes correspond by Hirsch--Smale
+since, after choosing one path, they are parametrized by \(\pi_1\).
+Negating an immersion changes its rotation field from \(A(x)\) to
+\(A(x)R_x(\pi)\), since both tangent vectors change sign. Hence
+the concatenation \(H*(-H)\) counts every event twice and represents the loop \(R_x(2\pi t)\).
+
+Its based part lifts under the unit quaternion cover \(S^3\to G\) to
+\[
+ B(t,x)=h(t,p)^{-1}h(t,x),\qquad h(t,x)=\cos(\pi t)+x\sin(\pi t),
+\]
+with \(x\) a unit imaginary quaternion. It descends to \(S^1\wedge S^2\) since \(B=1\) at both ends and at \(x=p\).
+The value \(-1\) has just one preimage, \((1/2,-p)\). There the
+differential of \(B+1=h(t,p)^{-1}(h(t,x)+h(t,p))\) has rank three.
+Before left multiplication the time derivative is \(-2\pi\) in the
+real direction and the other derivatives span \(T_{-p}S^2\).
+The local degree is therefore \(\pm1\). Since the cover induces an
+isomorphism on \(\pi_3\), the doubled eversion projects to a generator
+of the second summand. Together the two loops generate, and both
+counts vanish modulo two. Changing basepoint adds a path and its reverse, leaving parity unchanged.
+\end{proof}
+
+Thus \(q(H)\bmod2\) depends only on the endpoints. To prove sufficiency
+we will replace each crossing by an insertion and show that every
+insertion induces the same involution on \(\C=\pi_0\I\).
+
+\section{Moving thin tubes}\label{sec:tubes}
+
+Orient the sphere and use the induced normal \(n\) on each local sheet.
+A \emph{finger} replaces a disk, its foot, by a flared collar, a thin
+tube along a regular arc and a cap. The cap may be a round sphere with
+a small disk removed. A finger leaving along \(\eps n\) has sign
+\(\eps\in\{1,-1\}\). Its terminal sphere faces outwards for sign \(+1\)
+and inwards for sign \(-1\), as one sees by following the normal
+along a meridian. We also use a bridge joining two spheres along
+deleted disks. Equal departure signs at its two feet give compatible
+orientations, since the axis is traversed in opposite directions
+from the two ends.
+
+In an axial plane write \(R\) for radius and \(w\) for depth measured backwards from the pole, with \(w(0)=0\). With
+source radius \(t\in[0,b]\) require
+\begin{equation}\label{eq:regular}
+   0<R(t)<b\ (0<t<b),\qquad w'\ge0,\qquad w'=0\ \Longrightarrow\ R'>0 .
+\end{equation}
+Take \(R=t\) near both ends, \(w\) smooth in \(t^2\) at zero and constant
+at the rim. Revolution gives an embedded disk. Equal depths force
+strictly increasing radius on the intervening interval, the speed
+never vanishes, and the pole is a smooth graph. All conditions survive convex interpolation of two such profiles.
+Indeed \(w'=0\) for a blend forces \(w'=0\) at each contributing end. For a tip of radius \(A\)
+and tube radius \(\eta<A/100\), use \(R=\sqrt{2Aw-w^2}\) until
+\(w=2A-4\eta^2/A\). Blend smoothly to \(\eta\) by \(2A-\eta^2/A\).
+This neck has radius at most \(\sqrt8\,\eta\). Continue the cylinder
+and turn smoothly through a right angle to the plane of the foot.
+Use a smooth increasing change of parameter to arrange \(R=t\) through
+\(A/4\) and near the outer rim. The two end parametrizations extend
+by choosing a positive speed with the required integral in between.
+
+\begin{lemma}[Transport]\label{lem:tubes}
+Along a generic \(Q\)-free family, or a static generic immersion,
+one can transport finitely many fingers of fixed signs under the
+following conditions. Their tips move in disjoint closed balls empty
+of the original surface, possibly several tips per ball, with a
+prescribed \(Q\)-free motion and distinct straight radial exits.
+At each end time the axes embed their disjoint union, leave distinct
+single-sheet feet by straight normal segments, miss all original
+triples and enter the balls only at their own exits. Use separated two-sided exit collars with free angular
+coordinates. Choose the widths sufficiently small after fixing the axes. Each foot
+stays on its assigned component.
+
+It also works for a bridge between two components and can preserve isolated background quadruple events. A point \(a\) missed by the whole background family, balls and solid end attachments can be avoided throughout.
+\end{lemma}
+
+\begin{proof}
+Move ordered feet on each connected source, initially using spare
+positions to avoid collisions. In source times time their paths
+can avoid the curves of triple preimages by transversality. For
+two feet, coincidence of their images has codimension three in
+source pairs times time and can likewise be avoided. A foot may
+cross a double curve. Uniformly small balls of radius \(3h\)
+about the feet meet at most two embedded patches each. Indeed at
+each foot take graph charts of all preimages, exclude the compact
+remainder and use a finite cover in time. Choose the balls disjoint
+and clear of the terminal balls and \(a\).
+
+Cut each normal segment at \(2h\), reserving radius \(h\) for the
+flare. Enlarge the terminal balls slightly across the straight
+collars and cut there. These choices are possible at both ends
+by embeddedness. Identify the moving exteriors by isotopy extension
+fixing \(a\). The exterior of finitely many disjoint balls in
+three-space, even punctured, is simply connected. Thus the two end
+arcs and two paths of cut points bound a parameter square for each
+axis. Fill it smoothly, with interior in the open exterior and
+transverse collar germs at the cuts. Pause the motions at both
+ends to match corner data.
+
+Perturb the free interiors relative to the boundary. For an axis
+\(\alpha(s,t)\), zero spatial velocity \(\partial_s\alpha=0\)
+imposes three conditions on two parameters. Its space-time surface
+can miss the one-dimensional triple trace in dimension four.
+At equal time two distinct axis parameters, possibly on the same
+arc, coincide in expected dimension \(3-3=0\). A pair coincidence
+on the background has dimension \(5-6=-1\), and a three-axis
+coincidence has dimension \(4-6=-2\). Use independent variations as in \eqref{eq:dim}. At the
+cuts, strict exteriority separates each cut point from nonadjacent
+parameters, and the end arcs embed. One may perturb flatly at the
+boundary and restore short straight germs by a \(C^1\)-small cutoff,
+using this separation and local injectivity.
+
+For a smooth orthonormal frame \(E_1,E_2\) normal to the axis, the map
+\[
+ (t,s,y_1,y_2)\longmapsto(t,\alpha(s,t)+y_1E_1(s,t)+y_2E_2(s,t))
+\]
+has invertible derivative at zero offset. Compactness gives uniform
+local injectivity and full rank at small offsets, including across
+the cuts. A frame exists on the square and the angular phase at a
+circular exit is free. Smooth positive tapers preserve rank since the longitudinal
+coordinate and the angular derivative remain independent. If new
+quadruples persisted at widths tending to zero, take a limit of
+times and parameters. Distinct tube preimages cannot limit to
+the same axis parameter, nor can old preimages coalesce. The limit
+would be a core on an old triple, two cores on the background, or
+three coincident cores. All were excluded.
+
+Use widths below \(h/2\) so free tubes miss the inner foot balls.
+In each, the flare and its own sheet form one embedded patch beside
+at most one other. For a curved foot \(z=g(u)\) in tangent coordinates,
+carry the flat turn to the graph by adding \(\beta(z/\eta)g(u)\)
+to \(z\), with cutoff one at zero and zero along the outgoing
+cylinder. On \(|u|=O(\eta)\) the vertical derivative is
+\(1+O(\eta)>0\). At the other end use the separate exit collars.
+Thin the end tubes first to a common width below the bounds for
+both ends and this particular motion. Old quadruple events are
+untouched since the feet and axes miss the triple trace.
+
+Glue by physical collar coordinates on the specified branches.
+The source changes by disk replacement or by joining two spheres
+along deleted disks. The resulting family of oriented spheres
+projects submersively to the time interval and is trivialized
+by lifting the time vector field. A pause corrects the final parametrization since
+\(\Diff^+(S^2)\) is path connected~\cite{Diff}.
+\end{proof}
+
+A lone terminal sphere in an empty ball can also be withdrawn
+along an embedded axis clear of triples and other tubes. Interpolate
+its meridian to a small cap, matching the final cylinder, using
+\eqref{eq:regular} with a cylindrical end. Retract inside an
+embedded normal neighborhood of the axis and flatten the foot.
+The moving cap meets at most two old sheets at a time.
+
+\section{An operation in a complementary region}\label{sec:insert}
+
+Call a component of \(\R^3\sm f(S^2)\) a \emph{chamber}. At a
+transverse triple three signs choose a local octant, each sign
+referring to the side of a sheet into which its normal points
+\((+)\) or the opposite side \((-)\). In a chamber
+\(U\) of a generic immersion \(f\) take a closed ball about \(P\) of
+radius \(R_*>4\rho\). Choose an orthonormal frame \(b_1,b_2,b_3\)
+of either handedness. Insert three fingers with round tips of radius
+\(\rho\) centered at \(P-\rho b_i\), their rear cylinders leaving
+along \(-b_i\). The fourth finger ends in a \emph{bubble} of radius
+\(\delta=\rho/100\) centered at \(P\), leaving along
+\(u=(b_1+b_2+b_3)/\sqrt3\). Give the four fingers distinct feet on \(f\).
+Write \(D_{m,\sigma}(f;U)\) for the resulting class, where \(m\)
+counts the negative signs and \(\sigma\) is the bubble sign.
+There are eight possibilities, \(0\le m\le3\) for \(\sigma=+1\)
+and \(1\le m\le4\) for \(\sigma=-1\).
+
+In coordinates \(x\) about \(P\) the three ordinary spheres have
+equations \(|x|^2+2\rho x_i=0\). They meet at zero and
+\(-2\rho(1,1,1)/3\), both off the bubble. Its intersections with
+any two tips have
+\[
+ x_i=x_j=-\delta^2/(2\rho),\qquad x_k^2=\delta^2-\delta^4/(2\rho^2)>0.
+\]
+These eight triples are transverse, with absolute determinants of
+the radius vectors \(\rho^3\) and \(\rho^2|x_k|\), respectively.
+Trimming changes none of them. Ordinary necks begin beyond depth
+\(3\rho/2\), clear of the other tips. For \(\eta<\delta/100\)
+each bubble neck coordinate is at least
+\((\delta-4\eta^2/\delta)/\sqrt3-\sqrt8\,\eta>0\).
+Choose exterior axes as in Lemma~\ref{lem:tubes}. They may cross
+old sheets, so all departure signs are available. They can miss
+double curves and meet sheets transversely by general position,
+giving generic attachments at small width.
+
+\begin{lemma}\label{lem:op}
+The insertion is well defined for \(f,U,m,\sigma\). For a fixed
+excluded point \(a\), insertion in its chamber defines eight pairwise
+commuting maps on \(\C_a=\pi_0\{f\in\I:a\notin f(S^2)\}\),
+using balls and solid attachments missing \(a\).
+\end{lemma}
+\begin{proof}
+Since two ordinary signs coincide, both parities of matching
+permutation are available. For frame matrices \(V,W\), choose a matching
+permutation matrix \(\Pi\) so that \(W\Pi V^{\mathsf T}\) is a rotation.
+It matches the diagonals too. This identifies directions in the ball.
+The feet move separately on the connected source by Lemma~\ref{lem:tubes}.
+
+Join centers in \(U\), avoiding \(a\) if required. More generally
+one may use a center path in the complement of a moving background.
+Its minimum clearance is positive. Plan a smaller common traveling
+ball and a common smaller tip size, extending the end axes radially
+inwards to the new cut. Plan the exterior motion before choosing
+a width below its bound, both end bounds and one hundredth of the
+new bubble radius. Thin the necks first. Then shrink all four tips
+at fixed ratio, exposing each cylinder only up to its current neck.
+The separations above persist. Transport the small assembly by
+translations and rotations and use Lemma~\ref{lem:tubes} outside.
+Reverse the preparation at the other end.
+
+A compact homotopy missing \(a\) leaves a common neighborhood of \(a\) empty. Insert in a fixed small ball there to obtain a map on classes.
+For commutation use two disjoint balls nearby and eight feet on the
+original sphere. Reserve paths from \(a\) to both balls, each missing
+the other ball. Choose disjoint axes missing those paths and then
+thin tubes. After either insertion the other ball is accessible
+from \(a\) and its feet remain free. The same configuration realizes
+both compositions.
+\end{proof}
+
+\section{From a crossing to four fingers}\label{sec:cross}
+
+\begin{proposition}\label{prop:cross}
+Take close generic slices \(f_-,f_+\) bracketing just one generic
+quadruple event. Omit one sheet. On \(f_+\) choose an octant at the
+remaining triple, in chamber \(U\). Its three sides give three signs. Let \(\sigma\) be the side of the omitted
+sheet containing the triple and \(m\) the number of negatives among
+all four. Then
+\begin{equation}\label{eq:cross}
+                     [f_-]=D_{m,\sigma}(f_+;U).
+\end{equation}
+The comparison can avoid \(a\) if the given homotopy does.
+When \(U\) contains \(a\), the insertion is exactly the pointed
+operation of Lemma~\ref{lem:op}.
+\end{proposition}
+
+\begin{proof}
+\emph{Straightening.}
+Take the crossing at time zero. The four trace sheets have defining functions \(g_i\) which are coordinates by transversality. Set
+\[
+ y_i=g_i\int_0^1\partial_i t(\lambda g)\,d\lambda,\qquad
+ \sum_i y_i=t .
+\]
+Each coefficient is nonzero at zero since the intersection of the
+other three sheets projects submersively to time. Thus the \(y_i\)
+are coordinates with the same zero sets. A signed permutation of
+the first three gives positive spatial coordinates \(X\) making
+the chosen octant positive, with labels reordered accordingly.
+The retained planes are \(X_i=0\), the fourth is \(v\cdot X=t/\sqrt3\)
+with \(\sqrt3 v_i=\pm1\).
+
+Realize the charts by supported ambient isotopies. Indeed for
+a centered positive chart \(\varphi\), the embeddings
+\(\varphi(\lambda x)/\lambda\) extend to \(D\varphi(0)x\) at zero.
+Connect the derivative to the identity in \(\mathrm{GL}^+(3,\R)\)
+and apply isotopy extension on a small ball, smoothly in time.
+Take times \(\pm\sqrt3 b\) so small that the \(3b\)-ball contains
+only these four disks and misses \(a\) if necessary. Compactness
+outside the four source neighborhoods gives this isolation. For
+unequal end times we can shorten the interval first. On the remaining positive-time interval choose
+\(X=(d,d,d)\), \(0<d<b/4\). It stays in the specified octant since
+\(|v\cdot X|\le\sqrt3d<b\le t/\sqrt3\). Transport along this path by
+Lemma~\ref{lem:op}.
+
+\smallskip\noindent\emph{Detour.}
+Put \(L=b/20,\ r=L/10,\ \rho=L/100,\ \delta=\rho/100\).
+Use height \(z=-v\cdot X\). Modify a disk of radius \(L\) on the
+fourth plane as its rim goes from \(b\) to \(-b\). End with a bubble
+about zero, pole at \(-\delta v\), and a straight tube to the foot
+\(bv\). Interpolate the radius and height of the flat disk linearly
+to this meridian, with the same time fraction as the moving rim.
+Condition \eqref{eq:regular} gives an embedded disk. The pole height
+remains positive and all other points have positive transverse
+radius. It misses zero, the sole retained triple. The final pole and rim normals are both \(-\sigma v\), giving bubble sign \(\sigma\).
+Pause the later background for the rest of the construction.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.92cm,y=.8cm,line width=.6pt]
+\foreach \x in {0,4.55,9.1}{
+ \begin{scope}[shift={(\x,0)}]
+ \draw[dashed,thin] (-1.73,0)--(1.73,0);
+ \draw[densely dotted,thin] (0,-1.16)--(0,1.28);
+ \fill (0,0) circle (1.35pt);
+ \node[below right,inner sep=1.6pt] at (0,0) {\(\scriptstyle 0\)};
+ \end{scope}
+}
+\draw (-1.7,.86)--(1.7,.86);
+\draw[->] (1.03,.86)--(1.03,1.3);
+\foreach \k in {-1,1}{
+ \begin{scope}[shift={(4.55,0)},xscale=\k]
+ \draw (0,.68) .. controls (.78,.68) and (.49,0) .. (1.17,0)--(1.7,0);
+ \end{scope}
+ \begin{scope}[shift={(9.1,0)},xscale=\k]
+ \draw (0,.52) .. controls (.56,.52) and (.71,-.23) .. (.18,-.48)
+   .. controls (.105,-.52) and (.105,-.55) .. (.105,-.61)
+   --(.105,-.78) .. controls (.105,-.92) and (.18,-.94) .. (.35,-.94)
+   --(1.7,-.94);
+ \end{scope}
+}
+\draw[->] (9.1,.52)--(9.1,1.02);
+\draw[->] (10.13,-.94)--(10.13,-.5);
+\node at (0,-1.44) {\(\text{Before}\)};
+\node at (4.55,-1.44) {\(\text{At the crossing time}\)};
+\node at (9.1,-1.44) {\(\text{After}\)};
+\end{tikzpicture}
+\caption{The fourth disk avoids the retained triple at zero.
+Height is \(-v\cdot X\). Arrows indicate the normal for \(\sigma=+1\).}
+\label{fig:bypass}
+\end{figure}
+
+\smallskip\noindent\emph{Bending the stem.}
+Keep the foot on the fourth disk. Put \(u=(1,1,1)/\sqrt3\).
+Take a smooth path \(\nu\) of unit vectors from \(v\) to \(u\)
+transverse to the coordinate great circles and missing their
+pairwise intersections. For a cutoff \(\beta\) decreasing from one to zero on \([4L,6L]\) and constant elsewhere, use the axes
+\[
+             \gamma_\lambda(q)=q\nu(\lambda\beta(q)),\qquad
+             0\le\lambda\le1 .
+\]
+Since \(|\gamma_\lambda(q)|=q\) for \(q>0\), these are regular
+embedded arcs. Rotate the bubble, neck and inner cylinder rigidly
+by a smooth lift of \(\nu(\lambda)\) to rotations starting at the
+identity. On \(3L\le q\le7L\) use circular normal sections with
+this inner frame and the original outer frame. Transport the inner frame along the arc. The outer angular discrepancy
+lifts to a real angle on \(0\le\lambda\le1\), starting at zero.
+Correct it by a rotation supported towards the outer end. Compactness and local tubular injectivity give a common positive width. The nonstraight part is separated by
+radial gaps from both cap and foot, with straight collars at the
+joins. Thus the whole fourth disk stays embedded and misses zero.
+
+\smallskip\noindent\emph{Extraction.}
+For \(0\le s\le L\) replace the three planes simultaneously by
+\begin{equation}\label{eq:graph}
+ X_i=s\psi\left(\sum_{j\ne i}(X_j-s)^2/r^2\right),
+                  \qquad P_s=(s,s,s),
+\end{equation}
+where \(\psi\) is smooth nonincreasing, one up to \(1/4\) and zero
+from one on. Their flat tops meet at \(P_s\).
+The marked source point on each plane moves with coordinates
+\((s,s)\), and its tangent map is unchanged. Carry the bubble
+there by replacing the inner axial station \(q\) by
+\(\phi_s(q)=q+\sqrt3s\,\xi(q)\). Take \(\xi\) one up to \(L/8\),
+zero from \(23L/8\) on and \(-2/(5L)\le\xi'\le0\), by smoothing
+a linear ramp from \(L/4\) to \(11L/4\). Then
+\(\phi_s'\ge1-2\sqrt3/5>0\), so only the straight stem shortens.
+At \(s=L\) stop the bubble. Round the three tops to tips of radius
+\(\rho\) at \(P=P_L\) by interpolating meridians on disks of radius
+\(2r\) centered at the projections of \(P\) onto the planes.
+
+\emph{Exclusion of quadruples.} Throughout these
+motions every common point of the first three sheets is in
+\([0,s]^3\), since \(0\le X_i\le s\) on sheet \(i\). Within
+\(D=|X-P_s|\le\rho/64\) their only common point is \(P_s\).
+For the graphs this follows from flatness. During rounding put
+\(w_i=s-X_i,\ R_i^2=D^2-w_i^2\). At source radius \(t\ge\rho/4\)
+the graph radius is at least \(\rho/4\) and the round depth at
+least \((1-\sqrt{15}/4)\rho>\rho/32\). Hence before halfway the
+interpolated radius is at least \(\rho/8\), and from halfway the
+depth exceeds \(\rho/64\). On the remaining front interval,
+\[
+      R_i=t,\qquad 0\le w_i\le\rho-\sqrt{\rho^2-R_i^2}\le R_i^2/\rho.
+\]
+Since \(0\le w_i\le D\le\rho/64\), we get \(64w_i^2\le R_i^2\).
+At a triple, \(\sum w_i^2=D^2\) and \(\sum R_i^2=2D^2\).
+Thus \(64D^2\le2D^2\), forcing \(D=0\).
+
+The cube has norm bound \(\sqrt3 L<2L\). The fourth disk from
+station \(3L\) on lies outside it even allowing transverse radius
+\(L\). On the straight part a point in the cube satisfies
+\[
+               \phi_s(q)=u\cdot X\le\sqrt3s=\phi_s(0).
+\]
+It follows that \(q\le0\), on the uncut hemisphere at distance
+\(\delta<\rho/64\) from \(P_s\). The isolation just proved excludes
+every quadruple, including one involving a newly formed triple.
+
+\smallskip\noindent\emph{Identification.}
+The closed ball of radius \(L/3\) about \(P\) lies in the chosen
+octant and misses the later unmodified surface. The open segment from zero to \(P\) identifies its chamber.
+The four straight cylinders cross the boundary at axial distance
+\(\sqrt{(L/3)^2-\eta^2}\) from \(P\) and have collars on both sides. Outside it the centerlines are
+\(P-te_i\), \(L/3\le t\le L\), and
+\(\gamma_1(q)\), \(\sqrt3 L+L/3\le q\le20L\). The inner fourth
+ray points away from the three others. The bend stays beyond
+radius \(4L\) from zero and misses the old double curves by the
+choice of \(\nu\). These disjoint axes end normally at distinct
+regular feet. The pole normals of the first three sheets are unchanged,
+so the signs are precisely the octant signs and \(\sigma\).
+
+Use the moving planar coordinates on each original source branch.
+All replacements agree with the old maps on open rim collars.
+The changes on the first three sheets lie in radius \(2L\), since
+\(L^2+(\sqrt2 L+2r)^2<4L^2\). On the fourth, the bend has norm at most \(6L+\eta<b\), whereas the unchanged outer annulus has norm at least \(b\) after the detour. During the detour use strict interior
+radius in \eqref{eq:regular}. Thus no sheet meets its own exterior,
+and the entire change lies inside \(2b\). Smooth time cutoffs join
+the stages. Only now release the four disk boundaries. Undo the
+straightening on the background, following the center in its moving
+chamber and transporting a reduced round assembly by
+Lemma~\ref{lem:op}. This proves \eqref{eq:cross}.
+\end{proof}
+
+\section{Crossing a wall}\label{sec:wall}
+
+A wall is a patch with just one preimage. Let \(U_+\) and \(U_-\)
+be the adjacent chambers in the directions of the normal and its
+negative.
+\begin{lemma}\label{lem:wall}
+If a positive ordinary finger is available, then
+\[
+               D_{m,\sigma}(f;U_+)=D_{m+1,\sigma}(f;U_-).
+\]
+The reverse passage uses a negative ordinary finger. The comparison may avoid a specified point \(a\) off the surface.
+\end{lemma}
+\begin{proof}
+Straighten the wall to \(x=0\), normal \(e_x\), in a ball of radius
+\(12L\) meeting no other sheet. Use the same scales as above.
+By Lemma~\ref{lem:op} place the insertion at \(p_L=(L,0,0)\) with
+the selected finger based at zero and the other two tips approaching
+along \(e_y,e_z\). Open the selected tip to a graph, decrease \(s\)
+from \(L\) to \(-L\) using
+\[
+        x=s\psi((y^2+z^2)/r^2),\qquad p_s=(s,0,0),
+\]
+and round again using height \(-x\). Translate the lateral tips
+and bubble with \(p_s\). At \(s=0\) the graph is flat. The normal
+at its pole stays \(e_x\) while the approach direction reverses.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.94cm,y=.84cm,line width=.55pt,>=Stealth]
+\foreach \xx/\s/\lab in {0/.88/{s>0},4.4/0/{s=0},8.8/-.88/{s<0}}{
+ \begin{scope}[shift={(\xx,0)}]
+ \draw[densely dashed,thin] (0,-1.35)--(0,1.26);
+ \foreach \k in {-1,1}{
+   \begin{scope}[yscale=\k]
+   \draw (0,1.26)--(0,.87)
+    .. controls (0,.53) and (\s,.48) .. (\s,.13)--(\s,0);
+   \end{scope}
+ }
+ \begin{scope}[shift={(\s,0)}]
+  \foreach \k in {-1,1}{
+   \begin{scope}[xscale=\k]
+   \draw (0,0) .. controls (.43,0) and (.52,-.53) .. (.19,-.71)
+   .. controls (.075,-.775) and (.075,-.8) .. (.075,-.92)
+   --(.075,-1.33);
+   \end{scope}
+  }
+  \draw[->] (0,0)--(.57,0);
+  \fill (0,0) circle (1.3pt);
+  \node[above right,inner sep=2pt] at (.04,0) {\(\scriptstyle p_s\)};
+ \end{scope}
+ \node at (0,-1.67) {\(\lab\)};
+ \end{scope}
+}
+\end{tikzpicture}
+\caption{A section of the wall and one lateral tip. The pole
+normal stays fixed while the direction of approach reverses.}
+\label{fig:switch}
+\end{figure}
+
+For the stems use a smooth cutoff \(\chi\) equal to
+one through \(L\) and zero from \(2L\) on. Put
+\(A=\chi(q)s+(1-\chi(q))L\). Use the three outgoing axes
+\[
+       (A,-q,0),\qquad (A,0,-q),\qquad
+       (A+\chi(q)sq/L,q,q)
+\]
+for the lateral tips and the bubble, respectively. Continue each
+neck along its ray to these curves. The initial bubble direction
+is proportional to \((s/L,1,1)\), the required diagonal at both
+ends. The axes are stationary for \(q\ge2L\). In the three disjoint
+open half-planes determined by their \((y,z)\)-rays, change \(x\)
+to the required \(\pm L\) between \(5L\) and \(6L\), then turn
+normally to separate feet on the wall near \(q=7L\).
+There is room since \(\sqrt{1+2\cdot7^2}<12\). The arcs are regular by their linear lateral coordinates before the turns. Compactness gives a uniform tube radius.
+
+The lateral fingers lie respectively in \(y\le0\) and \(z\le0\).
+The bubble neck has both \(y,z>0\) by the estimate of
+Section~\ref{sec:insert}, and so does its thin stem. Only the
+spherical part could complete a quadruple. Within \(\rho/64\) of
+\(p_s\) the same estimate \(64w_i^2\le R_i^2\) applies to the
+three other sheets, with depth measured in the current approach
+direction. For the flat top the depth is zero. Thus their only
+common point there is \(p_s\). Away from the separate flares
+there are only these four embedded patches. At each end the ball
+of radius \(L/3\) about \(p_s\) is empty of the original wall and
+has four straight exits. Lemma~\ref{lem:op} identifies the ends
+and permits undoing the chart.
+\end{proof}
+
+\section{Four and five auxiliary spheres}\label{sec:tests}
+
+In a two-parameter family, \eqref{eq:dim} predicts isolated
+fivefold points. We use a loop around one such point to compare
+operations in \(\C_a\), keeping the insertion in the chamber of \(a\). Fix any generic representative \(f\) of a class \(x\).
+In an empty box near \(a\), with a clear path from its top to \(a\)
+outside the box, mount four or five spheres on separate fingers of
+\(f\). Before rescaling into the box use centers and squared radii
+\[
+      c_i=(i,i^2,-i^3),\qquad R_i^2=|c_i|^2+u+vi^4,
+                    \qquad i=1,\ldots,n .
+\]
+Here \(u,v\) are scalar parameters. Choose each orientation freely.
+Then \(P_X(i)=|X-c_i|^2-R_i^2\) for the polynomial
+\begin{equation}\label{eq:P}
+        P_X(z)=|X|^2-u-2X_1z-2X_2z^2+2X_3z^3-vz^4 .
+\end{equation}
+
+\emph{Realization on one source.}
+Lead each cylinder vertically downwards from the lowest pole of
+its sphere. On that ray \(X_1=i,\ X_2=i^2,\ X_3<0\), so \(P_X(j)\)
+strictly decreases with \(j\) for small \(|v|\). Thus the pole
+misses all other spheres and no two spheres meet on the ray.
+For \(j>i\) the ray starts inside sphere \(j\) and exits transversely
+below its center. For \(j<i\) it starts outside and stays outside.
+The rays are disjoint and clear of the upward corridor near the
+vertical axis. Continue below the experiment by disjoint fixed arcs
+to \(f\), missing its double curves, \(a\) and the access path.
+Choose widths after fixing the compact parameter ranges. The cuts and tubes introduce no additional quadruples.
+Indeed the cylindrical portions are clear of double curves,
+and the pole neighborhoods miss all other sheets.
+
+At \(v=0,\ u<0\) four labels cannot be roots of \eqref{eq:P} since
+that would force the cubic to vanish identically, giving \(X=0,\ u=0\).
+This state represents \(x\). Indeed decrease \(u\), stopping just
+before the smallest sphere shrinks to a point. At \(u=-|c_i|^2\)
+we have \(P_{c_i}(j)=2(|c_i|^2-c_i\cdot c_j)<0\) for \(j>i\).
+The tiny sphere therefore lies in a ball missing the remaining
+surfaces. Withdraw it along its ray as in Section~\ref{sec:tubes}
+and repeat in increasing label order. Fix positive stopping radii
+before choosing tube widths.
+
+\smallskip\noindent\emph{Which sheet can be omitted?}
+Write \(s_k(I)\) for the elementary symmetric functions of four
+labels \(I\) and \(\pi_I=\prod_{i\in I}i\). At a common point,
+\(P_X(z)=-v\prod_{i\in I}(z-i)\). Equating coefficients gives exactly
+\begin{equation}\label{eq:disc}
+ X=vb_I,\qquad u=v\pi_I+v^2|b_I|^2,\qquad
+ b_I=\tfrac12(-s_3(I),s_2(I),s_1(I)).
+\end{equation}
+At zero parameters any three normals at zero are independent by
+the Vandermonde determinant. The other triple of the same three
+spheres is the reflection in the plane of their centers, hence
+also transverse. Pairs meet transversely in circles. These properties
+persist nearby.
+
+Omit \(j\in I\) and let \(X\) now be the nearby triple of
+\(J=I\sm\{j\}\). Subtracting the quartic with the four specified
+roots gives
+\[
+ P_X(z)=-v\prod_{i\in I}(z-i)+A\prod_{i\in J}(z-i),\qquad
+ X=vb_I+A d_J,\quad d_J=\tfrac12(-s_2(J),s_1(J),1).
+\]
+The constant term gives
+\[
+ u-v\pi_I-v^2|b_I|^2
+ =A\big(\pi_J+2v b_I\cdot d_J+A|d_J|^2\big).
+\]
+The parenthesis is positive near zero since \(A\to0\) and \(\pi_J>0\). Thus on crossing
+\eqref{eq:disc} transversely, \(A\) changes sign simply and its sign
+on either side is independent of \(j\). This also proves transversality
+of the event. Since \(P_X(j)=A\prod_{i\in J}(j-i)\), the signs
+alternate in label order. Two omissions are \emph{eligible}, meaning
+their triple lies outside the omitted sphere. From either triple the
+upward ray immediately lies outside all four, since
+\(\partial_{X_3}P_X(i)=2(X_3+i^3)>0\) there and above.
+
+\smallskip\noindent\emph{Four spheres.}
+Take \(v=0\), cross \(u=0\) once, and let \(m\) count the inward
+spheres. Write \(y\) for the positive-side class. Apply
+\eqref{eq:cross} backwards, inserting on the negative side \(x\).
+The upward octant has access to \(a\) and its signs, including the
+omitted sign, are the four exterior signs. Hence
+\(y=D_{m,\sigma}x\) for either eligible omission \(1,3\).
+For \(1\le m\le3\) give these two labels opposite orientations.
+The total \(m\) stays fixed as the bubble sign changes.
+The same \(y\) gives \(D_{m,+}x=D_{m,-}x\) for every \(x\).
+Write \(D_m\) for the common map, including the sole choices at
+\(m=0,4\). Using omissions \(2,4\) on the positive side gives
+\(x=D_m y\), so \(D_m^2=\id\).
+
+\smallskip\noindent\emph{Five spheres.}
+Give \(M\) of the five spheres inward normals, \(1\le M\le4\).
+Traverse a small circle about parameter zero starting at \(u<0,v=0\).
+For the four labels \(I\) missing \(i\), the five curves
+\eqref{eq:disc} have distinct slopes \(du/dv=120/i\) at zero.
+Each meets the circle twice transversely, once for each sign of
+\(v\). This gives ten events, the configuration of Nowik's ten-term
+relation \cite[Theorem~2.1]{Ten}. At each event
+\[
+                         P_X(i)=-v\prod_{j\in I}(i-j).
+\]
+Thus one event of each pair is outside the fifth sphere and the
+other inside. Choose slices close enough that this sign persists
+at all nearby triples. Express the next class by insertion on the
+preceding slice using an eligible omission among the four. Outside,
+the upward path is clear. Inside, it crosses the fifth sphere exactly
+once, on an ordinary patch exterior to the other four. Apply Lemma~\ref{lem:wall} there. This move is available because the fifth
+sphere is part of the same connected source.
+
+If sphere \(i\) faces outwards the four have \(M\) negative signs,
+and the inside event requires a change from negative to positive,
+leaving \(M-1\). If it faces inwards the four have \(M-1\), and the
+change leaves \(M\). In both cases the required sign occurs. If it
+occurs just once, choose the other eligible omission to keep this
+sign on an ordinary tip. Each missing label therefore contributes
+one \(D_M\) and one \(D_{M-1}\). Returning to \(x\), commutation
+and involutivity give
+\[
+             x=(D_MD_{M-1})^5 x=D_MD_{M-1}x .
+\]
+Applying \(D_M\) and varying \(M\) proves \(D_0=D_1=\cdots=D_4\)
+on \(\C_a\).
+
+\section{Returning to the sphere}\label{sec:end}
+
+\begin{proof}[Proof of the main theorem]
+For any fixed chamber choose \(a\) there before inserting, use
+the equality of the pointed operations, then forget \(a\). This
+removes the signs in that chamber. Join it to the unbounded chamber
+by a path transverse to the surface and missing its multiple points.
+At each wall choose signs allowing Lemma~\ref{lem:wall}. Repeat the
+pointed comparison in the next chamber with a new point. No puncture
+is carried through a sheet during a pointed homotopy.
+
+Insertion in the unbounded chamber defines a single map \(D\) on
+\(\C\), since any compact homotopy leaves a distant ball free.
+Keeping a ray from a distant \(a\) to infinity clear of two insertions
+identifies their composition with \(D_m^2\) after forgetting \(a\).
+Thus \(D^2=\id\). By \eqref{eq:cross}, each crossing of a generic
+homotopy \(H:f\leadsto g\) acts by this same map, giving
+\[
+                              [g]=D^{q(H)}[f].
+\]
+Hirsch--Smale supplies an unrestricted homotopy from \(e\) to every
+immersion. Hence all classes lie in the orbit of \([e]\), of size
+at most two. Max--Banchoff separates \([e]\) from \([-e]\).
+The involution therefore exchanges them, proving the parity criterion.
+The four-sphere path realizes a single crossing, so one event
+suffices between any two generic representatives in opposite classes.
+\end{proof}
+
+\subsection*{Which class contains the two-lobed sphere?}
+We also answer Seidel's Question~1.8 \cite{Seidel} negatively.
+His two-lobed sphere \(j\) can reach an embedding without a quadruple point.
+With the outer normal we have \(j\qsim-e\). Take two outward unit spheres centered at
+\((\pm c,0,0)\), \(0<c<1\), remove small disks at their axial poles
+in the overlap and join by a thin bridge inside both balls. Both
+departure signs are negative.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.32cm,y=1.32cm,line width=.62pt,>=Stealth]
+ \draw[thin] (-3.18,0)--(3.18,0);
+ \foreach \sg in {-1,1}{
+   \begin{scope}[xscale=\sg]
+   \draw (-2.80,0) arc[start angle=180,end angle=18,radius=1.65]
+     .. controls (.488,.301) and (.43,.16) .. (.27,.16) --(0,.16);
+   \draw[->] (-2.3167,1.1667)--(-2.621,1.471);
+   \node at (-1.48,.67) {\(\scriptstyle 1\)};
+   \end{scope}
+ }
+ \node at (0,.57) {\(\scriptstyle 2\)};
+ \node at (0,1.63) {\(\scriptstyle 0\)};
+ \node[below] at (0,-.01) {\(\scriptstyle r=0\)};
+\end{tikzpicture}
+\caption{A meridian for \(j\). The arrows indicate the outer normal
+on the two lobes. The numbers are winding numbers after revolution.}
+\label{fig:j}
+\end{figure}
+
+The profile of Figure~\ref{fig:j} agrees up to planar isotopy with \cite[Figure~1]{Seidel}.
+After aligning pole collars, match neighborhoods of the crossing
+and edges in a large half-disk. The branch pairings and cyclic orders
+agree, with the loop below the crossing. Including the outer boundary
+gives a connected planar graph, so the remaining regions are disks.
+Extend over them and use disk isotopy relative to the boundary
+\cite{Diff}. Revolution preserves the double circle throughout.
+
+Separate the spheres, moving the bridge feet off the impending
+tangency. There are only two background sheets. In disjoint balls
+perform identical generic eversions one after the other. Apply
+Lemma~\ref{lem:tubes} to carry the bridge with negative departures,
+preserving all events. The two eversions contribute equal counts and the bridge adds none. Now the negative sides are exterior. Straighten the bridge
+between the facing feet to give an embedded inward dumbbell and
+round it to \(-e\). After perturbing away from the isolated
+quadruple events we have a generic path of even count. The even-count implication alone gives \(j\qsim-e\). By \cite[Theorem~1.7]{Seidel} the
+homotopy must still have triple points.
+
+\begin{thebibliography}{9}
+\bibitem{HirschImm} M. W. Hirsch, \emph{Immersions of manifolds},
+Trans. Amer. Math. Soc. \textbf{93} (1959), 242--276.
+\bibitem{Hirsch} M. W. Hirsch, \emph{Differential topology}, Graduate Texts in
+Mathematics 33, Springer, 1976.
+\bibitem{MB} N. Max and T. Banchoff, \emph{Every sphere eversion has a quadruple point},
+Contributions to Analysis and Geometry, Johns Hopkins Univ. Press, 1981, 191--209.
+\bibitem{Nowik} T. Nowik, \href{https://arxiv.org/abs/math/9808046}{\emph{Quadruple points of regular homotopies of surfaces in \(3\)-manifolds}},
+Topology \textbf{39} (2000), 1069--1088.
+\bibitem{Ten} T. Nowik, \href{https://arxiv.org/abs/math/9903161}{\emph{Finite order \(q\)-invariants of immersions of surfaces into \(3\)-space}},
+Math. Z. \textbf{236} (2001), 215--221.
+\bibitem{Seidel} J. Seidel, \emph{An invariant for triple-point-free immersed spheres},
+\href{https://arxiv.org/abs/2506.21130v2}{arXiv:2506.21130v2} (2025).
+\bibitem{Smale} S. Smale, \emph{The classification of immersions of spheres in Euclidean spaces},
+Ann. of Math. (2) \textbf{69} (1959), 327--344.
+\bibitem{Diff} S. Smale, \emph{Diffeomorphisms of the \(2\)-sphere},
+Proc. Amer. Math. Soc. \textbf{10} (1959), 621--626.
+\end{thebibliography}
+\end{document}

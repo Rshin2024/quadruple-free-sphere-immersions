@@ -1,3 +1,4 @@
+import SeidelBound
 import MarkedComparison
 import SphereStatement
 import SmaleConnectivity
@@ -9,15 +10,15 @@ import SphereMinimum
 import RouteRelative
 import Tube
 import MountSigned
-import AccessGeneric
+import Access
+import PlaceAngles
+import Room
+import Sleeve
+import Relation
+import Pass
+import DescentData
 
-/-!
-# Global formalization of sphere immersions
-
-This entry point ties together the verified constructions. The target is
-SphereQ.TwoPathComponents. The equivalence target_iff is NOT a proof of
-either side. See README.md for the list of open mathematical inputs.
--/
+/-! Entry point for the upper bound on components. See SeidelBound.lean. -/
 #print axioms SphereQ.smale
 #print axioms SphereQ.connected_immersion_space
 #print axioms SphereQ.path_iff_regular
@@ -36,3 +37,16 @@ either side. See README.md for the list of open mathematical inputs.
 #print axioms Mount.Window.four_cross
 #print axioms Mount.Window.five_cross
 #print axioms SphereQ.classification_of
+#print axioms SphereQ.placement_connected
+#print axioms SphereQ.Convert.crossing_kit
+#print axioms SphereQ.Attachments.Sized.identify
+#print axioms SphereQ.Attachments.Sweep.transport
+#print axioms SphereQ.Attachments.align
+#print axioms SphereQ.Attachments.Pass.both_sides
+#print axioms SphereQ.Rooms.connect
+#print axioms SphereQ.Sleeves.Input.build
+#print axioms SphereQ.Insertion.collapse
+
+#print axioms SphereQ.SeidelBound.at_most_two
+#print axioms SphereQ.SeidelBound.three_immersions
+#print axioms SphereQ.SeidelBound.remove_even
