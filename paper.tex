@@ -1,0 +1,2156 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,textwidth=6.08in,textheight=8.82in,centering,headsep=17pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+\else
+  \usepackage{unicode-math}
+  \setmathfont{latinmodern-math.otf}
+\fi
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Regular homotopies of immersed spheres without quadruple points},
+ pdfsubject={A proposed proof of the two-component classification}}
+\usepackage{bookmark}
+
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathcal C}
+\newcommand{\Qfree}{\mathcal I}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\sm}{\mathbin{\backslash}}
+\DeclareMathOperator{\Imm}{Imm}
+\DeclareMathOperator{\Diff}{Diff}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\SO}{SO}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\clB}{\overline B}
+\newcommand{\qsim}{\mathrel{\sim_Q}}
+\newcommand{\signset}{\{+1,-1\}}
+\setlength{\emergencystretch}{1.1em}
+\allowdisplaybreaks[1]
+\clubpenalty=8000
+\widowpenalty=8000
+\displaywidowpenalty=8000
+\raggedbottom
+
+\title[Immersed spheres without quadruple points]{Regular homotopies of immersed spheres\\ without quadruple points}
+\date{}
+\begin{document}
+
+\begin{abstract}
+We give a proposed proof that the space of immersions of \(S^2\) in
+\(\R^3\) without quadruple points has precisely two path components.
+For generic endpoints the criterion is the parity of the number of
+quadruple events in an unrestricted generic regular homotopy. The geometric step replaces a crossing of four sheets
+by an insertion in a complementary region. We construct the replacement
+on four specified source disks and determine how it changes upon passage
+through an ordinary sheet. A family of five round spheres then gives a
+relation among the insertion operations on regular homotopy classes.
+We apply the criterion to the two-lobed surface of revolution considered
+by Seidel.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+An immersion of the sphere can be turned inside out if self-intersections
+are allowed \cite{SmaleImm}. Every such eversion passes through a quadruple
+point \cite{MB,NowikParity}. What happens if triple points are allowed
+throughout the homotopy but quadruple points are forbidden?
+
+Give the space of smooth immersions the \(C^\infty\) topology and put
+\[
+ \Qfree=\Imm_{<4}(S^2,\R^3)
+ =\{f\in\Imm(S^2,\R^3):\ \# f^{-1}(x)\leq 3\text{ for all }x\in\R^3\}.
+\]
+A regular homotopy in \(\Qfree\) will be called \emph{\(Q\)-free}.
+We write \(f\qsim g\) if such a homotopy joins \(f\) to \(g\). The
+definition counts distinct preimages, including at tangencies. Orient the
+source so that the inclusion \(e\colon S^2\hookrightarrow\R^3\) has
+outward normal. The immersion \(-e\) is the antipodal parametrization of
+the same sphere. Its normal points inwards.
+
+For a generic regular homotopy \(H\) write \(q(H)\) for the number of
+quadruple events, without signs. Nowik's theorem on closed regular
+homotopies implies that \(q(H)\bmod 2\) depends only on the generic
+endpoints \cite[Theorem 2.2]{NowikParity}. Seidel
+\cite[Question 1.6]{Seidel} asks whether there are more than two
+components of \(\Qfree\). This question concerns the sufficiency of
+the parity obstruction. We give the following proposed answer.
+
+\begin{theorem}\label{thm:main}
+The space \(\Qfree\) has exactly two path components, represented by
+\(e\) and \(-e\). For generic immersions \(f,g\) and any generic regular
+homotopy \(H\) from \(f\) to \(g\),
+\[
+                    f\qsim g\quad\Longleftrightarrow\quad
+                    q(H)\equiv0\pmod 2.
+\]
+If \(f\) and \(g\) lie in different components, the minimum of \(q(H)\)
+over generic regular homotopies between them is one.
+\end{theorem}
+
+\begin{corollary}\label{cor:seidel}
+Let \(j\) be the surface of revolution of \cite[Figure~1]{Seidel},
+with its outer normal as in \cite[Example~5.2]{Seidel}. Then
+\(j\qsim -e\). In particular there is a regular homotopy of \(j\) to
+an embedding with no quadruple point.
+\end{corollary}
+
+This gives a negative answer to \cite[Question~1.8]{Seidel}.
+Every homotopy in the corollary must nevertheless have a triple point
+by \cite[Theorem~1.7]{Seidel}. No estimate for the Willmore energy along
+such a homotopy is asserted.
+
+\subsection*{Outline of the argument}
+At a generic quadruple point choose three of the four sheets. They meet
+at a triple point which persists on both sides of the event. The
+remaining sheet can be drawn around this point, leaving a small sphere
+attached to the sheet by a tube. The difficulty is to move the resulting
+configuration away from the old triple. In Section~\ref{sec:comparison}
+we push the other three sheets out simultaneously. We follow a triple
+point on their moving tops and carry the small sphere with it. The
+fourth tube stays attached to its original sheet.
+
+The endpoint can be described without reference to the crossing. In
+an empty ball one inserts three round tips with a common point, together
+with a smaller fourth sphere centered at this point. Each is connected
+to the original surface by a thin tube. Initially there are eight
+possible signed operations, even after allowing permutations of the
+three ordinary tips. We compare these operations on classes of spheres
+missing a fixed point. Four auxiliary spheres remove the distinction
+between the two possible signs of the small sphere at a fixed total
+number of negative signs. Five auxiliary spheres give ten crossings
+around a single parameter value. This is the geometry underlying
+Nowik's ten-term relation \cite[Theorem~2.1]{NowikOrder}. Here we use
+it directly on operations on classes, with no finite-order hypothesis.
+
+The order of the geometric steps matters. A permutation preserving
+every sign can be obstructed if the boundaries of the four source disks
+are prescribed. We keep the labels in the local construction and use
+connectedness of the original sphere only in comparing the resulting
+attachments. Appendix~\ref{app:relative} gives the relative obstruction.
+
+\section{Regular homotopies and source disks}\label{sec:prelim}
+
+We fix the standard orientation of \(\R^3\). On an oriented local sheet
+let \(n\) be the induced unit normal. A point on its positive side has
+sign \(+1\), and a point on the other side has sign \(-1\). For a
+transverse triple the three signs specify a germ of a complementary
+region. We call such a germ an \emph{octant}. A \emph{chamber} of \(f\)
+is a connected component of \(\R^3\sm f(S^2)\). Two octants can belong
+to the same chamber.
+
+At times we keep a point \(a\) out of the entire regular homotopy.
+Write \(\C=\pi_0(\Qfree)\) and
+\[
+             \C_a=\pi_0\Imm_{<4}(S^2,\R^3\sm\{a\}).
+\]
+A subscript \(a\) on an equivalence or a class indicates this restriction.
+We will use the forgetful map \(\C_a\to\C\). No injectivity of that
+map is assumed.
+
+\subsection{General position}
+A sheet will always have a specified source neighborhood, even if several
+sheets agree on a subset of their images. We use the following consequences
+of transversality. For the general theorems see \cite[Chapters~2, 3 and 8]{Hirsch}.
+The local strata for immersed spheres are also described in
+\cite[Section~2]{Seidel}.
+
+\begin{lemma}\label{lem:generalposition}
+For a compact source surface the absence of quadruple points is open
+among immersions in the \(C^1\) topology. Every class has a generic
+representative. A regular homotopy with generic endpoints can be perturbed
+relative to its ends so that the following hold.
+\begin{enumerate}
+\item The ordered coincidences of \(r\) distinct source points at the same
+time form a compact smooth manifold of dimension \(4-r\) for
+\(2\le r\le4\), with the possible boundary at the end times. There are
+no fivefold coincidences.
+\item Quadruple events have distinct times. At such an event the four
+trace hypersurfaces in space-time are transverse and any three spatial
+sheet normals are independent.
+\end{enumerate}
+The perturbation preserves avoidance of a specified point or of quadruple
+points if the original family has that property.
+\end{lemma}
+
+\begin{proof}
+For an immersion \(f_t\), a suitable two-dimensional projection of
+\(f_t\) in a source chart has invertible differential at its center.
+On a small convex chart the differential stays so close to its central
+value that the projection has a positive lower Lipschitz bound. This
+bound persists for nearby times and sufficiently close \(C^1\) families.
+A finite covering of source times parameter interval gives a uniform
+lower bound on the distance between distinct preimages of a single
+image point, using any fixed metric on the source. Thus a sequence of
+coincident tuples cannot limit to a partial diagonal. This proves
+compactness and, by the same argument for convergent families, openness.
+
+On the configuration space of \(r\) distinct points consider
+\[
+ (x_1,\dots,x_r,t)\longmapsto(f_t(x_1),\dots,f_t(x_r)).
+\]
+Functions supported near the \(r\) points vary these values independently.
+Transversality to the diagonal gives dimension
+\(2r+1-3(r-1)=4-r\). For one immersion omit the time variable, obtaining
+dimension \(3-r\). In particular a generic immersion has only transverse
+double curves and finitely many transverse triples. In the family the
+coincidence equations can equivalently be written using independent
+defining functions of the trace sheets. At a quadruple event these four
+equations have invertible differential in the four target space-time
+variables. Dependence of three spatial normals imposes at least one
+additional condition on the first jets, so is absent after perturbing
+the first jets independently. Two different quadruple points at a
+common time require eight different preimages and have expected
+dimension \(16+1-18=-1\). These arguments apply on the open configuration
+spaces by exhaustion and relative transversality. Avoidance of \(a\)
+persists by positive distance on a compact family.
+\end{proof}
+
+In particular the triple trace and its projection to source times
+time are finite unions of images of compact curves. In arguments about
+avoidance we use the parametrizing manifolds. A critical point of their
+projection to time causes no difficulty. We may take neighboring generic
+slices on the two sides of each isolated quadruple time.
+
+A continuous path in the space of immersions can be replaced by a
+smooth regular homotopy by subdividing into small \(C^1\) neighborhoods
+and interpolating successive maps there. Use a smooth parameter constant
+to all orders at each join. The open conditions of the lemma can be
+retained. We freely pause and concatenate homotopies in this fashion.
+For prescribed nongeneric ends in \(\Qfree\) one can first attach short
+paths to nearby generic representatives.
+
+\subsection{Coordinates, orientations and gluing}
+We will realize an orientation-preserving spatial change of coordinates
+near a point by an ambient isotopy supported in a somewhat larger ball.
+For a chart \(\varphi\) centered at the origin, the maps
+\[
+          x\longmapsto \frac{\varphi(\lambda x)-\varphi(0)}{\lambda},
+          \qquad 0<\lambda\le1 ,
+\]
+extend smoothly to \(D\varphi(0)x\) at \(\lambda=0\). Join this linear
+map to the identity in \(\mathrm{GL}^+(3,\R)\) and include the required
+translation. On a small closed ball this gives a path of embeddings.
+Cut off its velocity field in a larger ball and integrate. For a smooth
+family of charts over a short interval the construction is smooth in
+the extra parameter. Indeed the linear maps can first be joined to
+the central derivative in one coordinate neighborhood of
+\(\mathrm{GL}^+(3,\R)\). The supports can avoid \(a\). This is the
+local form of isotopy extension we shall use.
+
+We make two kinds of modifications to a source. A \emph{finger}
+replaces a disk by a disk consisting of a flared foot, a cylinder along
+an arc and a cap. The cap can be nearly an entire small round sphere.
+A \emph{bridge} deletes a disk from each of two spheres and joins their
+boundary circles by a cylinder. In the latter case we use the oriented
+connected sum. The resulting source is again an oriented sphere.
+Intersections of the images impose no identifications on the source.
+
+For varying cuts, glue by the physical collar coordinates on the
+specified branches, taking the overlap to be an open annulus. The
+coordinates vary smoothly, so the total source projects to the time
+interval by a proper submersion. A lift of the unit time vector field
+trivializes it. We can therefore start with any chosen parametrization.
+The possible discrepancy at the other end is an orientation-preserving
+diffeomorphism of \(S^2\), which is isotopic to the identity by
+\cite{SmaleDiff}. Precomposition during a pause corrects it without
+altering the image or its multiplicities. In the local comparison
+where four boundary collars are prescribed we instead give maps on
+the original source disks themselves.
+
+\section{Thin tubes}\label{sec:tubes}
+
+We give a relative version of the construction of a connecting tube.
+For an earlier application of moving a tube while avoiding quadruple
+points see \cite[Remark~2.3]{TT}. We need to move several tubes at
+once, sometimes with an assigned point in the complement.
+
+\subsection{Meridians}
+Here and below a smooth step means a smooth nondecreasing function
+equal to zero on \((-\infty,0]\) and one on \([1,\infty)\). One choice is
+\begin{equation}\label{eq:H}
+ E(t)=\begin{cases}\exp(-1/t)&t>0,\\0&t\le0,\end{cases}
+ \qquad H(t)=\frac{E(t)}{E(t)+E(1-t)}.
+\end{equation}
+A meridian will run from the pole of a disk to its outer rim. In a
+fixed two-plane let \(R\) denote transverse radius and \(w\) depth
+measured backwards from the pole. Along a straight segment with pole
+\(p\) and unit approach direction \(T\), revolution gives
+\begin{equation}\label{eq:revolve}
+ p-w(t)T+R(t)(E_1\cos\theta+E_2\sin\theta)
+\end{equation}
+for an orthonormal pair in \(T^\perp\). Here \(t\) is the source radius.
+
+\begin{lemma}\label{lem:meridian}
+Let a smooth meridian on \([0,b]\) have \(w(0)=0\),
+\(R(t)=t\) near zero and \(w\) a smooth function of \(t^2\) there.
+Suppose
+\begin{equation}\label{eq:speed}
+ w'\ge0,\qquad w'=0\ \Longrightarrow\ R'>0,\qquad
+             0<R(t)<b\quad(0<t<b).
+\end{equation}
+Assume that near the rim \(R(t)=t\) and \(w\) is constant. Then
+\eqref{eq:revolve} is an embedded disk with a flat collar. Two such
+meridians with common source radius may be interpolated by taking convex
+combinations of their radius and depth functions. Their axial origins
+may also move by interpolation.
+\end{lemma}
+
+\begin{proof}
+Two parameters of equal depth bound an interval on which \(w'=0\),
+so their radii are distinct. The speed never vanishes, and positive
+radius gives an independent angular tangent away from the pole. The
+pole is a graph in Cartesian coordinates. Strict interior radius
+bounds exclude contact with the continued plane outside the rim.
+Under convex interpolation a vanishing depth derivative forces it to
+vanish at both contributing ends, where the radius derivatives are
+positive. All the other conditions persist as well.
+\end{proof}
+
+For a tip of radius \(A\) and cylinder radius \(0<\eta<A/100\) use
+the sphere \(R=\sqrt{2Aw-w^2}\) down to depth \(2A-4\eta^2/A\).
+Over the next interval, ending at \(2A-\eta^2/A\), blend the radius
+smoothly to \(\eta\) by a step in the depth variable. We call this
+short transition the \emph{neck}. It has radius at most
+\(\sqrt8\,\eta\). Continue along the cylinder. At its foot use a
+rounded turn with velocity in \((R,w)\) coordinates
+\[
+        \eta(\sin\theta(t),\cos\theta(t)),\qquad 0\le t\le1,
+\]
+where \(\theta\) increases smoothly from \(0\) to \(\pi/2\), remaining
+constant near the ends. Adjust the length of the cylinder to end the
+turn in the required plane. The turn has radial extent at most
+\(2\eta\) from the axis. Complete the disk by a flat annulus.
+
+When the lengths and rim allow these pieces to fit, the meridian can
+be parametrized as in Lemma~\ref{lem:meridian}, with \(R(t)=t\)
+through \(A/4\). Indeed prescribe the parameter on the front cap and
+outer collar, then extend it by a smooth increasing diffeomorphism of
+the intervening intervals. This can be done by prescribing a positive
+derivative with the required end germs and integral. We give explicit
+profiles for our local replacement in Appendix~\ref{app:profiles}.
+
+In moving tangent coordinates a curved foot has equation \(z=g(u)\),
+\(g(0)=Dg(0)=0\). For \(|u|=O(\eta)\) carry the planar turn onto the
+foot by
+\[
+        (u,z)\longmapsto (u,z+\beta(z/\eta)g(u)),
+\]
+where \(\beta\) is one near zero and zero before the end of a short
+straight cylinder. The vertical derivative is \(1+O(\eta)>0\),
+uniformly on compact smooth families. The adjoining flat annulus is
+identified by its planar coordinates with the corresponding annulus
+on this graph. This operation acts on the prescribed branch only.
+
+\subsection{Signs and frames}
+Orient the axis from foot to tip. A foot of sign \(\epsilon\in\signset\)
+leaves in direction \(T=\epsilon n\). Choose \(E_1\times E_2=\epsilon T\)
+at the foot, and write \(e_R=E_1\cos\theta+E_2\sin\theta\).
+The oriented normal of \eqref{eq:revolve} is a positive multiple of
+\(\epsilon(R'T+w'e_R)\). Hence the sign is outward on a terminal
+sphere for \(\epsilon=1\) and inward for \(\epsilon=-1\).
+
+Along a regular axis parametrized by \(s\) transport the frame by
+\[
+          \partial_s E_i=-\ip{E_i}{\partial_s T}T
+\]
+with \(T\) the unit tangent. The frame remains orthonormal and
+perpendicular to \(T\). Its terminal phase is free, since a rotation
+of a circular collar can be absorbed in the parametrization of the cap.
+A bridge leaves the second foot in direction \(-T\). The opposite
+orientation on the second attaching circle fits the cylinder when the
+two departure signs agree. We prescribe no angular coordinates at the
+two ends of a cylinder simultaneously.
+
+\subsection{Transport}
+Let the \emph{background} be the immersion before any of the indicated
+fingers are attached. An axis means the center curve of a tube. We
+allow a finite collection of disjoint smoothly moving closed round balls
+missing the background. Inside them the motions of the terminal disks
+are given, including straight radial cylinders through separate entry
+circles on the boundary. Each such circle has a two-sided neighborhood
+in which only the assigned cylinder occurs. We use the term \emph{port}
+for this prescribed end of the tube. Its angular coordinate is free.
+The prescribed terminal disks may intersect, subject to the multiplicity
+bound.
+
+\begin{lemma}[Transport of tubes]\label{lem:transport}
+Let \(f_t\) be a generic \(Q\)-free regular homotopy of a finite disjoint
+union of oriented spheres, or a static generic immersion. Suppose the
+motions inside the reserved balls are \(Q\)-free. At the two end times
+prescribe collections of axes satisfying the following conditions.
+\begin{enumerate}
+\item At each end time the axes embed the disjoint union of their
+intervals. Feet are distinct single-sheet points, with straight normal
+germs. A moving foot has its component and sign specified.
+\item The axes avoid the background triples. They enter the reserved balls
+only at the assigned ports, with the prescribed straight germs.
+\item If \(a\) is excluded, the whole background family, the balls and
+the axes miss \(a\), as do the solid neighborhoods used to construct
+the fingers.
+\end{enumerate}
+For sufficiently thin tubes the two collections can be joined over
+\(f_t\) without additional quadruple points. One can also use a bridge
+between two components, with equal signs at its feet. When the
+background has isolated generic quadruple events, the same conclusion
+holds with those events left intact.
+
+The thickness bounds at the ends are chosen after the end axes. For
+the intervening motion the tubes may first be thinned within the
+allowable end ranges, using the free portions of the port collars.
+\end{lemma}
+
+\begin{proof}
+We separate the choice of feet, the extension of the axes and the
+choice of radii.
+
+\smallskip\noindent\emph{Feet.}
+The ordered configuration space of finitely many points on a connected
+surface is path connected. One can move the points one at a time using
+temporary positions, avoiding the finitely many stationary points.
+Choose smooth paths of feet on their respective components. By
+Lemma~\ref{lem:generalposition} the preimages of background triples
+in source times time are images of curves in a three-manifold. The
+paths of feet can avoid those curves. Two distinct feet may also be
+kept from having the same image. Indeed the coincidence locus in
+ordered source pairs times time has codimension three. The space of
+variations of the two feet at a given interior time supplies all four
+source directions, and the time parameter supplies the remaining
+direction. Transversality of the resulting path implies disjointness.
+The same argument for a foot and the triple trace does not require
+time to be regular on the trace. The end data are fixed in these
+perturbations.
+
+Choose \(h>0\) so that the balls of radius \(3h\) about the foot
+images are disjoint and miss the reserved balls and \(a\). Each such
+ball can be required to meet at most two embedded patches, one the
+foot patch itself. To see this, take graph neighborhoods of all
+preimages of the given foot image at a given time. There are at most
+two. The compact remainder of the source misses a smaller space-time
+neighborhood. Take a finite subcover along the paths. This argument
+also covers a passage of a foot through a double curve or a tangency.
+Perform the change to the foot inside radius \(h\), and cut the
+straight normal segment at radius \(2h\). By decreasing \(h\) we
+can arrange that at the two end times no unintended portion of any
+axis enters a cut ball.
+
+Enlarge each terminal ball slightly through its empty collars, cutting
+the axes on the enlarged boundary. All prescribed terminal pieces,
+apart from their continued cylinders, now have a positive gap from
+the region used to route the axes. At the end times such an
+enlargement is possible by compactness and the prescribed radial
+germs. Take any taper between the fixed and free radii strictly
+before the outer cut.
+
+\smallskip\noindent\emph{Axes.}
+Identify the moving exteriors of the cut balls by an ambient isotopy
+fixing \(a\), when present. The exterior of finitely many disjoint
+balls in three-space remains simply connected after deletion of a
+point. For example, push the balls to punctures radially and apply
+general position to a filling disk. For each axis the prescribed end
+arcs and the paths of its two cut points give a loop in this exterior.
+Fill it by a map of the parameter square. We use static pauses near
+the initial and final times, and parametrize the end germs by axial
+distance. This gives compatible smooth data in strips at the four
+edges. The inner boundary of these strips can be taken in the open
+exterior, where the loop still has a filling. Smooth the filling
+relative to smaller strips and return to the moving coordinates.
+Only the designated cut points meet cut boundaries.
+
+Write \(A(s,t)=(\alpha_t(s),t)\) for an axis in space-time. On the
+interior of the square vary the three spatial coordinates.
+Values and spatial first jets vary independently at distinct
+parameters, including two parameters on the same arc. The following
+are the dimensions after relative transversality. Primes allow either
+the same interval or another one, with distinct points in the
+disjoint union of intervals.
+\begin{equation}\label{eq:axiscounts}
+\begin{array}{ll}
+ \partial_s\alpha_t(s)=0 & 2-3=-1,\\
+ A(s,t)\text{ meets the triple trace or }\{a\}\times I &2+1-4=-1,\\
+ \alpha_t(s)=\alpha'_t(s')&3-3=0,\\
+ \alpha_t(s)=\alpha'_t(s')=f_t(x)&5-6=-1,\\
+ \alpha_t(s)=\alpha'_t(s')=\alpha''_t(s'')&4-6=-2 .
+\end{array}
+\end{equation}
+For the second row the evaluation of \(A\) is submersive when
+variations and time are included. For the fourth row variations of
+the two axis values suffice for the six spatial equations. Thus a
+pair of axes can cross, but only away from the background and from
+any third parameter.
+
+Here are details of the relative assertion at the cuts. Allow variations
+flat to all orders at the edges. Apply transversality on a countable
+compact exhaustion of the interiors and the sets of distinct parameters,
+using bump functions. Small \(C^1\) variations preserve the outward
+derivative at the cuts and strict exteriority elsewhere. No free
+interior point meets a cut point at equal time. The end arcs embed,
+and different cut points are disjoint. Since the spatial velocity is
+nonzero, there is uniform injectivity on short parameter intervals.
+Each cut is therefore separated from nonneighboring parameters at
+equal time by compactness. Restore the straight germs by a cutoff
+on sufficiently short intervals. Flatness makes this change arbitrarily
+small in \(C^1\). The separation just proved, local injectivity and
+avoidance of background triples on the cut collars exclude new
+forbidden incidences. The pair coincidences in the third row are
+then isolated in a compact set away from the parameter diagonals and
+the boundary.
+
+\smallskip\noindent\emph{Radii.}
+On the resulting axes use normal coordinates
+\begin{equation}\label{eq:normaltube}
+       (t,s,y_1,y_2)\longmapsto
+       (t,\alpha_t(s)+y_1E_1(s,t)+y_2E_2(s,t)).
+\end{equation}
+At zero offset the spatial columns are a nonzero tangent and its
+normal frame. The inverse function theorem and compactness give full
+rank for small offsets, with injectivity on uniformly short subarcs,
+including the straight segments across each cut. Regard each such
+segment as part of a single arc. For a smooth positive radius
+\(w(s,t)\) substitute \(y=w(s,t)(\cos\theta,\sin\theta)\).
+The longitudinal parameter and angular derivative give rank two.
+This also proves regularity through smooth tapers.
+
+If a new quadruple involving the free cylinders occurred for
+arbitrarily small maximum widths, pass to a convergent subsequence of
+times and parameters. Two distinct tube preimages cannot converge
+to the same axis parameter by \eqref{eq:normaltube}. Two distinct
+background preimages cannot coalesce by
+Lemma~\ref{lem:generalposition}. With one tube parameter the limit is
+a core on a background triple. With two it is a pair of cores on the
+background. With three or more it is a coincidence of three cores.
+All three possibilities contradict \eqref{eq:axiscounts}. One may
+use the full background in this argument and only afterwards remove
+the foot disks.
+
+Within the inner foot ball the flare, residual annulus and initial
+cylinder form a single embedded patch beside at most one other
+patch. No free tube can reach the inner ball if widths are less
+than \(h/2\). At the terminal end use the gap between the assembly
+and the routing region and the disjoint straight collars. All solid
+neighborhoods can be made disjoint from \(a\). The argument applies
+also at an old quadruple point, since its preimages are on the
+triple trace and the feet and cores miss the event. A neighborhood
+of each such event is unchanged.
+
+The same proof on each end system supplies separate positive bounds
+for the end radii. Choose a common working width smaller than both
+bounds, the actual end widths and the bound for the chosen interpolation.
+Thin at the ends before transporting and reverse the thinning at
+the far end. When a terminal sphere is used, vary the neck by the
+profile given above. The terminal configurations used below allow
+this change at fixed tip radii. Gluing and trivialization as in
+Section~\ref{sec:prelim} finish the proof.
+\end{proof}
+
+\begin{lemma}[Withdrawal]\label{lem:retract}
+A single terminal sphere in an otherwise empty ball can be removed
+by a \(Q\)-free regular homotopy along its embedded axis, provided the
+axis avoids the remaining triples, the other tubes and the excluded
+point, with sufficiently thin solid neighborhoods.
+\end{lemma}
+
+\begin{proof}
+Inside the ball replace the round end by a rounded cap of the same
+width as the cylinder. For example, a smooth quarter-turn of the
+meridian from horizontal to vertical, straight near its last end,
+can be scaled to that width. Make the front a smooth graph at the
+axis. Parametrize the meridians with a common pole germ in the radial
+coordinate and a common terminal cylinder germ. Interpolation works
+as in Lemma~\ref{lem:meridian}, using a vertical end in place of the
+flat rim. The only properties used there away from the pole are
+positive radius and the speed conditions.
+
+Move the small cap backwards along the axis in the coordinates
+\eqref{eq:normaltube}, shortening the cylinder. An embedded compact
+axis has an embedded normal neighborhood of some positive radius.
+Along it there are at most two local sheets of the remaining
+background, by the same compactness argument used at the feet.
+When the cap is on the straight part at the foot, flatten the disk
+by Lemma~\ref{lem:meridian} in foot coordinates. All sizes in this
+construction can be chosen after the axis has been fixed.
+\end{proof}
+
+\section{The four-finger insertion}\label{sec:insertion}
+
+Let \(f\) be generic and let \(U\) be a chamber. Choose a ball
+\(\clB(P,R_*)\subset U\) and an orthonormal frame \(b_1,b_2,b_3\).
+We allow either handedness. Put
+\[
+              u=\frac{b_1+b_2+b_3}{\sqrt3},\qquad
+              0<4\rho<R_*,\qquad \delta=\rho/100 .
+\]
+We use a common neck width \(\eta<\delta/100\), subject also to the
+exterior bounds of Lemma~\ref{lem:transport}.
+
+\begin{definition}\label{def:four}
+The three \emph{ordinary tips} are spheres of radius \(\rho\) centered
+at \(P-\rho b_i\), with poles \(P\) and rear cylinders leaving along
+\(-b_i\). The fourth tip, called the \emph{bubble}, is a sphere of
+radius \(\delta\) centered at \(P\), with its rear cylinder leaving
+along \(u\). Use the necks of Section~\ref{sec:tubes} and continue the
+cylinders on straight rays across the boundary of the ball. Attach
+them by exterior tubes to distinct single-sheet feet on \(f\), using
+the end conditions of Lemma~\ref{lem:transport}.
+
+Denote the signs of the three ordinary fingers by \(\eps_1,\eps_2,\eps_3\),
+and the bubble sign by \(\sigma\). Let \(m\) count the negative signs
+among all four. We denote the resulting class by
+\(D_{m,\sigma}(f;U)\).
+\end{definition}
+
+Thus \(0\le m\le3\) for \(\sigma=+1\) and \(1\le m\le4\)
+for \(\sigma=-1\). A sufficiently thin attachment exists for every
+choice. After prescribing the short end germs, route the arcs in
+the exterior of the ball, avoiding any specified point. A finite
+collection of arcs in three-space can be perturbed relative to these
+germs to be disjoint, embedded, away from double curves and transverse
+to all other sheet interiors. An arc may cross the surface. This is
+why there is no restriction on its departure sign imposed by \(U\).
+
+\begin{lemma}\label{lem:eight}
+The terminal configuration in the ball has exactly eight triple
+points. All are transverse and none is a quadruple point. The
+attachments can be chosen to make the whole immersion generic.
+\end{lemma}
+
+\begin{proof}
+Use coordinates \(x\) relative to \(P\) in the frame \(b_i\).
+The equations of the four full spheres are
+\begin{equation}\label{eq:tips}
+              |x|^2+2\rho x_i=0\quad(i=1,2,3),
+              \qquad |x|^2=\delta^2 .
+\end{equation}
+The ordinary triple points are \(P\) and
+\[
+                      Q=P-\frac{2\rho}{3}(b_1+b_2+b_3).
+\]
+Their distances to \(P\) are zero and \(2\rho/\sqrt3\), respectively.
+The bubble meets tips \(j\) and \(k\) together in two points with
+\begin{equation}\label{eq:bubblepoints}
+ x_j=x_k=-\frac{\delta^2}{2\rho},\qquad
+ x_i=\pm\sqrt{\delta^2-\frac{\delta^4}{2\rho^2}},
+ \qquad \{i,j,k\}=\{1,2,3\}.
+\end{equation}
+The absolute determinants of the radius vectors are \(\rho^3\)
+for the first two triples and \(\rho^2|x_i|\) in
+\eqref{eq:bubblepoints}. Each intersecting pair of spheres is
+transverse, by the strict triangle inequalities for its radii and
+center distance.
+
+An ordinary neck begins at axial depth greater than \(3\rho/2\)
+from \(P\), beyond the other tips. On the bubble neck every
+coordinate is at least
+\[
+           \frac{\delta-4\eta^2/\delta}{\sqrt3}
+                        -\sqrt8\,\eta>\delta/2.
+\]
+Its straight cylinder has the same separation from the three
+half-spaces \(x_i\le0\) containing the corresponding ordinary tips.
+Consequently the cuts remove none of the intersections and create no
+new ones. In the exterior, use the generic axes just described. Each
+transverse passage of an axis through a sheet becomes a transverse
+double circle for sufficiently small width. Away from the finitely
+many passages and the feet, compactness gives clearance.
+\end{proof}
+
+\begin{proposition}\label{prop:well}
+For the connected source \(S^2\), Definition~\ref{def:four} depends
+only on \(f,U,m,\sigma\) up to \(Q\)-free regular homotopy.
+It can be transported along a generic \(Q\)-free family with a
+specified path of centers in the complement. In the pointed version
+all centers, reserved balls and solid attachments must avoid \(a\).
+\end{proposition}
+
+\begin{proof}
+First match the signs on the ordinary tips. If \(V,W\) are the
+matrices of the two frames, a matching permutation matrix \(\Pi\)
+can be chosen with
+\(\det(W\Pi V^{\mathsf T})=1\), since two of the three signs agree.
+The corresponding rotation matches the positive diagonal as well.
+Join it to the identity in \(\SO(3)\). This matches geometric ports.
+It does not require an exchange of two branches at a triple point.
+We are free to move the feet on the connected background sphere.
+For example, on a fixed generic sphere two equal-sign feet can
+exchange their positions using a spare regular position, moving one
+at a time off the finitely many triple preimages and the stationary
+feet. At this stage there are no prescribed boundaries of the
+original source disks.
+
+Choose a smooth path of centers. On a fixed background we can take
+any path in \(U\), avoiding \(a\) if necessary, since removing a point
+from a connected open subset of three-space leaves it path connected.
+On a moving background let \(d>0\) be the minimum distance of the
+center from the corresponding background and, when required, from
+\(a\). Positivity follows from compactness.
+
+Here is the order in which the radii are chosen. Pick a common ball
+radius \(R<d/4\) smaller than half either original free radius. Take
+\(\rho'<R/40\) smaller than either original tip radius and put
+\(\delta'=\rho'/100\). Plan both systems of axes extended radially
+inward up to the new cut. These extensions are to be used with the
+\emph{reduced} assemblies. The four rays in the intervening annulus
+are disjoint and no other core enters it. Plan the moving feet and
+axis squares for the small traveling ball as in
+Lemma~\ref{lem:transport}.
+
+Take a positive width less than the original widths, \(\delta'/100\),
+and all the bounds for the original, extended and moving systems
+in their respective configurations. Thin both endpoints, including
+the necks and the foot turns, at their original tip sizes. Next
+decrease all four terminal radii together, retaining their ratio.
+Expose each new portion of cylinder only as far as its current
+neck. At every scale the neck separations proved in
+Lemma~\ref{lem:eight} persist. Changing the smooth cutoff on the
+normalized neck interval by convex interpolation preserves the same
+bounds and gives a graph over depth. Recut the restored outer annuli
+using physical coordinates. In particular, even if a large part of the
+original source disk parametrizes a small foot, the radial coordinate
+on its outer flat annulus has positive derivative. Cutting on that
+annulus at radius between \(3\eta\) and the protected foot radius
+identifies the remainder with the original punctured branch.
+
+Now transport the reduced configuration by the chosen translations
+and rotations, using Lemma~\ref{lem:transport} outside the ball.
+Reverse the preparation at the other end. At no time is a tube
+assigned radius zero.
+\end{proof}
+
+\begin{corollary}\label{cor:pointed}
+Insertion in the chamber of \(a\) defines a self-map \(D_{m,\sigma}\)
+of \(\C_a\). All eight such maps commute pairwise.
+\end{corollary}
+
+\begin{proof}
+For any compact \(Q\)-free family missing \(a\), a common neighborhood
+of \(a\) is empty. Use a single small closed ball there missing \(a\).
+Apply Lemma~\ref{lem:generalposition} and Proposition~\ref{prop:well}.
+On a fixed generic representative this agrees with insertion anywhere
+in the chamber of \(a\), with the stated exclusions.
+
+For two insertions take disjoint balls in the common empty neighborhood.
+Reserve short paths from \(a\) to each ball avoiding the other ball.
+Choose eight distinct feet on the original source. The exterior axes
+can be chosen disjoint from both reserved paths by general position
+and their solid neighborhoods made sufficiently thin afterwards.
+Use generic attachments. After either insertion, the other ball
+is still in the chamber of \(a\) and its designated feet remain
+single-sheet points. The same eight attached fingers now represent
+both compositions, up to oriented parametrization.
+\end{proof}
+
+\section{Replacing one quadruple point}\label{sec:comparison}
+
+We now relate the operation of Section~\ref{sec:insertion} to a
+crossing of four sheets. The following assertion is local until its
+last step.
+
+\begin{proposition}[Crossing formula]\label{prop:cross}
+Let \(f_-,f_+\) be sufficiently close generic slices on opposite sides
+of a single generic quadruple event, with no other quadruple event
+in the intervening homotopy. Designate one of the four sheets as
+the fourth sheet. On \(f_+\) choose an octant at the nearby triple
+point of the first three sheets. Let \(U\) be its chamber, and let
+\(\sigma\) be the side of the fourth sheet containing this triple point.
+Let \(m\) count the negative signs among \(\sigma\) and the three
+octant signs. Then
+\begin{equation}\label{eq:cross}
+                        [f_-]=D_{m,\sigma}(f_+;U).
+\end{equation}
+If the whole intervening homotopy misses \(a\), the same comparison
+holds in the punctured space, choosing the insertion and its solid
+attachments to avoid \(a\). Here \(U\) need not contain \(a\).
+\end{proposition}
+
+In the pointed statement the right side denotes a particular
+insertion in the indicated chamber. It is the operation of
+Corollary~\ref{cor:pointed} only when that chamber contains \(a\).
+
+\subsection{A simultaneous normal form}
+Set the time of the event equal to zero. Choose disjoint source
+neighborhoods of its four preimages. On each, the trace map
+\((x,t)\mapsto(f_t(x),t)\) is locally an embedding. The compact
+complement of the four neighborhoods misses a smaller neighborhood
+of the event for all sufficiently small \(|t|\). Let \(g_i\) be
+defining functions for the four trace hypersurfaces, positive on
+their cooriented sides. They give coordinates by transversality.
+Write physical time as \(t=t(g)\) in these coordinates, and set
+\begin{equation}\label{eq:hadamard}
+           y_i=g_i\int_0^1\partial_i t(\lambda g)\,\dd\lambda .
+\end{equation}
+The curve on which all but \(g_i\) vanish projects submersively to
+time, by spatial independence of the other three normals. Hence
+\(\partial_i t(0)\ne0\). The derivative of \eqref{eq:hadamard} at
+the event is diagonal and invertible. We have
+\(t=y_1+y_2+y_3+y_4\), and each sheet is given by \(y_i=0\).
+
+Write \(d_i=\sgn\partial_i t(0)\) and let \(\eps_i\) be the
+chosen octant signs on the three retained sheets. Use
+\(X_i=\eps_i d_i y_i\), \(1\le i\le3\), reordering the coordinates
+and the three labels together as necessary to obtain a positive
+spatial chart. The octant is now \(X_i>0\) and the equations are
+\begin{equation}\label{eq:planes}
+       X_1=0,\quad X_2=0,\quad X_3=0,\quad
+       v\cdot X=t/\sqrt3,\qquad v_i=\eps_i d_i/\sqrt3 .
+\end{equation}
+The unit normals are \(\eps_i e_i\) and \(-d_4v\), where \(e_i\)
+is the coordinate frame. Since \(y_4=t\) at \(X=0\), the sign on
+the positive-time side is \(\sigma=d_4\). These choices work for
+any omission and any octant.
+
+Use the ambient isotopies of Section~\ref{sec:prelim} to realize
+the charts. For \(b>0\) small take the time interval
+\([-\sqrt3 b,\sqrt3 b]\). The closed ball of radius \(3b\) about
+zero contains just the four local disks, in the sense that their
+original planar portions cover the whole ball on their respective
+planes and there are no other preimages there. It misses \(a\) when
+required. All the original triples lie at distance at most
+\(\sqrt3 b\) from zero. The other portions of the given homotopy
+between the specified generic slices and our comparison times are
+\(Q\)-free.
+
+In the rest of this section put
+\begin{equation}\label{eq:scales}
+ \begin{gathered}
+ L=b/20,\qquad r=L/10,\qquad \rho=L/100,\qquad
+ \delta=\rho/100,\qquad 0<\eta<L/10^6,\\
+ u=(1,1,1)/\sqrt3,\qquad P_s=(s,s,s),\qquad P=P_L .
+ \end{gathered}
+\end{equation}
+We may decrease \(\eta\) further for the exterior end conditions of
+Lemma~\ref{lem:transport}. The four consecutive stages will be a
+detour, a change of direction, a displacement and a rounding.
+With \(H\) as in \eqref{eq:H}, one smooth clock for the stages is
+\begin{equation}\label{eq:clock}
+ (\alpha,\lambda,s/L,\tau)=
+ (H(T+2),H(T+1),H(T),H(T-1)).
+\end{equation}
+Run the entire old homotopy with physical time
+\(\sqrt3 b(2\alpha-1)\). The background is thus stationary after
+the first stage.
+
+\subsection{The fourth disk}
+Use axial coordinate \(q=v\cdot X\), with height \(z=-q\).
+Modify the subdisk of transverse radius \(L\) in the fourth plane.
+Its initial height is \(b\), and the height of its prescribed rim
+decreases to \(-b\). Its final form at this stage is the round
+bubble centered at zero with pole \(-\delta v\), attached by a
+straight cylinder to the fourth plane at \(bv\).
+
+More precisely, take a meridian \((R(t'),w(t'))\) with tip radius
+\(\delta\), rim radius \(L\), pole depth zero and final depth
+\(b+\delta\) at the rim. Here \(t'\) is the original source radius
+on the plane. At fraction \(\alpha\) use
+\begin{equation}\label{eq:bypass}
+ \begin{aligned}
+   R_\alpha(t')&=(1-\alpha)t'+\alpha R(t'),\\
+   q_\alpha(t')&=\alpha w(t')-(1-\alpha)b-\alpha\delta .
+ \end{aligned}
+\end{equation}
+On an open rim collar these are \(t'\) and \(b(2\alpha-1)\).
+Lemma~\ref{lem:meridian} gives embedded disks. Only the pole is on
+the axis, and its height is \((1-\alpha)b+\alpha\delta>0\).
+Thus the disk misses zero, the sole common point of the other three
+planes. Its final normal at both the foot plane and the pole is
+\(-\sigma v\), so the bubble has sign \(\sigma\).
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line width=.6pt]
+\foreach \x in {0,4.55,9.1}{
+ \begin{scope}[shift={(\x,0)}]
+ \draw[dashed,thin] (-1.73,0)--(1.73,0);
+ \draw[densely dotted,thin] (0,-1.16)--(0,1.28);
+ \fill (0,0) circle (1.35pt);
+ \node[below right,inner sep=1.6pt] at (0,0) {\(\scriptstyle 0\)};
+ \end{scope}
+}
+\draw (-1.7,.86)--(1.7,.86);
+\draw[->] (1.03,.86)--(1.03,1.3);
+\foreach \k in {-1,1}{
+ \begin{scope}[shift={(4.55,0)},xscale=\k]
+ \draw (0,.68) .. controls (.78,.68) and (.49,0) .. (1.17,0)--(1.7,0);
+ \end{scope}
+ \begin{scope}[shift={(9.1,0)},xscale=\k]
+ \draw (0,.52) .. controls (.56,.52) and (.71,-.23) .. (.18,-.48)
+   .. controls (.105,-.52) and (.105,-.55) .. (.105,-.61)
+   --(.105,-.78) .. controls (.105,-.92) and (.18,-.94) .. (.35,-.94)
+   --(1.7,-.94);
+ \end{scope}
+}
+\draw[->] (9.1,.52)--(9.1,1.02);
+\draw[->] (10.13,-.94)--(10.13,-.5);
+\node at (0,-1.44) {\(\alpha=0\)};
+\node at (4.55,-1.44) {\(\alpha=\tfrac12\)};
+\node at (9.1,-1.44) {\(\alpha=1\)};
+\end{tikzpicture}
+\caption{Meridian of the fourth disk during the detour, with height
+\(z=-v\cdot X\) increasing upwards. The dot is the retained triple.
+The arrows show the normal for \(\sigma=+1\). The scales are schematic.}
+\label{fig:bypass}
+\end{figure}
+
+\subsection{Changing the exit direction with the foot fixed}
+The foot is to remain at \(bv\) on the fourth disk. We need the
+inner part of the axis to point along \(u\), even when \(v=-u\).
+We record the estimates for the complete disk, since its cap reaches
+negative axial coordinates and its base is much wider than its stem.
+
+For a step with controlled derivatives put \(g(x)=H(8x)H(4-8x)\) and
+\[
+ A(x)=\int_0^x g(y)\,\dd y,\qquad M=A(1/2),\qquad
+ S(x)=\frac2M\int_{x-1/2}^x A(y)\,\dd y .
+\]
+Here \(g\) is positive on \((0,1/2)\), vanishes outside this
+interval and is one on \([1/8,3/8]\). Thus \(M\ge1/4\).
+Differentiation gives \(0<S'\le2\) on \((0,1)\) and
+\(|S''|\le16\). The function \(S\) is zero up to zero and one on \([1,\infty)\).
+
+Set \(a_i=\sqrt3 v_i\). Define
+\begin{equation}\label{eq:bend}
+ \begin{aligned}
+   h_i(t)&=a_i+(1-a_i)S(3t-i+1),& \nu(t)&=h(t)/|h(t)|,\\
+   \beta(q)&=S((6L-q)/(2L)),&
+   \gamma_\lambda(q)&=q\,\nu(\lambda\beta(q)).
+ \end{aligned}
+\end{equation}
+The path \(\nu\) goes from \(v\) to \(u\) by changing one coordinate
+sign at a time before normalizing. At least two coordinates of \(h\)
+have absolute value one. In particular \(|h|\ge\sqrt2\),
+\(|h'|\le12\) and \(|h''|\le288\). By differentiating \(h=|h|\nu\),
+\[
+ |\nu'|\le |h'|/|h|<9,\qquad
+ |\nu''|\le |h''|/|h|+3|h'|^2/|h|^2<421 .
+\]
+For the second inequality project onto \(\nu^\perp\) and use
+\(\nu\cdot\nu''=-|\nu'|^2\). On the bend \(4L\le q\le6L\)
+we have \(|\beta'|\le1/L\) and \(|\beta''|\le4/L^2\), whence
+\begin{equation}\label{eq:curvature}
+ |\gamma_\lambda''|\le \frac{18+6(421+36)}{L}<\frac{3000}{L}=K.
+\end{equation}
+The axis is straight outside \([4L,6L]\).
+
+\begin{lemma}\label{lem:bend}
+Move every circular section at station \(q\) to the normal plane
+of \(\gamma_\lambda\) there, using a smooth orthonormal frame which
+is constant on each straight end. This can be done with the outer
+end fixed and the entire inner cap rotating rigidly. The new fourth
+sheet is embedded and avoids the origin throughout.
+\end{lemma}
+
+\begin{proof}
+For unit \(x,y\) with \(x+y\ne0\), write \(M_z\) for reflection
+in \(z^\perp\) and \(C(x,y)=M_{x+y}M_x\). This rotation takes
+\(x\) to \(y\). The path
+\[
+           U(t)=C(e_3,\nu(t))C(e_3,v)^{-1}
+\]
+is defined because \(\nu(t)\ne-e_3\), and \(U(0)=1\).
+Abbreviate \(\gamma=\gamma_\lambda\), \(t=\lambda\beta(q)\).
+Use \(U(t)\) followed by the rotation
+\(C(\nu(t),\gamma'(q)/|\gamma'(q)|)\). Since
+\(\nu(t)\cdot\gamma'(q)=1\), both depend smoothly on the parameters.
+This is \(U(\lambda)\) up to \(4L\) and the identity from \(6L\) on.
+
+For nonnegative stations the radial identity \(|\gamma(q)|=q\)
+gives \(|\gamma(s)-\gamma(t)|\ge|s-t|\).
+If \(X=\gamma(s)+n\) with \(n\perp\gamma'(s)\), Taylor's estimate
+gives
+\begin{align*}
+ |X-\gamma(t)|^2-|n|^2
+ &\ge |\gamma(t)-\gamma(s)|^2-K|n|(s-t)^2\\
+ &\ge (1-K|n|)|\gamma(t)-\gamma(s)|^2 .
+\end{align*}
+Thus for \(|n|\le\delta\) the station is the unique nearest one
+among the nonnegative stations, since \(K\delta=3/10\).
+The normal map also has full rank there. A variation with stationary
+image satisfies
+\[
+ \gamma'\dot s+\dot n=0,\qquad
+ \dot n\cdot\gamma'+n\cdot\gamma''\dot s=0.
+\]
+Consequently \((|\gamma'|^2-n\cdot\gamma'')\dot s=0\), and both
+\(\dot s\) and \(\dot n\) vanish.
+
+On the moving subdisk all offsets have norm at most \(L\), and
+those at stations \(q\le10L\) have norm at most \(\delta\).
+The stations range from \(-\delta\) to \(20L\). A coincidence
+would imply \(\big||s|-|t|\big|\le2L\). If one station is negative,
+both must be on the inner straight part. If one is greater than
+\(10L\), both must be on the outer straight part. Projection onto
+the common axis determines the station in either case and the
+normal map has full rank. This covers the negative cap and the
+wide foot. At equal stations the meridian and angular coordinates
+are injective by Lemma~\ref{lem:meridian}. The unmodified outer
+annulus is at distance at least \(b\) from zero. The part up to
+\(6L\) has norm at most \(7L\) and the remaining straight part
+meets the outer annulus only along its prescribed join.
+
+Finally a normal section containing zero must have
+\(\gamma\cdot\gamma'=q=0\). The surface circle there has positive
+radius. Thus zero is missed.
+\end{proof}
+
+The first three sheets have been stationary. They have only their
+original triple at zero, so this stage is \(Q\)-free. At its end the
+bubble and the inner cylinder point along the chosen diagonal.
+
+\subsection{Displacing the triple and rounding the three tops}
+Write \(\psi(t)=H(4(1-t)/3)\), so \(\psi=1\) on
+\((-\infty,1/4]\) and \(\psi=0\) on \([1,\infty)\).
+For \(0\le s\le L\) replace the three planes simultaneously by the
+graphs
+\begin{equation}\label{eq:graphs}
+    X_i=s\psi\left(\frac{\sum_{j\ne i}(X_j-s)^2}{r^2}\right),
+                    \qquad i=1,2,3 .
+\end{equation}
+The point \(P_s\) is a common point of their three flat tops.
+On each source plane its two coordinates are \((s,s)\).
+Thus we are following moving source points. Their tangent maps on
+the three planes are the original ones.
+
+At the same time send station \(q\) on the fourth disk to
+\(\phi_s(q)\), retaining its transverse coordinates, where
+\begin{equation}\label{eq:move}
+ \begin{aligned}
+ G(x)&=S(8x-1)S(23-8x),&
+ \xi(q)&=1-\frac{\int_0^{q/L}G(x)\,\dd x}{\int_0^3G(x)\,\dd x},\\
+ \phi_s(q)&=q+\sqrt3s\,\xi(q).
+ \end{aligned}
+\end{equation}
+The denominator is at least \(5/2\) since \(G=1\) on
+\([1/4,11/4]\). It follows that \(\phi_s'\ge1-2\sqrt3/5>0\).
+The change is translation through station \(L/8\) and the identity
+from \(23L/8\) onwards. In particular the bubble moves rigidly to
+center \(P_s\), and every station that moves remains on the straight
+part with its constant frame. The proof of Lemma~\ref{lem:bend}
+still gives an embedded disk. The new stations at most \(10L\)
+have offsets at most \(\delta\) and the wide outer part has not
+moved.
+
+At \(s=L\) stop the fourth disk. On plane \(i\) take the disk
+of radius \(2r\) about the projection of \(P\) to the plane. With
+the pole \(P\) fixed, interpolate its graph meridian to the meridian
+of an ordinary tip of radius \(\rho\) and total depth \(L\).
+In source radius \(t'\) the initial pair is
+\[
+               (t', L(1-\psi((t')^2/r^2))).
+\]
+Both profiles are identically planar near \(2r\) and have radius
+\(t'\) up to \(\rho/4\). Use fraction \(\tau\) of the final profile.
+This is an embedded disk at every time by
+Lemma~\ref{lem:meridian}. All three changes, including their
+preimages in the plane coordinates, are in the ball of radius \(2L\)
+since \(L^2+(\sqrt2 L+2r)^2<4L^2\).
+
+\begin{lemma}\label{lem:isolate}
+Throughout the graph and rounding stages the only common point of
+the three retained sheets at distance at most \(\rho/64\) from
+\(P_s\) is \(P_s\), taking \(s=L\) during rounding.
+\end{lemma}
+\begin{proof}
+During \eqref{eq:graphs} all three graphs are flat at the top
+throughout this neighborhood. During rounding set
+\[
+   D=|X-P_s|,\qquad w_i=s-X_i,\qquad R_i^2=D^2-w_i^2 .
+\]
+For a source radius \(t'\ge\rho/4\) the original graph radius is
+at least \(\rho/4\). At the same parameter the terminal meridian has
+depth at least \(\rho(1-\sqrt{15}/4)>\rho/32\), by monotonicity.
+If \(\tau\le1/2\) the interpolated radius is at least \(\rho/8\).
+If \(\tau>1/2\) its depth exceeds \(\rho/64\). Thus any point in
+the stated neighborhood lies in the common front interval. There
+\[
+ R_i=t',\qquad
+ 0\le w_i=\tau(\rho-\sqrt{\rho^2-R_i^2})\le R_i^2/\rho .
+\]
+As \(w_i\le D\le\rho/64\), we get \(64w_i^2\le R_i^2\). At a
+common point the sums of the two sides are \(64D^2\) and \(2D^2\).
+Consequently \(D=0\).
+\end{proof}
+
+\begin{lemma}\label{lem:exclude}
+No point on the fourth disk belongs to all three retained sheets
+at any time during displacement or rounding.
+\end{lemma}
+\begin{proof}
+On sheet \(i\), \(0\le X_i\le s\) since the depths are between
+zero and \(s\). Every common point of the three retained sheets is
+therefore in \([0,s]^3\). This also deals with any new triple points
+formed away from \(P_s\).
+
+A point in the cube has norm less than \(2L\). The planar exterior
+of disk four is at distance at least \(b\), and on its modified
+subdisk any point with new station at least \(3L\) has norm at least
+\(3L-L=2L\). Otherwise the axis is straight and
+\[
+                  \phi_s(q)=u\cdot X\le\sqrt3s=\phi_s(0).
+\]
+Strict monotonicity gives \(q\le0\). Such points are on the intact
+hemisphere at distance \(\delta=\rho/100\) from \(P_s\). None
+equals \(P_s\), contradicting Lemma~\ref{lem:isolate}.
+\end{proof}
+
+\subsection{The endpoint and its collars}
+At the endpoint \(\clB(P,L/3)\) misses the entire unmodified
+background of the later slice. All its coordinates are positive
+and throughout this ball \(|X|\le\sqrt3L+L/3<b\). The open segment
+from zero to \(P\) connects it to the selected octant in this
+background. The tips are centered at \(P-\rho e_i\) and \(P\).
+The ordinary fingers have signs \(\eps_i\) by the unchanged tangent
+maps at their poles. The fourth pole normal has been carried from
+\(-\sigma v\) to \(-\sigma u\) by a proper rotation, so its sign
+is still \(\sigma\).
+
+We check that these tips have precisely the four prescribed exits.
+For \(L/4\le d\le L/2\) the intersection with the sphere about \(P\)
+of squared radius \(d^2+\eta^2\) consists of four full circles of
+radius \(\eta\). On the ordinary disks the depth \(d\) occurs on the
+cylinder. On the fourth one, \(\phi_L(q)=\sqrt3L+d\) has a unique
+solution between \(L/8\) and \(3L\). The corresponding depth \(q+\delta\)
+also occurs on the cylinder. These meridians run through all intermediate
+depths and the frames cover the normal planes. The splices are strictly
+inside this annulus, and the foot turns are outside. The bend cannot
+enter it since \(4L-\eta-\sqrt3L>L/2+\eta\). The cut at
+\(R_*=L/3\) is consequently at axial distance
+\(\sqrt{R_*^2-\eta^2}\) rather than \(R_*\) itself. The squared
+distance has derivative \(2d>0\) along a cylinder in the axial
+coordinate. There is a straight collar on both sides of each cut.
+
+The four exterior \emph{cores}, up to their feet, are
+\begin{equation}\label{eq:axes}
+ \begin{split}
+    &P-te_i,\quad R_*\le t\le L,\qquad i=1,2,3,\\
+    &\gamma_1(q),\quad \sqrt3L+R_*\le q\le 20L .
+ \end{split}
+\end{equation}
+The first three are pairwise at least \(\sqrt2 R_*\) apart.
+For a straight fourth point \(P+du\) with \(d\ge R_*\), its
+squared distance to \(P-te_i\) is \(d^2+t^2+2dt/\sqrt3\).
+From \(q=4L\) on, radial separation from the first three is at
+least \(4L-\sqrt3L\). The fourth core cannot return to the ball.
+In the bend at least two coordinates have magnitude at least
+\(q/\sqrt3\). Thus the core misses the old double curves, and each
+crossing of a coordinate plane is transverse by \(S'>0\) on
+\((0,1)\). Its straight tail reaches the fourth plane normally and
+only at its own foot. The other three feet are the projections of
+\(P\) to the coordinate planes. All four are distinct single-sheet
+points. We can therefore choose \(\eta\) small enough for the
+end conditions of Lemma~\ref{lem:transport}. Neither
+\eqref{eq:axes} nor the bound \(\rho/64\) used above depends on this
+last choice.
+
+\begin{proof}[Proof of Proposition~\ref{prop:cross}]
+Use the inverse sheet charts to identify source points by the two
+planar coordinates of their unmodified images at the current time.
+The fourth sheet uses projection onto \(v^\perp\). These coordinates
+are smooth in space and time, have invertible spatial differential
+and are used on four disjoint source neighborhoods. Substitute
+\eqref{eq:bypass}--\eqref{eq:move} and the subsequent rounding on
+the indicated subdisks. All formulas agree pointwise with the
+moving original maps on open collars. In particular the moving
+centers in \eqref{eq:graphs} cause no seam on the source.
+
+All departures from the original maps are supported inside radius
+\(21L\) in the target, both before and after substitution. For the
+fourth disk during the detour use \(|q|\le20L\) and transverse
+radius at most \(L\). Afterwards the part through station \(6L\)
+has norm at most \(7L\), and the rest obeys the same bound as the
+straight disk. Thus the shell from \(2b\) to \(3b\) is untouched.
+Each modified disk is embedded together with its unchanged exterior
+in the chart. By isolation there are no further branches there.
+Any quadruple involving a change would have to be a common point
+of the four disks, excluded by the detour, Lemma~\ref{lem:bend}
+and Lemma~\ref{lem:exclude}. The unchanged homotopy outside the
+chart has no quadruple.
+
+To compare the original parametrized immersions, first straighten
+the earlier slice by its ambient isotopy and then run the modified
+family in the moving spatial charts. It ends at the insertion just
+identified on the straightened later background. Release the local
+boundary circles at this point. Undo the final chart on the
+\emph{background}, taking \(P\) along its ambient isotopy. This gives
+a path in the corresponding moving chamber. By
+Proposition~\ref{prop:well} we can transport a round insertion along
+it, shrinking to a common free ball before transport. This avoids
+any assumption that the inverse chart takes a round tip to a round
+tip. The resulting chamber is \(U\). The supports and the entire
+transport can be chosen to miss \(a\) in the pointed case.
+\end{proof}
+
+\section{Passage through one sheet}\label{sec:switch}
+
+An insertion can change chambers at the cost of reversing the sign of
+an ordinary finger. A \emph{wall} is a small patch of a surface at a
+point with only one preimage. Write \(U_+\) and \(U_-\) for the
+chambers on its positive and negative sides.
+
+\begin{proposition}[Change of chamber]\label{prop:switch}
+If at least one ordinary finger has positive sign, then
+\begin{equation}\label{eq:switch}
+              D_{m,\sigma}(f;U_+)=D_{m+1,\sigma}(f;U_-).
+\end{equation}
+The reverse passage uses a negative ordinary finger. The assertion
+also holds for classes in \(\C_a\) if the wall neighborhood and the
+comparison avoid \(a\).
+\end{proposition}
+
+\begin{proof}
+Take a ball of radius \(12L\) in which the only sheet is the wall,
+straightened to \(x=0\) with normal \(e_x\). We use the scales of
+\eqref{eq:scales} inside this ball. At the positive end put the center
+at \(p_L=(L,0,0)\), using the foot at zero for the selected positive
+finger. The two other ordinary tips approach along \(e_y,e_z\),
+with their prescribed signs. We will give the three other fingers
+distinct feet on the wall. These choices are allowed by
+Proposition~\ref{prop:well}.
+
+Open the selected round tip to its graph by reversing the rounding
+of Section~\ref{sec:comparison}. Keeping the other tips round,
+decrease \(s\) from \(L\) to \(-L\) and use
+\begin{equation}\label{eq:swgraph}
+                x=s\psi((y^2+z^2)/r^2),\qquad p_s=(s,0,0).
+\end{equation}
+Translate the two lateral tips to put their poles at \(p_s\).
+At \(-L\), round \eqref{eq:swgraph} using height \(-x\).
+The graph goes through a flat disk at \(s=0\). Its normal at the
+moving pole remains \(e_x\). The approach direction changes from
+\(e_x\) to \(-e_x\), so the selected sign changes from positive to
+negative.
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.55pt,>=Stealth]
+\foreach \xx/\s/\lab in {0/.88/{s>0},4.4/0/{s=0},8.8/-.88/{s<0}}{
+ \begin{scope}[shift={(\xx,0)}]
+ \draw[densely dashed,thin] (0,-1.35)--(0,1.26);
+ \foreach \k in {-1,1}{
+   \begin{scope}[yscale=\k]
+   \draw (0,1.26)--(0,.87)
+    .. controls (0,.53) and (\s,.48) .. (\s,.13)--(\s,0);
+   \end{scope}
+ }
+ \begin{scope}[shift={(\s,0)}]
+  \foreach \k in {-1,1}{
+   \begin{scope}[xscale=\k]
+   \draw (0,0) .. controls (.43,0) and (.52,-.53) .. (.19,-.71)
+   .. controls (.075,-.775) and (.075,-.8) .. (.075,-.92)
+   --(.075,-1.33);
+   \end{scope}
+  }
+  \draw[->] (0,0)--(.57,0);
+  \fill (0,0) circle (1.3pt);
+  \node[above right,inner sep=2pt] at (.04,0) {\(\scriptstyle p_s\)};
+ \end{scope}
+ \node at (0,-1.67) {\(\lab\)};
+ \end{scope}
+}
+\end{tikzpicture}
+\caption{The graph in the \(xy\)-plane and one of the two lateral
+tips. The arrow is the oriented normal at the pole of the graph.
+The other lateral direction is perpendicular to the page.}
+\label{fig:switch}
+\end{figure}
+
+For the stems take a smooth decreasing cutoff \(\chi\) which is one
+through \(L\) and zero from \(2L\) onwards. Put
+\[
+            A_s(q)=\chi(q)s+(1-\chi(q))L .
+\]
+In the inner region the two lateral cylinders have center curves
+\begin{equation}\label{eq:lateral}
+         (A_s(q),-q,0),\qquad (A_s(q),0,-q)
+\end{equation}
+from axial distance \(2\rho\) onwards, with the short preceding
+cylinders continued from their necks. Center the bubble at \(p_s\)
+and use for its outgoing axis
+\begin{equation}\label{eq:diagonal}
+       \big(A_s(q)+\chi(q)sq/L,\ q,\ q\big).
+\end{equation}
+Near the bubble the outward direction of the stem is
+\((s/L,1,1)/\sqrt{2+(s/L)^2}\). The station of the ideal rear pole
+in this formula is \(q=\delta/\sqrt{2+(s/L)^2}\). Attach the neck
+and continue its cylinder to that station. Rotate the spherical
+piece with the direction, retaining its sign \(\sigma\).
+
+All three curves are stationary from \(q=2L\) on. In their
+respective open half-planes
+\[
+    (y,z)=qv,\qquad v=(-1,0),\ (0,-1),\ (1,1),\qquad q>0,
+\]
+continue with \(x=L\). Between \(5L\) and \(6L\) change \(x\)
+smoothly to \(L\) or \(-L\) according to the required departure
+side. Near \(q=7L\) round a corner to end normally on the wall.
+The three returns are disjoint, and they fit in the ball since
+\(\sqrt{1+2\cdot7^2}<12\). These curves are embedded and regular by
+their \(q\)-coordinate up to the chosen smooth turns. Compactness
+gives a uniform small width for their normal cylinders away from
+the tips. At the translating ends the caps, necks and adjacent
+straight cylinders move rigidly. All joins have straight collars.
+
+We verify the multiplicity bound. There are four embedded patches
+in the wall ball, one being the entire changed wall and the other
+three the fingers ending in the lateral tips and the bubble.
+The return feet of these last three lie on the wall. For this
+count one may include their flat annuli with the wall, counting
+each common seam only once. Equivalently, first keep the complete
+graph for the count, truncate the three other fingers before
+their flares, and then use the separate single-sheet foot
+neighborhoods. No other part enters those neighborhoods.
+
+The lateral fingers lie respectively in \(y\le0\) and \(z\le0\).
+On the bubble neck each of \(y,z\) is at least
+\[
+       (\delta-4\eta^2/\delta)/\sqrt3-\sqrt8\,\eta
+                         >\delta/(2\sqrt3).
+\]
+The remainder of its stem stays in \(y,z>0\), by the formula and
+small thickness. Hence only the intact spherical part of the bubble
+can meet both lateral tips.
+
+Within distance \(\rho/64\) of \(p_s\), the argument of
+Lemma~\ref{lem:isolate} applies to the three other patches. For
+the axial graph the depth is zero there. During the two roundings
+use the depth measured along the corresponding approach direction.
+For the two lateral tips use the spherical formula with
+\(\tau=1\). Reflections of one coordinate leave the squared
+inequalities unchanged. Their only common point in this neighborhood
+is \(p_s\), which the bubble misses. This proves the assertion even
+when \(s=0\) and the bubble axis lies in the plane of the wall.
+
+At each end the ball of radius \(L/3\) about \(p_s\) misses the
+unmodified wall. All exits are straight through its boundary.
+The approach frames are \((e_x,e_y,e_z)\) and
+\((-e_x,e_y,e_z)\), and \eqref{eq:diagonal} gives the required
+diagonal for each. After the cut the cores of the lateral tubes
+and the bubble are disjoint from the axial segment and from each
+other. Thus the ends are precisely the two insertions of
+\eqref{eq:switch}. To pass back to the original wall use
+Proposition~\ref{prop:well} on the background isotopy at each end.
+\end{proof}
+
+\section{A family of auxiliary spheres}\label{sec:test}
+
+We work throughout this section in \(\C_a\). Fix a generic
+representative \(f\) of an arbitrary class \(x\). Inside an empty
+neighborhood of \(a\), put a small box not containing \(a\), with
+a clear path from its top to \(a\). All calculations in the box are
+made before a fixed translation and positive rescaling. We choose
+the box large enough in these coordinates to contain the compact
+configurations under consideration.
+
+\subsection{Realizing the family on one sphere}
+Take \(n=4\) or \(5\) and put
+\begin{equation}\label{eq:aux}
+    c_i=(i,i^2,-i^3),\qquad
+    R_i^2=|c_i|^2+u+vi^4,\qquad 1\le i\le n .
+\end{equation}
+In this and the next section \(u,v\) are scalar parameters. Attach
+each sphere of center \(c_i\) and radius \(R_i\) to \(f\) by its
+own finger, choosing its orientation independently. We will use all
+these spheres for \((u,v)\) near zero. For \(v=0\) we will also
+decrease \(u\) and successively remove the spheres. In all cases we
+stop short of radius zero. Write
+\begin{equation}\label{eq:poly}
+       P_X(z)=|X|^2-u-2X_1z-2X_2z^2+2X_3z^3-vz^4 .
+\end{equation}
+Then \(P_X(i)=|X-c_i|^2-R_i^2\). Its positive side is the geometric
+exterior of sphere \(i\), independently of orientation.
+
+\begin{lemma}\label{lem:mount}
+The family \eqref{eq:aux} near \((0,0)\) can be realized by smooth
+immersions of \(S^2\) missing \(a\) such that all quadruple events
+are those of the full test spheres. The upward corridor near the
+vertical axis is free of tubes and leads to \(a\) above the spheres.
+For small \(u<0,\ v=0\) the resulting immersion represents \(x\)
+for every choice of orientations.
+\end{lemma}
+
+\begin{proof}
+Continue a cylinder vertically downwards from the lowest pole of
+each sphere, cutting out a small cap there as in
+Section~\ref{sec:tubes}. The centerline of this exit has
+\(X_1=i,\ X_2=i^2,\ X_3\le-i^3-R_i<0\).
+For \(k>j\) the difference
+\[
+ P_X(k)-P_X(j)=
+ -2i(k-j)-2i^2(k^2-j^2)+2X_3(k^3-j^3)-v(k^4-j^4)
+\]
+is strictly negative for \(|v|\) sufficiently small, uniformly in
+the downward coordinate and in \(u\). Hence at the pole no other
+sphere is present, and below it no two test spheres meet on the
+same axis. For \(j>i\) the ray starts strictly inside sphere \(j\)
+and exits it transversely below its center. For \(j<i\) it starts
+outside, and the residual for \(j\) increases on descent. The rays
+are mutually disjoint. Their horizontal distances from the vertical
+axis are at least \(\sqrt2\).
+
+Run the rays to a common level below the experiment, then use
+disjoint fixed arcs to single-sheet feet of the prescribed signs
+on \(f\). Outside the box these arcs can avoid the old double curves,
+the point \(a\) and the reserved access path and can be transverse
+to the old sheets away from the feet. Inside the box each ray has
+positive clearance from double curves of the other spheres. The
+cut near its own pole has positive clearance from every other sphere.
+The poles move along the vertical lines, so only the straight
+lengths need vary. We make all these choices uniformly on the compact
+parameter sets below. With narrow enough widths the necks meet no
+other sphere and the cylinders away from the feet meet at most
+one other sheet at a time. Thus no quadruple is added or removed
+by the attachments. The top of the box is clear.
+
+For the last assertion, at \(v=0,\ u<0\) the polynomial
+\eqref{eq:poly} has degree at most three. If it vanished at four
+distinct labels it would vanish identically, forcing \(X=0\)
+and \(u=0\). Decrease \(u\) towards \(-|c_1|^2\) and stop with
+the first sphere of small positive radius. At \(u=-|c_i|^2\)
+and \(v=0\),
+\[
+                   P_{c_i}(j)=2(|c_i|^2-c_i\cdot c_j)<0
+                   \qquad(j>i).
+\]
+Consequently, after the first \(i-1\) spheres have been removed,
+a sufficiently small sphere \(i\) has a free neighborhood of its
+own, even though its center is inside the balls bounded by the
+remaining spheres. Their surfaces miss it. The other descending
+lines also miss the center. Stop at a positive radius and use
+Lemma~\ref{lem:retract} along the indicated axis. Repeat for
+\(i=1,\ldots,n\). The finitely many stopping radii can be fixed
+before any tube widths are chosen. On these closed parameter
+intervals the preceding strict separations are uniform. Removing
+the last finger recovers \(f\) in \(\C_a\).
+\end{proof}
+
+\subsection{The discriminant and the available omissions}
+For a finite set \(I\) of labels let \(s_k(I)\) be its \(k\)-th
+elementary symmetric function and \(\pi_I=\prod_{i\in I}i\).
+The following calculation determines the sign of the omitted sheet,
+a point which will matter when just one finger has the required
+sign.
+
+\begin{lemma}\label{lem:poly}
+For a set \(I\) of four labels there is a common point of the
+corresponding spheres precisely on the curve
+\begin{equation}\label{eq:discriminant}
+      X=v b_I,\qquad u=v\pi_I+v^2|b_I|^2,\qquad
+      b_I=\tfrac12(-s_3(I),s_2(I),s_1(I)).
+\end{equation}
+Near the origin, away from any further sheet, a transverse crossing
+of this curve gives one generic quadruple point. On each side there
+are exactly two choices of \(j\in I\) for which the nearby triple
+of \(I\sm\{j\}\) lies outside sphere \(j\). The two choices alternate
+in the increasing order of \(I\).
+\end{lemma}
+
+\begin{proof}
+If \(P_X\) vanishes at the four labels, its leading coefficient
+gives
+\[
+                      P_X(z)=-v\prod_{i\in I}(z-i).
+\]
+This includes \(v=0\). Comparing coefficients gives
+\eqref{eq:discriminant}, and substitution proves the converse.
+
+At the central parameter the spheres pass through zero. Any three
+normals there are independent, since the determinant of the three
+corresponding center vectors is, up to sign, a nonzero Vandermonde
+determinant times the product of their labels. Distinct pairs meet
+transversely along circles. For any three spheres the other
+intersection point is the reflection of zero in the plane of the
+three centers. It is also transverse. The assertions persist at
+nearby parameters by compactness and the implicit function theorem.
+Together with Lemma~\ref{lem:mount} this gives generic comparison
+slices off the indicated curves.
+
+Fix \(j\), put \(J=I\sm\{j\}\), and let \(X\) now denote the
+triple of \(J\) near zero. There is a real number \(A\) such that
+\[
+ P_X(z)=-v\prod_{i\in I}(z-i)+A\prod_{i\in J}(z-i),\qquad
+ X=vb_I+A d_J,\quad d_J=\tfrac12(-s_2(J),s_1(J),1).
+\]
+Comparing the constant terms yields
+\begin{equation}\label{eq:residual}
+ u-v\pi_I-v^2|b_I|^2
+     =A\big(\pi_J+2vb_I\cdot d_J+A|d_J|^2\big).
+\end{equation}
+The parenthesis is positive near zero. Its value at the central
+parameter is \(\pi_J\). Thus \(A\) vanishes simply on a transverse
+crossing and has the same sign for every choice of \(j\) on the
+same side. At the omitted label,
+\[
+                       P_X(j)=A\prod_{i\in J}(j-i).
+\]
+The factors give the asserted alternation. Simple vanishing of this
+residual along the transverse triple is also transversality of the
+four trace hypersurfaces.
+\end{proof}
+
+Call the two omissions with positive residual \emph{eligible}.
+For either omission, move a short distance vertically upwards from
+its triple. This gives the exterior octant for the three retained
+sheets. The upward ray is exterior to all four thereafter, since
+\(\partial_{X_3}P_X(i)=2(X_3+i^3)>0\) near the triple and along
+the ray. This assertion concerns the four participating labels.
+A fifth sphere, when present, will be treated separately.
+
+\section{Relations among the insertion operations}\label{sec:relations}
+
+\begin{proposition}\label{prop:four}
+On \(\C_a\), the operation \(D_{m,\sigma}\) is independent of the
+available bubble sign at fixed \(m\). The resulting map \(D_m\)
+is an involution for \(0\le m\le4\).
+\end{proposition}
+
+\begin{proof}
+Use four test spheres and cross \(u=0\) with \(v=0\). Give precisely
+\(m\) of them inward normals. The negative-\(u\) state has class
+\(x\) by Lemma~\ref{lem:mount}. Let the positive state have class
+\(y\). The eligible omissions are \(1,3\) on the negative side and
+\(2,4\) on the positive side, by \eqref{eq:residual}. The upward
+octant at each eligible triple has access to \(a\), by the clear
+corridor. Its signs and the sign of the omitted sheet are exactly
+the exterior signs of the four spheres, positive for outward
+orientations.
+
+Apply Proposition~\ref{prop:cross} with time reversed, so the
+insertion is on the negative-\(u\) state. For either eligible
+omission we have
+\[
+                        y=D_{m,\sigma}x .
+\]
+If \(1\le m\le3\), choose opposite orientations for labels \(1,3\)
+and distribute the remaining signs to give the required total.
+The two comparisons use the very same homotopy and the same \(y\).
+This gives \(D_{m,+}x=D_{m,-}x\) for every \(x\). For \(m=0,4\)
+there is only one available sign. Comparing in the other time
+direction using label \(2\) or \(4\) now gives \(x=D_m y\), proving
+\(D_m^2=\id\).
+\end{proof}
+
+\begin{proposition}\label{prop:five}
+For every excluded point \(a\) the five maps on \(\C_a\) agree,
+\[
+                        D_0=D_1=D_2=D_3=D_4.
+\]
+\end{proposition}
+
+\begin{proof}
+Fix \(1\le M\le4\). Give five test spheres a total of \(M\)
+inward normals and traverse a small circle about the origin in the
+\((u,v)\)-plane, starting at \(u<0,\ v=0\). For the set \(I\)
+omitting label \(i\), the curve \eqref{eq:discriminant} has slope
+\(\dd u/\dd v=120/i\) at zero. The five tangent lines are distinct.
+Each curve meets a sufficiently small parameter circle transversely
+twice, once on each side of \(v=0\). Indeed its squared distance to
+zero is \((1+\pi_I^2)v^2+O(v^3)\), with derivative of the sign of
+\(v\) for small nonzero \(v\). There are ten distinct crossings.
+By Lemmas~\ref{lem:mount} and \ref{lem:poly} there are no others.
+
+At a crossing of the four spheres with labels \(I\), the residual
+for the fifth sphere is
+\begin{equation}\label{eq:fifth}
+                      P_X(i)=-v\prod_{j\in I}(i-j).
+\end{equation}
+It has opposite signs at the two crossings of that same curve.
+The fifth sheet is absent from a sufficiently small chart of the
+event. Take the comparison interval so short that the sign of
+\eqref{eq:fifth} persists at all four nearby triples at either end.
+Apply the crossing formula to express the next class as an insertion
+on the preceding slice, choosing an eligible omission within \(I\).
+
+When the event is exterior to sphere \(i\), the upward path from
+the chosen triple is clear all the way to the top of the box. The
+insertion is therefore in the chamber of \(a\). When the event is
+interior to sphere \(i\), the path crosses that sphere once before
+reaching the top. Indeed its residual increases strictly and becomes
+positive. At the crossing the other four residuals are positive.
+The crossing is in the prescribed tube-free corridor, at a genuine
+single-sheet point. We can move the insertion up to this wall in
+the departure chamber and apply Proposition~\ref{prop:switch}.
+
+If sphere \(i\) faces outwards, the participating four have \(M\)
+negative signs. At the interior event the passage is from the
+negative to the positive side of \(i\), so one negative ordinary
+finger must become positive. If \(i\) faces inwards, the participating
+four have \(M-1\) negative signs. At the interior event one positive
+ordinary finger must become negative. In the first case there is at
+least one negative sign, and in the second at least one positive
+sign. If the required sign occurs just once, choose the other eligible
+omission so that this sign belongs to an ordinary finger. There are
+always two eligible omissions. The result in the chamber of \(a\) is
+therefore
+\[
+\begin{array}{c|cc}
+  \text{orientation of the fifth sphere}&
+  \text{exterior event}&\text{interior event after passage}\\ \hline
+  \text{outward}&D_M&D_{M-1}\\
+  \text{inward}&D_{M-1}&D_M .
+\end{array}
+\]
+
+Each of the five missing labels contributes one copy of each map.
+The portions of the loop between events preserve the pointed class.
+The initial and final immersions agree and represent the arbitrary
+class \(x\). Commutativity from Corollary~\ref{cor:pointed} gives
+\[
+                  x=(D_MD_{M-1})^5x=D_MD_{M-1}x,
+\]
+where the last equality uses Proposition~\ref{prop:four}.
+Applying \(D_M\) gives \(D_M x=D_{M-1}x\). Vary \(M\) from one to
+four.
+\end{proof}
+
+\begin{remark}
+All the comparisons in this section take place on one connected
+source. In particular, when the path crosses the fifth sphere, its
+wall is part of the same immersion as the four participating spheres.
+The freedom to move a foot to that wall is essential.
+\end{remark}
+
+\section{Classification and the surface of revolution}\label{sec:conclusion}
+
+\begin{lemma}\label{lem:unpointed}
+There is an involution \(D\) of \(\C\) such that for every generic
+\(f\), every chamber \(U\) and every permitted pair \((m,\sigma)\),
+\[
+                       D_{m,\sigma}(f;U)=D[f].
+\]
+\end{lemma}
+
+\begin{proof}
+Fix \(U\), choose \(a\in U\), and choose representatives with all
+solid attachments and terminal balls clear of \(a\). By
+Propositions~\ref{prop:four} and \ref{prop:five} the eight insertions
+give the same class in \(\C_a\). Forget \(a\) and use
+Proposition~\ref{prop:well} in the unpunctured space. This proves sign
+independence in \(U\). We choose the point with respect to the
+\emph{unmodified} background. Choosing it inside a newly inserted
+sphere could change the winding at the point.
+
+Join \(U\) to the unbounded chamber by a path transverse to the
+surface and avoiding all multiple points. At each wall we may choose
+in the departure chamber a sign pattern to which
+Proposition~\ref{prop:switch} applies. After crossing the wall we
+can choose the signs anew, using the preceding argument with a
+point in the new chamber. The comparison across several chambers
+is in \(\C\). We have not moved a puncture through a surface in
+a pointed homotopy.
+
+Insertion in the unbounded chamber defines a map \(D\) on classes.
+Indeed a compact homotopy fits inside a large ball. Transport an
+insertion in a fixed ball outside it and use
+Proposition~\ref{prop:well}. For the square of this map, choose a
+distant point \(a\) and keep a ray from \(a\) to infinity clear of
+both insertions. This is possible by reserving the ray before
+choosing the exterior axes. The chamber of \(a\) then stays
+unbounded at both stages. The composition is represented by \(D_m^2\)
+in \(\C_a\). Forgetting \(a\) proves \(D^2=\id\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Let \(H\) be an unrestricted generic regular homotopy from \(f\)
+to \(g\). At each quadruple time use the crossing formula in the
+direction which expresses the next class in terms of the preceding
+one. Lemma~\ref{lem:unpointed} gives
+\begin{equation}\label{eq:iterate}
+                           [g]=D^{q(H)}[f].
+\end{equation}
+In particular an even count suffices. By Smale's theorem
+\cite{SmaleImm} all immersed spheres are regularly homotopic.
+Together with Lemma~\ref{lem:generalposition}, this puts every
+class in the orbit of \([e]\), which has at most two elements.
+The eversion theorem \cite{MB,NowikParity} separates \(e\) and
+\(-e\). Indeed a \(Q\)-free eversion could be made generic without
+introducing a quadruple point. Thus there are exactly two classes
+and \(D\) interchanges them. Equation~\eqref{eq:iterate} now gives
+necessity as well.
+
+The four-sphere family of Proposition~\ref{prop:four} has a single
+transverse quadruple event and has generic ends in different classes.
+Concatenate it, in the appropriate direction, with \(Q\)-free
+homotopies to the desired generic endpoints. Perturb away from
+the event, keeping the rest \(Q\)-free. This proves the minimum
+assertion.
+\end{proof}
+
+\subsection{The two-lobed sphere}
+For clarity we specify the parametrization class in
+Corollary~\ref{cor:seidel}. In the half-plane with coordinates
+\((x,r)\), \(r\ge0\), take the upper semicircles of radius one
+centered at \((-c,0)\) and \((c,0)\), \(0<c<1\). Their interior
+crossing is at \(r=\sqrt{1-c^2}\). Cut off small end arcs at
+the two poles in the overlap. Join the resulting ends by a short
+rounded curve parallel to the axis, below the crossing, leaving
+the other two poles unchanged. One obtains the meridian of
+Figure~\ref{fig:j}.
+
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[x=1.45cm,y=1.45cm,line width=.62pt,>=Stealth]
+ \draw[thin] (-3.18,0)--(3.18,0);
+ \foreach \sg in {-1,1}{
+   \begin{scope}[xscale=\sg]
+   \draw (-2.80,0) arc[start angle=180,end angle=18,radius=1.65]
+     .. controls (.488,.301) and (.43,.16) .. (.27,.16) --(0,.16);
+   \draw[->] (-2.3167,1.1667)--(-2.621,1.471);
+   \node at (-1.48,.67) {\(\scriptstyle 1\)};
+   \end{scope}
+ }
+ \node at (0,.57) {\(\scriptstyle 2\)};
+ \node at (0,1.63) {\(\scriptstyle 0\)};
+ \node[below] at (0,-.01) {\(\scriptstyle r=0\)};
+\end{tikzpicture}
+\caption{A meridian for \(j\). The arrows indicate the outer normal
+on the two lobes. The numbers are the winding numbers of the regions
+after revolution.}
+\label{fig:j}
+\end{figure}
+
+\begin{proof}[Proof of Corollary~\ref{cor:seidel}]
+The meridian of \cite[Figure~1]{Seidel} and the one just constructed
+have the same oriented planar graph, with one crossing and its loop
+between the crossing and the axis. Here is a justification that the
+choice of smooth profile makes no difference. Align the two outer
+poles and their collars first. Near a smooth pole one has
+\(x=x_0+\varphi(r^2)\) for a smooth function \(\varphi\), so this
+alignment is possible through smooth surfaces of revolution. In a
+large half-disk include the boundary in each graph. The cyclic orders
+at the vertices and the pairing of branches at the double point
+agree. Match small vertex neighborhoods, straightening the two
+transverse arcs at the crossing, then match strips along the edges.
+This gives an oriented diffeomorphism of regular neighborhoods,
+equal to the identity near the outer boundary. Each remaining region
+is a disk, since the graph including the boundary is connected and
+planar. Extend across these disks by the smooth disk extension of a
+circle diffeomorphism. The resulting disk diffeomorphism is isotopic
+to the identity relative to the boundary collar
+\cite{SmaleDiff}. The crossing is free to move during the isotopy.
+Revolution gives a regular homotopy with only a double circle.
+Matching the outer normals fixes the orientation of the source.
+
+In space the construction joins two outward round spheres by a
+bridge lying inside both balls. The two departure signs are negative.
+Separate the two spheres by moving their centers apart. The
+disconnected background has at most two sheets throughout. Carry
+the bridge by Lemma~\ref{lem:transport}, moving the feet away from
+the impending tangency. At separated positions choose two reserved
+disjoint large balls, one for each component. Perform a generic
+eversion of each sphere, one after the other, using the same eversion
+up to translation and positive dilation. The isolated-event part of
+Lemma~\ref{lem:transport} carries the bridge with both signs negative.
+One can first perturb the background away from the prescribed
+quadruple events, keeping it fixed near them and at the ends.
+The two eversions contribute equal counts and the bridge contributes
+none.
+
+Both spheres now face inwards. Their negative sides are exterior,
+so we may finish with a straight bridge between facing feet. This
+is an embedded inward dumbbell. Rounding its meridian gives an
+inward round sphere. After smoothing and generic perturbation
+relative to the quadruple events, the regular homotopy just
+constructed has even count. Theorem~\ref{thm:main} gives
+\(j\qsim-e\).
+\end{proof}
+
+\appendix
+
+\section{Choice of smooth profiles}\label{app:profiles}
+
+We give a parametrization for the meridians used in
+Section~\ref{sec:comparison}. It also fixes the choices in the
+formal local calculation. Let \(A\) be the tip radius, \(D\) the
+depth from pole to base plane, \(j_0\) the parameter at which the
+foot turn starts and \(b_0\) the rim radius. Use
+\[
+\begin{array}{c|cccc}
+             & A & j_0 &D& b_0\\ \hline
+ \text{ordinary} & \rho & L/10 & L & 2r\\
+ \text{fourth}   & \delta & L/2 &20L+\delta & L .
+\end{array}
+\]
+For functions \(f,g\) write \(I_{c,d}(f,g)\) for the interpolation
+\((1-h)f+hg\) with \(h(t)=H((t-c)/(d-c))\), using only the
+respective exterior formula off \([c,d]\). For \(v=(t-j_0)/\eta\)
+and \(\theta(x)=(\pi/2)S(2x-1/2)\), put
+\[
+ A_1(t)=D-\eta\int_v^1\cos\theta(x)\,\dd x,\qquad
+ B_1(t)=\eta+\eta\int_0^v\sin\theta(x)\,\dd x .
+\]
+For \(q\ge-A\) let \(F_A(q)\) equal \(\sqrt{A^2-q^2}\) through
+\(c=A-4\eta^2/A\). On the interval ending at \(d=A-\eta^2/A\)
+blend this function into the constant \(\eta\) with weight
+\(S((q-c)/(d-c))\), and continue constantly. The radius and depth
+are
+\begin{equation}\label{eq:meridianexplicit}
+ \begin{aligned}
+ w(t)&=I_{A/3,A/2}\big(A-\sqrt{A^2-t^2},A_1(t)\big),\\
+ R(t)&=\begin{cases}
+      F_A(w(t)-A)&0\le t\le A,\\
+      I_{j_0+\eta,j_0+2\eta}(B_1(t),t)&A<t\le b_0 .
+     \end{cases}
+ \end{aligned}
+\end{equation}
+The radius formulas agree where they overlap on \([A/2,j_0]\).
+There \(A_1(t)\ge D-\eta-j_0>3A\) and \(B_1(t)=\eta\).
+In the first interpolation both depth derivatives are positive
+and the second depth is larger. In the last interpolation both
+radial speeds are one and \(B_1(t)\le t\) for \(t\ge j_0\).
+These give strict increase in the respective variables, since the
+derivative of an interpolation has the additional term
+\(h'(g-f)\). On the turn the derivative pair
+\((R',w')=(\sin\theta(v),\cos\theta(v))\) has unit length.
+Up to \(A/3\) the radius equals \(t\) and the depth is smooth in
+\(t^2\). At and beyond \(j_0+2\eta\) the parametrized base agrees
+with the old plane. These facts give all hypotheses of
+Lemma~\ref{lem:meridian}.
+
+The strict lower radius bound in that lemma is necessary. For
+\(0\le t\le2\) the meridian
+\[
+ R(t)=tH(4(t-1)^2),\qquad
+ w(t)=4-(4-t^2)(1-H(5t-8))
+\]
+is regular and injective. Its depth increases strictly until the
+final plateau, on which \(R'=1\). It satisfies the stated end
+conditions. Nevertheless \(R(1)=0\), so revolution collapses a
+whole source circle to one point.
+
+
+\section{A marked triple with an arbitrary exit}\label{app:marked}
+
+The construction also applies when a bubble is already present at a
+marked triple and there is no fourth plane. We state this separately
+to make clear which parts can be held fixed. The assertion below is
+not needed to identify the fourth attachment in the proof of
+Proposition~\ref{prop:cross}.
+
+\begin{proposition}\label{prop:marked}
+Let \(p\) be a transverse triple of a generic immersed sphere \(f\).
+Suppose \(\clB(p,R)\) cuts out three embedded disks with no other
+common point. Attach a bubble of sign \(\sigma\) centered at \(p\)
+on a finger whose foot is a single-sheet point outside the ball.
+Assume the following.
+\begin{enumerate}
+\item In the ball the finger consists of a round end of radius
+\(0<A<R\), its standard neck and a straight radial cylinder of
+radius \(0<\eta_0<A/100\) through a two-sided boundary collar.
+There is no other entry.
+\item Outside the ball the axis is embedded, misses the old triples
+and has a straight normal foot germ. The exterior tube and flare
+are in the safe range for thinning on this fixed axis. In the
+pointed case the closed ball and the solid attachments miss \(a\).
+\end{enumerate}
+For any octant of the triple, with chamber \(U\), the resulting sphere
+is \(Q\)-freely equivalent to \(D_{m,\sigma}(f;U)\), where \(m\)
+counts the negative octant signs and the possible negative bubble
+sign. The exterior of the ball may be kept fixed through the local
+extraction.
+\end{proposition}
+
+\begin{proof}
+Translate \(p\) to zero in the coordinates of the ball. Straighten
+the three old sheets, using their defining functions with signs
+and order chosen to give positive spatial coordinates and the
+chosen positive octant. Use an isotopy fixing zero supported strictly
+inside the ball. Apply it to the three old source patches only.
+Keep the finger fixed, even at common image points. This is legitimate
+because the old disks remain embedded with sole common point zero,
+which the embedded finger misses.
+
+Write \(v\) for the initial unit exit direction and \(q\) for axial
+station from zero along \(v\). The neck ends at
+\(d_0=A-\eta_0^2/A\). Choose
+\begin{equation}\label{eq:taper}
+ d_0<q_1<q_2<\sqrt{R^2-\eta_0^2},
+ \qquad 10L<q_1,\qquad \delta=L/10000<A/2 ,
+\end{equation}
+with the closed \(10L\)-ball inside the straightened chart.
+The interval for \(q_1,q_2\) is nonempty because
+\(d_0^2+\eta_0^2<A^2\).
+
+Contract the spherical part and neck about zero by a factor \(k\)
+decreasing from \(1\) to \(\delta/A\). To adjust the straight
+cylinder put
+\[
+ h_k(q)=k+(1-k)H\left(\frac{q-q_1}{q_2-q_1}\right),
+ \qquad q'=qh_k(q),\qquad R_{\mathrm{new}}=\eta_0h_k(q').
+\]
+The station map is an increasing diffeomorphism
+\([d_0,\infty)\to[kd_0,\infty)\), since its derivative is at least
+\(k\). The use of the \emph{new} station in the radius formula
+leaves a cylinder of radius \(k\eta_0\) all the way to physical
+station \(q_1\). At the neck this agrees with scaling and from
+\(q_2\) on it is the identity. The neck lies inside the original
+spherical envelope, since the spherical radius on the blend
+interval is greater than or equal to \(\eta_0\). The squared norm
+of a point in the moving portion is consequently at most
+\[
+                    \max(A^2,q_2^2+\eta_0^2)<R^2 .
+\]
+In particular we have a fixed outer collar and an embedded moving
+disk missing zero. At the end the inner width is below
+\(\delta/100\). It can be reduced further by changing the small
+neck and tapering back on the same interval.
+
+From now on use \(q\) for physical station. With
+\(u=(1,1,1)/\sqrt3\) take a fixed-axis rotation
+\(U(t)=\exp(tB)\), \(B\) skew and \(\|B\|\le\pi\), carrying \(v\)
+to \(u\) at time one. If \(v=-u\), choose any perpendicular
+axis. Use \eqref{eq:bend} with \(\nu(t)=U(t)v\) and use this
+\(U(t)\) followed by the tangent correction of
+Lemma~\ref{lem:bend}. The bounds
+\(|\nu'|\le\pi\), \(|\nu''|\le\pi^2\) give
+\[
+              |\gamma_\lambda''|
+              \le (2\pi+6(\pi^2+4\pi))/L<150/L .
+\]
+Apply the normal disk estimate only up to \(q_1\).
+The moving bend has norm at most \(6L+\delta\), while the taper
+has norm at least \(q_1>10L\) by perpendicularity. This works
+even if the old exterior width is large relative to \(L\).
+
+Use \eqref{eq:graphs} and \eqref{eq:move} and round the three
+tips. Lemmas~\ref{lem:isolate} and \ref{lem:exclude} apply on
+the inner chart. The outer stem is disjoint from the three changes.
+Radial separation as in \eqref{eq:axes} gives four disjoint exterior
+cores, one continuing to the original bubble foot. An arbitrary
+exit can run along an old double curve. This causes no difficulty
+since it adds only one embedded patch beside two old ones. It need
+not have the particular exterior triple count of the four-plane
+model. The local extraction is complete. Now use
+Proposition~\ref{prop:well} to thin the entire attachment, using
+the inner and exterior bounds on their respective portions, and
+undo the straightening on the background.
+\end{proof}
+
+\section{An obstruction with the boundary circles fixed}\label{app:relative}
+
+Here we explain why the distinction between a labeled disk
+construction and a comparison on the connected sphere cannot be
+omitted. We also compute the triple locus in the whole event ball.
+
+\subsection{A relative intersection number}
+Let \(D_i\), \(1\le i\le4\), be oriented proper disks in a closed
+three-ball, with the boundary motion of \eqref{eq:planes} on the
+sphere of radius \(3b\). In particular the first three rims have no
+common point. The interiors lie in the open ball. At a transverse
+end with each disk embedded define
+\begin{equation}\label{eq:weight}
+ W=\sum_{x\in D_1\cap D_2\cap D_3}
+     \sgn\det(n_1,n_2,n_3)_x\,\mathbf 1_{D_4^+}(x),
+\end{equation}
+where \(D_4^+\) denotes the component on the positive side of the
+fourth disk.
+
+\begin{lemma}\label{lem:weight}
+If the prescribed boundary motion extends to a regular homotopy
+of the four disks with no point common to all four images, then
+\(W\) agrees at the ends.
+\end{lemma}
+
+\begin{proof}
+On the boundary sphere take the cap on the positive side of the
+oriented fourth rim, with the outward orientation. The cap and
+the negative of the oriented fourth disk form a closed oriented
+surface. At an interior point off disk four use the degree of radial
+projection of this surface about that point. At an embedded end this
+is one on the positive side and zero on the other, by the boundary
+orientation of the positive region. The degree is defined also
+when the fourth disk is immersed. The caps vary continuously.
+
+After a small relative perturbation the coincidences with one
+preimage on each of disks one, two and three form a compact oriented
+one-manifold in their ordered source product times time. There
+is no escape at a spatial boundary, since properness would put
+all three preimages on their rims. A perturbation preserving the
+absence of a common point of all four is possible by compactness
+of the product of the four disks times the time interval.
+Orient the coincidence curve by the ordered coorientations of the
+trace sheets, with the boundary convention that its final signs
+are the spatial determinant signs and its initial signs their
+negatives. Indeed at an end one obtains this determinant by
+restricting the three defining covectors to the spatial slice.
+The degree just defined is locally constant on the curve, since
+the fourth disk misses it. Its weighted boundary count is zero.
+\end{proof}
+
+\subsection{Counting the endpoint triples}
+Put \(a_i=\sqrt3v_i\), \(\kappa=\eps_1\eps_2\eps_3\).
+At the initial end of the comparison the first three disks meet
+only at zero and \(W=\kappa\mathbf 1_{\{\sigma=-1\}}\).
+At the terminal end their full list of intersections is
+\[
+                      0,\qquad P,\qquad
+                      Q=P-\tfrac{2\rho}{3}(1,1,1).
+\]
+In fact if \(X_i=0\) at a retained triple, the other two sheets
+must be unmodified there. The transverse coordinates of every
+changed patch are at least \(L-2r>0\). The three coordinates
+must therefore vanish. If no coordinate vanishes, all three points
+are on the changed patches, giving
+\[
+                 2|X-P|^2=\sum_i R_i^2\le3(2r)^2.
+\]
+This puts them in the ball of radius \(L/3\), where
+Lemma~\ref{lem:eight} applies.
+
+For cyclic \(i,j,k\), disks \(j,k,4\) meet at the two points
+\eqref{eq:bubblepoints} in the insertion ball. Outside that ball
+the straight outgoing cylinder has every coordinate above \(L\)
+until the bend begins. At the bend, tail and elbow, sheets \(j,k\)
+would require the \(i\)-axis. This is excluded by the two large
+coordinates of the core in \eqref{eq:bend} and the width bound.
+The planar remainder of disk four meets that axis precisely at
+\(\sqrt3 b\,a_i e_i\), a distance \(\sqrt2 b\) from the fourth
+foot. Thus there are four triples outside the insertion ball in the
+event chart, including zero, and eight inside. All twelve lie
+inside radius \(3b\) from zero.
+
+The ray from zero in direction \(-a_1e_1\) reaches the boundary
+on side \(\sigma\) of disk four without crossing it. The segment
+from zero to \(P\) crosses disk four exactly once, at
+\(P-\delta u\), after \(Q\). At \(Q\) the three ordinary normals
+are the images of their values at \(P\) under reflection across the
+plane perpendicular to \((1,1,1)\). Consequently
+\[
+ \begin{array}{c|ccc}
+       &0&P&Q\\ \hline
+  \text{ordered determinant sign}&\kappa&\kappa&-\kappa\\
+  \text{side of disk four}&\sigma&-\sigma&\sigma .
+ \end{array}
+\]
+This recovers the initial \(W\).
+
+One can also take the triples of \(j,k,4\) and test against the
+positive side of \(i\). Put \(C=\sigma\kappa\), \(p_i=\eps_i a_i\),
+and write \([A]\) for the indicator of an assertion. The far point
+changes from \(-\sqrt3 b\,a_i e_i\) to \(\sqrt3 b\,a_i e_i\) with
+determinant sign \(-Cp_i\). At the two bubble intersections the
+unit normal determinant in cyclic order is
+\(\sigma\eps_j\eps_k x_i/\delta\), in the relative coordinates
+of \eqref{eq:bubblepoints}. The sign of the \(i\)-side is
+\(\sgn(\eps_i(\delta^2+2\rho x_i))=\sgn(\eps_i x_i)\).
+Precisely one contributes, with weight \(C\). The two counts agree
+by the identity
+\[
+                     -Cp_i[p_i<0]=-Cp_i[p_i>0]+C .
+\]
+
+\begin{proposition}\label{prop:swap}
+Suppose two ordinary tips have equal signs. At the endpoint of the
+local comparison one can exchange their assignments by choosing
+different connections in a shell, keeping all four feet and outer
+collars unchanged. The resulting endpoint cannot be reached from
+the original initial disks by a \(Q\)-free homotopy with the same
+prescribed boundary motion.
+\end{proposition}
+
+\begin{proof}
+Assume the tips in question are numbered one and two. In the
+shell \(L/3<|X-P|<2L/3\) replace the two corresponding radial
+arcs by arcs obtained by rotating their directions through a
+half-turn about \(e_1+e_2\), varying the angle smoothly with
+radius and keeping it constant near each boundary. They are
+distinct at each radius. Their projections onto \(e_1+e_2\) are
+strictly negative, separating them from the other two arcs.
+The shell is empty of the original sheets. Choose small positive
+widths after fixing the arcs. Equality of the two signs permits
+the oriented attachments to be made with the new assignment.
+
+The triple at zero is unchanged. The two inner determinant signs
+at \(P,Q\) reverse, and the fourth disk is unchanged. The difference
+of \eqref{eq:weight} from its value for the constructed comparison
+is \(2\sigma\kappa\). Lemma~\ref{lem:weight} gives the obstruction.
+\end{proof}
+
+When all three signs coincide, a three-cycle can in contrast be
+realized with the feet fixed. In coordinates about \(P\) rotate
+about \(u\) through angle
+\(\pm(2\pi/3)t\chi(|X-P|)\), where the smooth cutoff is one
+through \(3L/8\) and zero from \(5L/12\) on. Negating the angle
+gives the inverse because the radius is unchanged. This ambient
+isotopy fixes the feet and outer collars pointwise and realizes
+particular connections for the cyclic assignment. The comparison
+on \(S^2\) in Proposition~\ref{prop:well} is different again.
+There one may move the feet across the old disk boundaries, so
+\eqref{eq:weight} is no longer an invariant of the motion.
+
+\subsection*{Scope of the formal calculation}
+The accompanying Lean development checks the explicit local
+deformation on the disjoint union of four parameter planes. In
+particular, the theorem \texttt{marked\_comparison} combines
+smoothness and spatial rank on each sheet, separate injectivity,
+agreement with the moving collars, exclusion of four distinct
+preimages, and the endpoint counts. It takes the length, width and
+the signs of the three coordinates of \(v\) as data, with the bounds
+in \eqref{eq:scales}. The calculation of the counts is in the event
+chart, with no assertion about unrelated triples on the surface.
+Separate results concern gluing under smooth chart hypotheses and
+the compactness argument for the thickness of tubes under the
+incidence hypotheses \eqref{eq:axiscounts}. The global constructions
+and the classification in this paper are mathematical arguments
+outside the scope of that local theorem.
+
+\begin{thebibliography}{99}
+
+\bibitem{Hirsch}
+M. W. Hirsch, \emph{Differential topology}, Graduate Texts in
+Mathematics, vol.~33, Springer-Verlag, New York, 1976.
+
+\bibitem{MB}
+N. Max and T. Banchoff, \emph{Every sphere eversion has a quadruple
+point}, Contributions to Analysis and Geometry (Baltimore, Md., 1980),
+Johns Hopkins University Press, Baltimore, 1981, pp.~191--209.
+
+\bibitem{NowikParity}
+T. Nowik, \emph{Quadruple points of regular homotopies of surfaces
+in \(3\)-manifolds}, Topology \textbf{39} (2000), no.~5, 1069--1088.
+\href{https://arxiv.org/abs/math/9808046}{arXiv:math/9808046}.
+
+\bibitem{NowikOrder}
+T. Nowik, \emph{Finite order \(q\)-invariants of immersions of
+surfaces into \(3\)-space}, Math. Z. \textbf{236} (2001), no.~2,
+215--221.
+\href{https://arxiv.org/abs/math/9903161}{arXiv:math/9903161}.
+
+\bibitem{Seidel}
+J. Seidel, \emph{An invariant for triple-point-free immersed spheres},
+preprint, 2025.
+\href{https://arxiv.org/abs/2506.21130v2}{arXiv:2506.21130v2}.
+
+\bibitem{SmaleImm}
+S. Smale, \href{https://doi.org/10.1090/S0002-9947-1959-0104227-9}
+{\emph{A classification of immersions of the two-sphere}},
+Trans. Amer. Math. Soc. \textbf{90} (1959), 281--290.
+
+\bibitem{SmaleDiff}
+S. Smale, \href{https://doi.org/10.1090/S0002-9939-1959-0112149-8}
+{\emph{Diffeomorphisms of the \(2\)-sphere}},
+Proc. Amer. Math. Soc. \textbf{10} (1959), 621--626.
+
+\bibitem{TT}
+M. Takase and K. Tanaka,
+\href{https://doi.org/10.1017/S0305004116000244}
+{\emph{Regular-equivalence of \(2\)-knot diagrams and sphere eversions}},
+Math. Proc. Cambridge Philos. Soc. \textbf{161} (2016), no.~2,
+237--246. \href{https://arxiv.org/abs/1406.3539}{arXiv:1406.3539}.
+
+\end{thebibliography}
+\end{document}
